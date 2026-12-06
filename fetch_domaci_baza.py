@@ -12,12 +12,12 @@ CHANNELS_FILE = "channels.json"
 MOVIES_DB = "domaci_filmovi_baza.json"
 SERIES_DB = "domace_serije_baza.json"
 
-MIN_DURATION_MINUTES = 70
+# Vrati na 70 kada završimo testiranje
+MIN_DURATION_MINUTES = 1 
 MIN_DURATION_SECONDS = MIN_DURATION_MINUTES * 60
 
 TMDB_API_KEY = os.environ.get("TMDB_API_KEY")
 
-# Učitavanje YouTube kolačića (da nas ne blokiraju kao botove)
 YT_COOKIES_B64 = os.environ.get("YT_COOKIES_B64")
 COOKIE_FILE = "cookies.txt"
 
@@ -113,21 +113,21 @@ def process_youtube():
         url = ch.get("url")
         if not url: continue
 
-        # Sklanjamo /videos sa kraja
         if url.endswith("/videos"):
             url = url.replace("/videos", "")
 
         print(f"\nSKENIRAM KANAL: {url}")
         
+        # Dodato: extract_flat i ignore_no_formats_error
         ydl_opts = {
             'quiet': True,
-            'extract_flat': True,
+            'extract_flat': True, 
             'playlistend': 15, 
             'ignoreerrors': True,
+            'ignore_no_formats_error': True, 
             'extractor_args': {'youtube': {'player_client': ['android', 'ios', 'mweb']}},
         }
         
-        # Ako imamo kolačiće, dodajemo ih u opcije
         if os.path.exists(COOKIE_FILE):
             ydl_opts['cookiefile'] = COOKIE_FILE
 
@@ -135,7 +135,6 @@ def process_youtube():
             with yt_dlp.YoutubeDL(ydl_opts) as ydl:
                 channel_info = ydl.extract_info(url, download=False)
                 
-                # Zaštita od NoneType greške
                 if channel_info is None:
                     print("  [GRESKA] Kanal nije dostupan (404 ili blokiran).")
                     continue
@@ -155,7 +154,12 @@ def process_youtube():
                     print(f"  Proveravam video: {vid_id} ...")
                     
                     try:
-                        vid_opts = {'quiet': True, 'skip_download': True}
+                        vid_opts = {
+                            'quiet': True, 
+                            'skip_download': True,
+                            'ignore_no_formats_error': True,
+                            'extractor_args': {'youtube': {'player_client': ['android', 'ios']}}
+                        }
                         if os.path.exists(COOKIE_FILE):
                             vid_opts['cookiefile'] = COOKIE_FILE
                             
