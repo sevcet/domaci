@@ -11,7 +11,8 @@ CHANNELS_FILE = "channels.json"
 MOVIES_DB = "domaci_filmovi_baza.json"
 SERIES_DB = "domace_serije_baza.json"
 
-MIN_DURATION_MINUTES = 70
+# Privremeno stavljeno na 1 minut za testiranje (posle vrati na 70)
+MIN_DURATION_MINUTES = 1 
 MIN_DURATION_SECONDS = MIN_DURATION_MINUTES * 60
 
 TMDB_API_KEY = os.environ.get("TMDB_API_KEY")
@@ -54,7 +55,6 @@ def parse_series_info(title):
 
 def search_tmdb(title):
     if not TMDB_API_KEY:
-        print("  [TMDB] Nema API kljuca!")
         return None
         
     url = "https://api.themoviedb.org/3/search/movie"
@@ -74,10 +74,8 @@ def search_tmdb(title):
                 "description": best.get("overview", "Nema opisa."),
                 "genre": ", ".join(genre_names) if genre_names else "Nepoznato"
             }
-        else:
-            print(f"  [TMDB] Nema rezultata za: '{title}'")
     except Exception as e:
-        print(f"  [TMDB greška]: {e}")
+        pass
     
     return None
 
@@ -103,23 +101,32 @@ def process_youtube():
 
     for ch in channels:
         url = ch.get("url")
-        if not url:
-            continue
+        if not url: continue
 
-        print(f"\n==================================================")
-        print(f"SKENIRAM KANAL: {url}")
+        # Sklanjamo /videos sa kraja URL-a jer na serverima to ume da izazove 404
+        if url.endswith("/videos"):
+            url = url.replace("/videos", "")
+
+        print(f"\nSKENIRAM KANAL: {url}")
         
-        # TESTIRAMO SAMO 5 VIDEA
         ydl_opts = {
             'quiet': True,
             'extract_flat': True,
-            'playlistend': 5, 
-            'ignoreerrors': True
+            'playlistend': 15, 
+            'ignoreerrors': True,
+            # OVO JE KLJUČNO: Pretvaramo se da smo mobilna aplikacija da nas YouTube ne blokira
+            'extractor_args': {'youtube': {'player_client': ['android', 'ios', 'mweb']}},
+            'geo_bypass': True
         }
 
         try:
             with yt_dlp.YoutubeDL(ydl_opts) as ydl:
                 channel_info = ydl.extract_info(url, download=False)
+                
+                if channel_info is None:
+                    print("  [GRESKA] yt-dlp nije mogao da učita kanal.")
+                    continue
+                    
                 entries = channel_info.get('entries', [])
                 print(f"Pronađeno {len(entries)} videa na kanalu.")
                 
@@ -129,29 +136,59 @@ def process_youtube():
                     if not vid_id: continue
                     
                     if vid_id in existing_movie_ids or vid_id in existing_series_ids:
-                        print(f"  [PRESKACEM] Vec u bazi: {vid_id}")
                         continue
 
                     vid_url = f"https://www.youtube.com/watch?v={vid_id}"
                     print(f"  Proveravam video: {vid_id} ...")
                     
                     try:
-                        with yt_dlp.YoutubeDL({'quiet': True, 'skip_download': True}) as ydl_vid:
+                        # Za pojedinačni video takođe koristimo mobilni klijent
+                        with yt_dlp.YoutubeDL({'quiet': True, 'skip_download': True, 'extractor_args': {'youtube': {'player_client': ['android', 'ios']}}}) as ydl_vid:
                             info = ydl_vid.extract_info(vid_url, download=False)
+                            
+                            if not info: continue
                             
                             raw_title = info.get("title", "")
                             duration = info.get("duration", 0) or 0
                             
                             print(f"    Naslov: {raw_title}")
-                            print(f"    Trajanje: {duration // 60} minuta ({duration} sekundi)")
+                            print(f"    Trajanje: {duration // 60} minuta")
                             
                             is_series, season, episode = parse_series_info(raw_title)
                             
                             if is_series:
-                                print(f"    -> PREPOZNATA SERIJA: S{season}E{episode}")
-                                # ... (logika za serije ostaje ista)
+                                print(f"    -> PREPOZNATA SERIJA")
+                                series_clean_name = re.sub(r'(?i)(?:S|Sezona|Season)\s*\d+[\s\.\-_]*(?:E|Epizoda|Episode)\s*\d+', '', raw_title)
+                                series_clean_name = re.sub(r'(?i)\b\d+\s*x\s*\d+\b', '', series_clean_name)
+                                series_clean_name = clean_title(series_clean_name)
+                                
+                                tmdb_data = search_tmdb(series_clean_name)
+                                
+                                if series_clean_name not in series_db:
+                                    series_db[series_clean_name] = {
+                                        "title": series_clean_name,
+                                        "year": tmdb_data["year"] if tmdb_data and tmdb_data["year"] else "N/A",
+                                        "genre": tmdb_data["genre"] if tmdb_data else "Domaća serija",
+                                        "description": tmdb_data["description"] if tmdb_data else "Nema opisa.",
+                                        "imageUrl": f"https://img.youtube.com/vi/{vid_id}/0.jpg",
+                                        "seasons": {}
+                                    }
+                                
+                                if str(season) not in series_db[series_clean_name]["seasons"]:
+                                    series_db[series_clean_name]["seasons"][str(season)] = []
+                                    
+                                series_db[series_clean_name]["seasons"][str(season)].append({
+                                    "video_id": vid_id,
+                                    "title": raw_title,
+                                    "episode_number": episode,
+                                    "duration": duration,
+                                    "view_count": info.get("view_count", 0),
+                                    "imageUrl": f"https://img.youtube.com/vi/{vid_id}/0.jpg"
+                                })
+                                existing_series_ids.add(vid_id)
+                            
                             elif duration and duration >= MIN_DURATION_SECONDS:
-                                print(f"    -> PREPOZNAT FILM! (Traje duže od 70 min)")
+                                print(f"    -> PREPOZNAT FILM!")
                                 clean_t = clean_title(raw_title)
                                 tmdb_data = search_tmdb(clean_t)
                                 
@@ -169,8 +206,6 @@ def process_youtube():
                                     "type": "movie"
                                 }
                                 existing_movie_ids.add(vid_id)
-                            else:
-                                print(f"    -> ODBIJENO: Prekratko za film, a nije prepoznata kao serija.")
                                 
                     except Exception as e:
                         print(f"    [GRESKA yt-dlp]: {e}")
@@ -180,7 +215,6 @@ def process_youtube():
 
     save_json(MOVIES_DB, movies_db)
     save_json(SERIES_DB, series_db)
-    
     print(f"\n✅ Gotovo! Filmova: {len(movies_db)}")
 
 if __name__ == "__main__":
