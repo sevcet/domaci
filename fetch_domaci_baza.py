@@ -4,6 +4,7 @@ import re
 import requests
 import yt_dlp
 import base64
+import time
 
 # =====================================================================
 # KONFIGURACIJA
@@ -118,14 +119,14 @@ def process_youtube():
 
         print(f"\nSKENIRAM KANAL: {url}")
         
-        # Dodato: extract_flat i ignore_no_formats_error
+        # Opcije za listu kanala
         ydl_opts = {
             'quiet': True,
             'extract_flat': True, 
             'playlistend': 15, 
             'ignoreerrors': True,
-            'ignore_no_formats_error': True, 
-            'extractor_args': {'youtube': {'player_client': ['android', 'ios', 'mweb']}},
+            'sleep_interval': 2,  # PAUZA: da ne bombardujemo YouTube
+            'extractor_args': {'youtubetab': {'skip': ['authcheck']}} # Preskoci proveru za privatne listove
         }
         
         if os.path.exists(COOKIE_FILE):
@@ -154,11 +155,12 @@ def process_youtube():
                     print(f"  Proveravam video: {vid_id} ...")
                     
                     try:
+                        # Opcije za pojedinacni video (skidamo samo metapodatke)
                         vid_opts = {
                             'quiet': True, 
                             'skip_download': True,
-                            'ignore_no_formats_error': True,
-                            'extractor_args': {'youtube': {'player_client': ['android', 'ios']}}
+                            'sleep_interval': 3, # Pauza pre svakog videa
+                            'ignore_no_formats_error': True
                         }
                         if os.path.exists(COOKIE_FILE):
                             vid_opts['cookiefile'] = COOKIE_FILE
