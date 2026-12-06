@@ -1,0 +1,40 @@
+name: Daily Domaci Baza Update
+
+on:
+  schedule:
+    - cron: '0 4 * * *' # Svakog dana u 04:00 UTC (06:00 po srpskom vremenu)
+  workflow_dispatch:      # Omogućava ručno pokretanje klikom na dugme
+
+permissions:
+  contents: write
+
+jobs:
+  update-db:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repozitorijuma
+        uses: actions/checkout@v4
+
+      - name: Postavi Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instaliraj zavisnosti
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Pokreni skriptu za bazu
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }} # Povlači ključ iz Secrets
+        run: python fetch_domaci_baza.py
+
+      - name: Commit i push baze
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add domaci_filmovi_baza.json domace_serije_baza.json
+          git diff --staged --quiet || git commit -m "chore: ažurirana baza domaćih filmova i serija [skip ci]"
+          git push
