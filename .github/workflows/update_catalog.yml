@@ -29,6 +29,7 @@ jobs:
       - name: Pokreni skriptu za bazu
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }} # Povlači ključ iz Secrets
+          YT_COOKIES_B64: ${{ secrets.YT_COOKIES_B64 }}
         run: python fetch_domaci_baza.py
 
       - name: Commit i push baze
