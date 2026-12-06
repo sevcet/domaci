@@ -3,6 +3,7 @@ import json
 import re
 import requests
 import yt_dlp
+import base64
 
 # =====================================================================
 # KONFIGURACIJA
@@ -11,11 +12,22 @@ CHANNELS_FILE = "channels.json"
 MOVIES_DB = "domaci_filmovi_baza.json"
 SERIES_DB = "domace_serije_baza.json"
 
-# Privremeno stavljeno na 1 minut za testiranje (posle vrati na 70)
-MIN_DURATION_MINUTES = 1 
+MIN_DURATION_MINUTES = 70
 MIN_DURATION_SECONDS = MIN_DURATION_MINUTES * 60
 
 TMDB_API_KEY = os.environ.get("TMDB_API_KEY")
+
+# Učitavanje YouTube kolačića (da nas ne blokiraju kao botove)
+YT_COOKIES_B64 = os.environ.get("YT_COOKIES_B64")
+COOKIE_FILE = "cookies.txt"
+
+if YT_COOKIES_B64:
+    try:
+        with open(COOKIE_FILE, "w", encoding="utf-8") as f:
+            f.write(base64.b64decode(YT_COOKIES_B64).decode('utf-8'))
+        print("✅ YouTube kolačići uspešno učitani.")
+    except Exception as e:
+        print(f"⚠️ Greška pri učitavanju kolačića: {e}")
 
 TMDB_GENRES = {
     28: "Action", 12: "Adventure", 16: "Animation", 35: "Comedy", 80: "Crime",
@@ -74,7 +86,7 @@ def search_tmdb(title):
                 "description": best.get("overview", "Nema opisa."),
                 "genre": ", ".join(genre_names) if genre_names else "Nepoznato"
             }
-    except Exception as e:
+    except Exception:
         pass
     
     return None
@@ -90,8 +102,6 @@ def process_youtube():
     with open(CHANNELS_FILE, "r", encoding="utf-8") as f:
         channels = json.load(f)
 
-    print(f"Učitano {len(channels)} kanala iz channels.json")
-
     existing_movie_ids = set(movies_db.keys())
     existing_series_ids = set()
     for s_title, s_data in series_db.items():
@@ -103,7 +113,7 @@ def process_youtube():
         url = ch.get("url")
         if not url: continue
 
-        # Sklanjamo /videos sa kraja URL-a jer na serverima to ume da izazove 404
+        # Sklanjamo /videos sa kraja
         if url.endswith("/videos"):
             url = url.replace("/videos", "")
 
@@ -114,17 +124,20 @@ def process_youtube():
             'extract_flat': True,
             'playlistend': 15, 
             'ignoreerrors': True,
-            # OVO JE KLJUČNO: Pretvaramo se da smo mobilna aplikacija da nas YouTube ne blokira
             'extractor_args': {'youtube': {'player_client': ['android', 'ios', 'mweb']}},
-            'geo_bypass': True
         }
+        
+        # Ako imamo kolačiće, dodajemo ih u opcije
+        if os.path.exists(COOKIE_FILE):
+            ydl_opts['cookiefile'] = COOKIE_FILE
 
         try:
             with yt_dlp.YoutubeDL(ydl_opts) as ydl:
                 channel_info = ydl.extract_info(url, download=False)
                 
+                # Zaštita od NoneType greške
                 if channel_info is None:
-                    print("  [GRESKA] yt-dlp nije mogao da učita kanal.")
+                    print("  [GRESKA] Kanal nije dostupan (404 ili blokiran).")
                     continue
                     
                 entries = channel_info.get('entries', [])
@@ -142,11 +155,16 @@ def process_youtube():
                     print(f"  Proveravam video: {vid_id} ...")
                     
                     try:
-                        # Za pojedinačni video takođe koristimo mobilni klijent
-                        with yt_dlp.YoutubeDL({'quiet': True, 'skip_download': True, 'extractor_args': {'youtube': {'player_client': ['android', 'ios']}}}) as ydl_vid:
+                        vid_opts = {'quiet': True, 'skip_download': True}
+                        if os.path.exists(COOKIE_FILE):
+                            vid_opts['cookiefile'] = COOKIE_FILE
+                            
+                        with yt_dlp.YoutubeDL(vid_opts) as ydl_vid:
                             info = ydl_vid.extract_info(vid_url, download=False)
                             
-                            if not info: continue
+                            if not info: 
+                                print("    [GRESKA] Nema informacija o videu.")
+                                continue
                             
                             raw_title = info.get("title", "")
                             duration = info.get("duration", 0) or 0
@@ -215,7 +233,7 @@ def process_youtube():
 
     save_json(MOVIES_DB, movies_db)
     save_json(SERIES_DB, series_db)
-    print(f"\n✅ Gotovo! Filmova: {len(movies_db)}")
+    print(f"\n✅ Gotovo! Filmova: {len(movies_db)}, Serija: {len(series_db)}")
 
 if __name__ == "__main__":
     process_youtube()
