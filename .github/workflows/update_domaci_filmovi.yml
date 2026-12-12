@@ -1,15 +1,15 @@
-name: Daily Domaci Baza Update
+name: Daily Domaci Filmovi Update
 
 on:
   schedule:
-    - cron: '0 4 * * *' # Svakog dana u 04:00 UTC (06:00 po srpskom vremenu)
-  workflow_dispatch:      # Omogućava ručno pokretanje klikom na dugme
+    - cron: '0 3 * * *' # Svakog dana u 03:00 UTC
+  workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  update-db:
+  update-catalog:
     runs-on: ubuntu-latest
 
     steps:
@@ -26,16 +26,16 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Pokreni skriptu za bazu
+      - name: Pokreni skriptu za domaće filmove
         env:
-          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }} # Povlači ključ iz Secrets
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
           YT_COOKIES_B64: ${{ secrets.YT_COOKIES_B64 }}
-        run: python fetch_domaci_baza.py
+        run: python update_domaci_filmovi.py
 
-      - name: Commit i push baze
+      - name: Commit i push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add domaci_filmovi_baza.json domace_serije_baza.json
-          git diff --staged --quiet || git commit -m "chore: ažurirana baza domaćih filmova i serija [skip ci]"
+          git add domaci_filmovi_baza.json domaci_filmovi.xml
+          git diff --staged --quiet || git commit -m "chore: automatsko ažuriranje domaćih filmova [skip ci]"
           git push
