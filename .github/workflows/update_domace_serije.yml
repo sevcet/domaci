@@ -2,10 +2,10 @@ name: Daily Domace Serije Update
 
 on:
   workflow_run:
-    workflows: ["Daily Domaci Filmovi Update"] # Ime tačno onako kako se zove Skripta 1
+    workflows: ["Daily Domaci Filmovi Update"]
     types:
       - completed
-  workflow_dispatch: # Omogućava ručno pokretanje
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -13,6 +13,10 @@ permissions:
 jobs:
   update-series:
     runs-on: ubuntu-latest
+    
+    # OVA LINIJA JE OBAVEZNA:
+    # Pokreće se ako je ručno pokreneš ILI ako je Skripta 1 uspešno završila
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
 
     steps:
       - name: Checkout repozitorijuma
