@@ -134,8 +134,12 @@ def process_domaci_filmovi():
     ydl_opts = {
         'quiet': True,
         'extract_flat': True,
-        'playlistend': 50, # Gledamo zadnjih 50 videa po kanalu
+        'playlistend': 50,
         'ignoreerrors': True,
+        # --- DODATO ZA EJS CHALLENGE ---
+        'js_runtimes': ['deno'],  # Eksplicitno koristi Deno
+        'remote_components': ['ejs:github'],  # Preuzmi EJS skriptu sa GitHub-a
+        # --------------------------------
     }
     if os.path.exists(COOKIE_FILE):
         ydl_opts['cookiefile'] = COOKIE_FILE
