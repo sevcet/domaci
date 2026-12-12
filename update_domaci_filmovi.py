@@ -136,10 +136,10 @@ def process_domaci_filmovi():
         'extract_flat': True,
         'playlistend': 50,
         'ignoreerrors': True,
-        # --- DODATO ZA EJS CHALLENGE ---
-        'js_runtimes': ['deno'],  # Eksplicitno koristi Deno
-        'remote_components': ['ejs:github'],  # Preuzmi EJS skriptu sa GitHub-a
-        # --------------------------------
+        # --- ISPRAVLJENO ZA EJS ---
+        'js_runtimes': {'deno': {}},
+        'remote_components': ['ejs:github'],
+        # --------------------------
     }
     if os.path.exists(COOKIE_FILE):
         ydl_opts['cookiefile'] = COOKIE_FILE
