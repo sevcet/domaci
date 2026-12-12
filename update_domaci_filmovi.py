@@ -59,22 +59,55 @@ def latinize(s):
     return s
 
 def clean_title(raw: str):
+    """Napredno čišćenje naslova"""
     title = raw.strip()
+    
+    # 1. Sklanjamo sve iza uspravne crte (|)
+    if "|" in title:
+        title = title.split("|")[0].strip()
+        
+    # 2. Sklanjamo sve iza crtice ako je dupla ili ako je neki kanal dodao na kraj
+    title = re.sub(r'\s*-\s*-\s*.*$', '', title) # - - Kosutnjak
+    title = re.sub(r'\s*-\s*[A-Za-z0-9\s]+$', '', title) # - Official
+    
+    # 3. Uklanjamo TV prefikse
     title = re.sub(r"(?i)^tv\s*serija\s*", "", title)
     title = re.sub(r"(?i)^tv\s*drama\s*", "", title)
     title = re.sub(r"(?i)^tv\s*film\s*", "", title)
     title = re.sub(r"(?i)^tv\s*", "", title)
     
-    bad_phrases = [r"(?i)\b(film|domaci|serija|HD|SD|4K|prevod|sa prevodom|ceo film|cijeli film)\b", r"\[.*?\]", r"\(.*?\)"]
+    # 4. Uklanjamo nepotrebne fraze
+    bad_phrases = [
+        r"(?i)\b(film|domaci|domaći|serija|HD|SD|4K|prevod|sa prevodom|ceo film|cijeli film|full movie)\b", 
+        r"\[.*?\]", 
+        r"\(.*?\)"
+    ]
     for pat in bad_phrases:
         title = re.sub(pat, " ", title)
         
+    # 5. Vadimo godinu
     year_match = re.search(r"\b(19\d{2}|20\d{2})\b", title)
     year = year_match.group(1) if year_match else ""
     
+    # 6. Uklanjamo godinu iz naslova
     title = re.sub(r"\b(19\d{2}|20\d{2})\b", "", title)
     title = re.sub(r"\s+", " ", title).strip(" -")
+    
     return title, year
+
+def is_series_title(title: str) -> bool:
+    """Prepoznaje da li je naslov epizoda serije"""
+    patterns = [
+        r"(?i)epizoda\s*\d+",
+        r"(?i)ep\s*\d+",
+        r"(?i)\bep\d+\b",
+        r"(?i)s\d+e\d+",
+        r"(?i)\d+\s*x\s*\d+"
+    ]
+    for pat in patterns:
+        if re.search(pat, title):
+            return True
+    return False
 
 def search_tmdb(title):
     if not TMDB_API_KEY:
@@ -122,6 +155,14 @@ def search_tmdb(title):
 # =====================================================================
 def process_domaci_filmovi():
     db = load_json(DB_FILE, {})
+    
+    # --- AUTOMATSKO ČIŠĆENJE BAZE OD SERIJA ---
+    # Ako je prethodni test ubacio serije, ovde ih čistimo.
+    initial_count = len(db)
+    db = {vid: data for vid, data in db.items() if not is_series_title(data.get("title", ""))}
+    if initial_count != len(db):
+        print(f"🧹 Očišćeno {initial_count - len(db)} serija iz baze filmova.")
+
     channels = load_json(CHANNELS_FILE, [])
 
     print(f"Učitano {len(db)} filmova iz baze i {len(channels)} kanala.")
@@ -129,7 +170,7 @@ def process_domaci_filmovi():
     ydl_opts = {
         'quiet': True,
         'extract_flat': True,
-        'playlistend': 50,
+        'playlistend': 5000, # <--- OVO JE KLJUČNO: Skida SVE video sa kanala
         'ignoreerrors': True,
         'js_runtimes': {'deno': {}},
         'remote_components': ['ejs:github'],
@@ -145,6 +186,7 @@ def process_domaci_filmovi():
         if url.endswith("/videos"): url = url.replace("/videos", "")
 
         print(f"\nSkeniram kanal: {url}")
+        existing_streak = 0 # Brojač uzastopnih videa koji su već u bazi
         
         try:
             with yt_dlp.YoutubeDL(ydl_opts) as ydl:
@@ -154,7 +196,18 @@ def process_domaci_filmovi():
                 for entry in entries:
                     if not entry: continue
                     vid_id = entry.get("id")
-                    if not vid_id or vid_id in db: continue
+                    if not vid_id: continue
+
+                    # --- 3-STRIKE LOGIKA ---
+                    if vid_id in db:
+                        existing_streak += 1
+                        print(f"  [PRESKACEM] Vec u bazi ({existing_streak}/3): {vid_id}")
+                        if existing_streak >= 3:
+                            print("  -> Pronađena 3 uzastopna videa iz baze. Preskačem ostatak kanala.")
+                            break # Prekidamo skeniranje ovog kanala
+                        continue # Idi na sledeći video
+                    else:
+                        existing_streak = 0 # Resetujemo brojač jer je ovo novi video
 
                     vid_url = f"https://www.youtube.com/watch?v={vid_id}"
                     
@@ -173,19 +226,28 @@ def process_domaci_filmovi():
                             info = ydl_vid.extract_info(vid_url, download=False)
                             if not info: continue
                             
+                            raw_title = info.get("title", "")
+                            
+                            # 1. PRESKACEMO SERIJE
+                            if is_series_title(raw_title):
+                                print(f"  [SERIJA] Preskačem: {raw_title}")
+                                continue
+                            
+                            # 2. PROVERA DUŽINE
                             duration = info.get("duration", 0) or 0
                             if duration < MIN_DURATION_SECONDS:
-                                print(f"  [ODBIJENO] Prekratko ({duration//60} min): {info.get('title')}")
+                                print(f"  [ODBIJENO] Prekratko ({duration//60} min): {raw_title}")
                                 continue
                             
+                            # 3. PROVERA EMBED-a
                             if not info.get("playable_in_embed", True):
-                                print(f"  [ODBIJENO] Zabranjen embed: {info.get('title')}")
+                                print(f"  [ODBIJENO] Zabranjen embed: {raw_title}")
                                 continue
                             
-                            raw_title = info.get("title", "")
+                            # 4. OBRADA NASLOVA I TMDB
                             clean_t, year_hint = clean_title(raw_title)
                             
-                            print(f"  [FILM] {raw_title} ({duration//60} min) - Tražim TMDB...")
+                            print(f"  [FILM] {clean_t} ({duration//60} min) - Tražim TMDB...")
                             tmdb_data = search_tmdb(clean_t)
                             
                             final_title = tmdb_data["title"] if tmdb_data else clean_t
@@ -218,7 +280,12 @@ def process_domaci_filmovi():
     # GENERISANJE XML-a
     # =====================================================================
     print("Generišem XML...")
-    movies_sorted = sorted(db.values(), key=lambda m: m.get("view_count", 0), reverse=True)
+    # Dodatna provera pre generisanja XML-a (da slučajno ne uleti serija)
+    movies_sorted = sorted(
+        [m for m in db.values() if not is_series_title(m.get("title", ""))], 
+        key=lambda m: m.get("view_count", 0), 
+        reverse=True
+    )
     
     xml_lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<category name="Domaci filmovi">']
     
@@ -239,7 +306,7 @@ def process_domaci_filmovi():
     with open(XML_FILE, "w", encoding="utf-8") as f:
         f.write("\n".join(xml_lines))
         
-    print(f"✅ Uspešno generisan {XML_FILE}!")
+    print(f"✅ Uspešno generisan {XML_FILE} sa {len(movies_sorted)} filmova!")
 
 if __name__ == "__main__":
     process_domaci_filmovi()
