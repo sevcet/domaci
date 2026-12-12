@@ -1,4 +1,4 @@
 requests
-yt-dlp
+yt-dlp[default]
 beautifulsoup4
 rapidfuzz
