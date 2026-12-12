@@ -21,12 +21,12 @@ jobs:
         with:
           python-version: '3.11'
 
-      # --- OVO JE NOVO ---
+      # --- OBAVEZNO: Instaliraj Deno pre svega ostalog ---
       - name: Postavi Deno (za yt-dlp)
         uses: denoland/setup-deno@v1
         with:
-          deno-version: v1.x
-      # -------------------
+          deno-version: v2.x # Preporučena verzija
+      # --------------------------------------------------
 
       - name: Instaliraj zavisnosti
         run: |
