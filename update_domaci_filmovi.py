@@ -131,18 +131,16 @@ def process_domaci_filmovi():
     print(f"Učitano {len(db)} filmova iz baze i {len(channels)} kanala.")
 
     # Postavke za yt-dlp
-    ydl_opts = {
-        'quiet': True,
-        'extract_flat': True,
-        'playlistend': 50,
-        'ignoreerrors': True,
-        # --- ISPRAVLJENO ZA EJS ---
-        'js_runtimes': {'deno': {}},
-        'remote_components': ['ejs:github'],
-        # --------------------------
-    }
-    if os.path.exists(COOKIE_FILE):
-        ydl_opts['cookiefile'] = COOKIE_FILE
+                        vid_opts = {
+                            'quiet': True, 
+                            'skip_download': True,
+                            'js_runtimes': {'deno': {}},
+                            'remote_components': ['ejs:github'],
+                            # DODAJ I OVO:
+                            'extractor_args': {'youtubetab': {'skip': ['authcheck']}}
+                        }
+                        if os.path.exists(COOKIE_FILE): 
+                            vid_opts['cookiefile'] = COOKIE_FILE
 
     for ch in channels:
         url = ch.get("url")
