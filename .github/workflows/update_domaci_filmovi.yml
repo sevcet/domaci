@@ -2,7 +2,7 @@ name: Daily Domaci Filmovi Update
 
 on:
   schedule:
-    - cron: '0 3 * * *' # Svakog dana u 03:00 UTC
+    - cron: '0 3 * * *'
   workflow_dispatch:
 
 permissions:
@@ -20,6 +20,13 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+
+      # --- OVO JE NOVO ---
+      - name: Postavi Deno (za yt-dlp)
+        uses: denoland/setup-deno@v1
+        with:
+          deno-version: v1.x
+      # -------------------
 
       - name: Instaliraj zavisnosti
         run: |
