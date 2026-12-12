@@ -4,7 +4,6 @@ import re
 import requests
 import yt_dlp
 import base64
-from datetime import datetime
 from rapidfuzz import fuzz
 
 # =====================================================================
@@ -17,7 +16,6 @@ XML_FILE = "domaci_filmovi.xml"
 MIN_DURATION_MINUTES = 70
 MIN_DURATION_SECONDS = MIN_DURATION_MINUTES * 60
 
-# Čita API ključ i kolačiće iz GitHub Secrets
 TMDB_API_KEY = os.environ.get("TMDB_API_KEY")
 YT_COOKIES_B64 = os.environ.get("YT_COOKIES_B64")
 
@@ -61,7 +59,6 @@ def latinize(s):
     return s
 
 def clean_title(raw: str):
-    """Preuzeto iz tvog video_cleaner.py"""
     title = raw.strip()
     title = re.sub(r"(?i)^tv\s*serija\s*", "", title)
     title = re.sub(r"(?i)^tv\s*drama\s*", "", title)
@@ -91,7 +88,6 @@ def search_tmdb(title):
         results = r.json().get("results", [])
         
         if results:
-            # Fuzzy match - uzimamo najbolji rezultat
             best_match = results[0]
             if len(results) > 1:
                 best_score = 0
@@ -130,17 +126,17 @@ def process_domaci_filmovi():
 
     print(f"Učitano {len(db)} filmova iz baze i {len(channels)} kanala.")
 
-    # Postavke za yt-dlp
-                        vid_opts = {
-                            'quiet': True, 
-                            'skip_download': True,
-                            'js_runtimes': {'deno': {}},
-                            'remote_components': ['ejs:github'],
-                            # DODAJ I OVO:
-                            'extractor_args': {'youtubetab': {'skip': ['authcheck']}}
-                        }
-                        if os.path.exists(COOKIE_FILE): 
-                            vid_opts['cookiefile'] = COOKIE_FILE
+    ydl_opts = {
+        'quiet': True,
+        'extract_flat': True,
+        'playlistend': 50,
+        'ignoreerrors': True,
+        'js_runtimes': {'deno': {}},
+        'remote_components': ['ejs:github'],
+        'extractor_args': {'youtubetab': {'skip': ['authcheck']}}
+    }
+    if os.path.exists(COOKIE_FILE):
+        ydl_opts['cookiefile'] = COOKIE_FILE
 
     for ch in channels:
         url = ch.get("url")
@@ -158,44 +154,45 @@ def process_domaci_filmovi():
                 for entry in entries:
                     if not entry: continue
                     vid_id = entry.get("id")
-                    if not vid_id or vid_id in db: continue # Preskačemo ako je već u bazi
+                    if not vid_id or vid_id in db: continue
 
                     vid_url = f"https://www.youtube.com/watch?v={vid_id}"
                     
-                    # Detaljna provera za pojedinačni video
                     try:
-                        vid_opts = {'quiet': True, 'skip_download': True}
-                        if os.path.exists(COOKIE_FILE): vid_opts['cookiefile'] = COOKIE_FILE
-                        
+                        vid_opts = {
+                            'quiet': True, 
+                            'skip_download': True,
+                            'js_runtimes': {'deno': {}},
+                            'remote_components': ['ejs:github'],
+                            'extractor_args': {'youtubetab': {'skip': ['authcheck']}}
+                        }
+                        if os.path.exists(COOKIE_FILE): 
+                            vid_opts['cookiefile'] = COOKIE_FILE
+                            
                         with yt_dlp.YoutubeDL(vid_opts) as ydl_vid:
                             info = ydl_vid.extract_info(vid_url, download=False)
                             if not info: continue
                             
-                            # 1. PROVERA DUŽINE
                             duration = info.get("duration", 0) or 0
                             if duration < MIN_DURATION_SECONDS:
                                 print(f"  [ODBIJENO] Prekratko ({duration//60} min): {info.get('title')}")
                                 continue
                             
-                            # 2. PROVERA EMBED-a
                             if not info.get("playable_in_embed", True):
                                 print(f"  [ODBIJENO] Zabranjen embed: {info.get('title')}")
                                 continue
                             
-                            # 3. OBRADA NASLOVA I TMDB
                             raw_title = info.get("title", "")
                             clean_t, year_hint = clean_title(raw_title)
                             
                             print(f"  [FILM] {raw_title} ({duration//60} min) - Tražim TMDB...")
                             tmdb_data = search_tmdb(clean_t)
                             
-                            # Ako TMDB ne nađe, koristimo očišćeni naslov i "Nema opisa."
                             final_title = tmdb_data["title"] if tmdb_data else clean_t
                             final_year = tmdb_data["year"] if tmdb_data else (year_hint or "Nedostupno")
                             final_desc = tmdb_data["description"] if tmdb_data else "Nema opisa."
                             final_genre = tmdb_data["genre"] if tmdb_data else "Domaći film"
                             
-                            # 4. UPIS U BAZU
                             db[vid_id] = {
                                 "video_id": vid_id,
                                 "title": final_title,
@@ -214,7 +211,6 @@ def process_domaci_filmovi():
         except Exception as e:
             print(f"Greška na kanalu {url}: {e}")
 
-    # Snimamo bazu
     save_json(DB_FILE, db)
     print(f"\nUkupno filmova u bazi: {len(db)}")
 
@@ -236,7 +232,7 @@ def process_domaci_filmovi():
         xml_lines.append(f"    <imageUrl>{m.get('imageUrl', '')}</imageUrl>")
         xml_lines.append(f"    <videoId>{m.get('video_id', '')}</videoId>")
         xml_lines.append("  </movie>")
-        xml_lines.append("") # Prazan red za lepši prikaz
+        xml_lines.append("")
         
     xml_lines.append("</category>")
     
