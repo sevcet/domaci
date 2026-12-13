@@ -4,6 +4,7 @@ import re
 import requests
 import yt_dlp
 import base64
+import time
 from rapidfuzz import fuzz
 
 # =====================================================================
@@ -12,7 +13,7 @@ from rapidfuzz import fuzz
 CHANNELS_FILE = "channels.json"
 MOVIES_DB = "domaci_filmovi_baza.json"
 SERIES_DB = "domace_serije_baza.json"
-PROCESSED_FILE = "domace_serije_processed.json" # NOVO: Vodi evidenciju svih viđenih videa
+PROCESSED_FILE = "domace_serije_processed.json" 
 XML_FILE = "domace_serije.xml"
 
 MIN_DURATION_SERIES = 15 * 60
@@ -141,10 +142,9 @@ def search_tmdb_tv(title):
 def process_domace_serije():
     movies_db = load_json(MOVIES_DB, {})
     series_db = load_json(SERIES_DB, {})
-    processed_ids = set(load_json(PROCESSED_FILE, [])) # Učitavamo sve ranije viđene
+    processed_ids = set(load_json(PROCESSED_FILE, []))
     channels = load_json(CHANNELS_FILE, [])
 
-    # Svi ID-jevi koje znamo (filmovi + serije + sve ranije viđeno)
     known_series_ids = set()
     for s_title, s_data in series_db.items():
         for s_num, eps in s_data.get("seasons", {}).items():
@@ -155,13 +155,11 @@ def process_domace_serije():
 
     print(f"Učitano filmova: {len(movies_db)}, serija: {len(series_db)}, poznatih videa: {len(all_known)}")
 
-    # Postavke za brzo čitanje liste videa (flat)
     ydl_opts = {
         'quiet': True,
         'extract_flat': True,
         'playlistend': 5000,
         'ignoreerrors': True,
-        'format': 'none', # Sprečava ffmpeg upozorenja
         'js_runtimes': {'deno': {}},
         'remote_components': ['ejs:github'],
         'extractor_args': {'youtubetab': {'skip': ['authcheck']}}
@@ -185,14 +183,13 @@ def process_domace_serije():
                 
                 print(f"  Ukupno videa na kanalu: {len(entries)}")
                 
-                # === FAZA 1: Brzi filter (samo čitanje naslova, bez mreže za pojedinačne videe) ===
+                # === FAZA 1: Brzi filter ===
                 candidates = []
                 for entry in entries:
                     if not entry: continue
                     vid_id = entry.get("id")
                     if not vid_id: continue
 
-                    # Provera 3-strike
                     if vid_id in all_known:
                         existing_streak += 1
                         if existing_streak >= 3:
@@ -201,16 +198,15 @@ def process_domace_serije():
                         continue
                     else:
                         existing_streak = 0
-                        processed_ids.add(vid_id)  # Pamtimo da smo videli
+                        processed_ids.add(vid_id)
                     
-                    # Uzimamo samo one koji liče na serije
                     title = entry.get("title", "")
                     if is_series_title(title):
                         candidates.append((vid_id, title))
                 
                 print(f"  Pronađeno kandidata (serije): {len(candidates)}")
                 
-                # === FAZA 2: Detaljna obrada (samo za kandidate) ===
+                # === FAZA 2: Detaljna obrada ===
                 for vid_id, title in candidates:
                     vid_url = f"https://www.youtube.com/watch?v={vid_id}"
                     
@@ -218,7 +214,7 @@ def process_domace_serije():
                         vid_opts = {
                             'quiet': True,
                             'skip_download': True,
-                            'format': 'none',
+                            'ignore_no_formats_error': True, # OVO JE KLJUČNA ISPRAVKA
                             'js_runtimes': {'deno': {}},
                             'remote_components': ['ejs:github'],
                         }
@@ -262,8 +258,8 @@ def process_domace_serije():
                                 })
                             
                             total_processed += 1
+                            time.sleep(0.5) # Mala pauza da ne bombardujemo YouTube
                             
-                            # === AUTOMATSKO ČUVANJE NA SVAKIH 100 ===
                             if total_processed % 100 == 0:
                                 save_json(SERIES_DB, series_db)
                                 save_json(PROCESSED_FILE, list(processed_ids))
@@ -274,7 +270,6 @@ def process_domace_serije():
         except Exception as e:
             print(f"Greška na kanalu {url}: {e}")
 
-    # Finalno čuvanje
     save_json(SERIES_DB, series_db)
     save_json(PROCESSED_FILE, list(processed_ids))
     print(f"\nUkupno serija u bazi: {len(series_db)}")
