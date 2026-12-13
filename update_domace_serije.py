@@ -12,6 +12,7 @@ from rapidfuzz import fuzz
 CHANNELS_FILE = "channels.json"
 MOVIES_DB = "domaci_filmovi_baza.json"
 SERIES_DB = "domace_serije_baza.json"
+PROCESSED_FILE = "domace_serije_processed.json" # NOVO: Vodi evidenciju svih viđenih videa
 XML_FILE = "domace_serije.xml"
 
 MIN_DURATION_SERIES = 15 * 60
@@ -36,64 +37,8 @@ TMDB_GENRES = {
 }
 
 # =====================================================================
-# PAMETNI PARSER ZA NASLOVE (RTS FORMAT I OSTALO)
+# POMOĆNE FUNKCIJE
 # =====================================================================
-def extract_series_info(raw_title: str):
-    t = raw_title.replace("–", "-").strip()
-    
-    season = 1
-    episode = 1
-    base = t
-    
-    # 1. Pronalazimo Sezonu (bilo da pise "Sezona 3", "S03" ili "S3")
-    m_season = re.search(r'(?i)(?:sezona|season|s)\s*(\d+)', t)
-    if m_season:
-        season = int(m_season.group(1))
-    
-    # 2. Pronalazimo Epizodu (bilo da pise "Epizoda 8", "Ep 8" ili "E08")
-    m_episode = re.search(r'(?i)(?:epizoda|episode|ep|e)\s*(\d+)', t)
-    if m_episode:
-        episode = int(m_episode.group(1))
-    else:
-        # Mozda je format 1x05
-        m_x = re.search(r'\b(\d+)\s*x\s*(\d+)\b', t, flags=re.I)
-        if m_x:
-            season = int(m_x.group(1))
-            episode = int(m_x.group(2))
-            
-    # 3. Ciscenje imena serije
-    if "|" in t:
-        # Ako ima uspravnu crtu (|), uzimamo SAMO prvi deo (Ulica lipa)
-        base = t.split("|")[0].strip()
-    else:
-        # Ako nema crte, secamo sve od reci Sezona, Epizoda, SxxExx
-        match = re.search(r'(?i)(?:sezona|season|s\s*\d+e\s*\d+|epizoda|episode|ep\s*\d+|e\s*\d+)', t)
-        if match:
-            base = t[:match.start()].strip(" -|_")
-        else:
-            # Fallback - sklanjamo sve iza crtice
-            base = t.split(" - ")[0].strip()
-            
-    # Dodatno ciscenje base-a (zagrade, crtice na kraju)
-    base = re.sub(r'\(.*?\)', '', base)
-    base = re.sub(r'\s+', ' ', base).strip(' -|_')
-    
-    return base, season, episode
-
-def is_series_title(title: str) -> bool:
-    patterns = [
-        r"(?i)epizoda\s*\d+",
-        r"(?i)sezona\s*\d+",
-        r"(?i)\bep\s*\d+\b",
-        r"(?i)\bep\d+\b",
-        r"(?i)s\d+e\d+",
-        r"(?i)\d+\s*x\s*\d+"
-    ]
-    for pat in patterns:
-        if re.search(pat, title):
-            return True
-    return False
-
 def load_json(path, default):
     if os.path.exists(path):
         try:
@@ -113,17 +58,57 @@ def latinize(s):
         s = s.replace(c, r)
     return s
 
+def extract_series_info(raw_title: str):
+    t = raw_title.replace("–", "-").strip()
+    season, episode = 1, 1
+    base = t
+
+    m_season = re.search(r'(?i)(?:sezona|season|s)\s*(\d+)', t)
+    if m_season: season = int(m_season.group(1))
+    
+    m_episode = re.search(r'(?i)(?:epizoda|episode|ep|e)\s*(\d+)', t)
+    if m_episode: episode = int(m_episode.group(1))
+    else:
+        m_x = re.search(r'\b(\d+)\s*x\s*(\d+)\b', t, flags=re.I)
+        if m_x:
+            season = int(m_x.group(1))
+            episode = int(m_x.group(2))
+
+    if "|" in t:
+        base = t.split("|")[0].strip()
+    else:
+        match = re.search(r'(?i)(?:sezona|season|s\s*\d+e\s*\d+|epizoda|episode|ep\s*\d+|e\s*\d+)', t)
+        if match:
+            base = t[:match.start()].strip(" -|_")
+        else:
+            base = t.split(" - ")[0].strip()
+            
+    base = re.sub(r'\(.*?\)', '', base)
+    base = re.sub(r'\s+', ' ', base).strip(' -|_')
+    return base, season, episode
+
+def is_series_title(title: str) -> bool:
+    patterns = [
+        r"(?i)epizoda\s*\d+",
+        r"(?i)sezona\s*\d+",
+        r"(?i)\bep\s*\d+\b",
+        r"(?i)\bep\d+\b",
+        r"(?i)s\d+e\d+",
+        r"(?i)\d+\s*x\s*\d+"
+    ]
+    for pat in patterns:
+        if re.search(pat, title):
+            return True
+    return False
+
 def search_tmdb_tv(title):
     if not TMDB_API_KEY:
         return None
-        
     url = "https://api.themoviedb.org/3/search/tv"
     params = {"api_key": TMDB_API_KEY, "query": title, "language": "sr-RS"}
-    
     try:
         r = requests.get(url, params=params, timeout=10)
         results = r.json().get("results", [])
-        
         if results:
             best_match = results[0]
             if len(results) > 1:
@@ -136,12 +121,9 @@ def search_tmdb_tv(title):
                         best_match = res
 
             genre_names = [TMDB_GENRES.get(gid, "Nepoznato") for gid in best_match.get("genre_ids", [])]
-            
             desc = best_match.get("overview", "").strip()
-            if not desc:
-                desc = "Nema opisa."
-            else:
-                desc = latinize(desc)
+            if not desc: desc = "Nema opisa."
+            else: desc = latinize(desc)
 
             return {
                 "title": latinize(best_match.get("name", title)),
@@ -151,7 +133,6 @@ def search_tmdb_tv(title):
             }
     except Exception as e:
         print(f"TMDB greška: {e}")
-    
     return None
 
 # =====================================================================
@@ -160,22 +141,27 @@ def search_tmdb_tv(title):
 def process_domace_serije():
     movies_db = load_json(MOVIES_DB, {})
     series_db = load_json(SERIES_DB, {})
+    processed_ids = set(load_json(PROCESSED_FILE, [])) # Učitavamo sve ranije viđene
     channels = load_json(CHANNELS_FILE, [])
 
-    known_ids = set(movies_db.keys())
+    # Svi ID-jevi koje znamo (filmovi + serije + sve ranije viđeno)
+    known_series_ids = set()
     for s_title, s_data in series_db.items():
         for s_num, eps in s_data.get("seasons", {}).items():
             for ep in eps:
-                known_ids.add(ep["video_id"])
+                known_series_ids.add(ep["video_id"])
+    
+    all_known = known_series_ids | processed_ids | set(movies_db.keys())
 
-    print(f"Učitano {len(movies_db)} filmova i {len(series_db)} serija.")
-    print(f"Ukupno poznatih videa: {len(known_ids)}")
+    print(f"Učitano filmova: {len(movies_db)}, serija: {len(series_db)}, poznatih videa: {len(all_known)}")
 
+    # Postavke za brzo čitanje liste videa (flat)
     ydl_opts = {
         'quiet': True,
         'extract_flat': True,
         'playlistend': 5000,
         'ignoreerrors': True,
+        'format': 'none', # Sprečava ffmpeg upozorenja
         'js_runtimes': {'deno': {}},
         'remote_components': ['ejs:github'],
         'extractor_args': {'youtubetab': {'skip': ['authcheck']}}
@@ -183,11 +169,12 @@ def process_domace_serije():
     if os.path.exists(COOKIE_FILE):
         ydl_opts['cookiefile'] = COOKIE_FILE
 
+    total_processed = 0
+
     for ch in channels:
         url = ch.get("url")
         if not url: continue
         
-        # NE BRISEMO /videos, yt-dlp ga koristi da direktno ucita listu videa
         print(f"\nSkeniram kanal: {url}")
         existing_streak = 0
         
@@ -196,58 +183,62 @@ def process_domace_serije():
                 channel_info = ydl.extract_info(url, download=False)
                 entries = channel_info.get('entries', []) if channel_info else []
                 
-                if len(entries) == 0:
-                    print(f"  [UPOZORENJE] Kanal nije vratio nijedan video (404 ili blokada).")
+                print(f"  Ukupno videa na kanalu: {len(entries)}")
                 
+                # === FAZA 1: Brzi filter (samo čitanje naslova, bez mreže za pojedinačne videe) ===
+                candidates = []
                 for entry in entries:
                     if not entry: continue
                     vid_id = entry.get("id")
                     if not vid_id: continue
 
-                    if vid_id in known_ids:
+                    # Provera 3-strike
+                    if vid_id in all_known:
                         existing_streak += 1
                         if existing_streak >= 3:
-                            print("  -> Pronađena 3 uzastopna videa iz baze. Preskačem ostatak kanala.")
+                            print("  -> 3 uzastopna poznata videa. Prekidam kanal.")
                             break
                         continue
                     else:
                         existing_streak = 0
-
+                        processed_ids.add(vid_id)  # Pamtimo da smo videli
+                    
+                    # Uzimamo samo one koji liče na serije
+                    title = entry.get("title", "")
+                    if is_series_title(title):
+                        candidates.append((vid_id, title))
+                
+                print(f"  Pronađeno kandidata (serije): {len(candidates)}")
+                
+                # === FAZA 2: Detaljna obrada (samo za kandidate) ===
+                for vid_id, title in candidates:
                     vid_url = f"https://www.youtube.com/watch?v={vid_id}"
                     
                     try:
                         vid_opts = {
-                            'quiet': True, 
+                            'quiet': True,
                             'skip_download': True,
+                            'format': 'none',
                             'js_runtimes': {'deno': {}},
                             'remote_components': ['ejs:github'],
-                            'extractor_args': {'youtubetab': {'skip': ['authcheck']}}
                         }
-                        if os.path.exists(COOKIE_FILE): 
+                        if os.path.exists(COOKIE_FILE):
                             vid_opts['cookiefile'] = COOKIE_FILE
                             
                         with yt_dlp.YoutubeDL(vid_opts) as ydl_vid:
                             info = ydl_vid.extract_info(vid_url, download=False)
                             if not info: continue
                             
-                            raw_title = info.get("title", "")
-                            
-                            if not is_series_title(raw_title):
-                                continue
-                                
                             duration = info.get("duration", 0) or 0
                             if duration < MIN_DURATION_SERIES:
                                 continue
                             
-                            # Koristimo novi, pametni parser
-                            series_name, season_num, episode_num = extract_series_info(raw_title)
-                            
-                            print(f"  [SERIJA] {series_name} S{season_num}E{episode_num} ({duration//60} min)")
+                            series_name, season_num, episode_num = extract_series_info(title)
+                            print(f"  [SERIJA] {series_name} S{season_num}E{episode_num} ({duration//60}m)")
                             
                             if series_name not in series_db:
                                 print(f"    - Nova serija! Tražim TMDB...")
                                 tmdb_data = search_tmdb_tv(series_name)
-                                
                                 series_db[series_name] = {
                                     "title": tmdb_data["title"] if tmdb_data else series_name,
                                     "year": tmdb_data["year"] if tmdb_data else "Nedostupno",
@@ -264,27 +255,35 @@ def process_domace_serije():
                                 series_db[series_name]["seasons"][str(season_num)].append({
                                     "video_id": vid_id,
                                     "episode_number": episode_num,
-                                    "title": raw_title,
+                                    "title": title,
                                     "duration": duration,
                                     "view_count": info.get("view_count", 0),
                                     "imageUrl": f"https://img.youtube.com/vi/{vid_id}/0.jpg"
                                 })
-                                known_ids.add(vid_id)
+                            
+                            total_processed += 1
+                            
+                            # === AUTOMATSKO ČUVANJE NA SVAKIH 100 ===
+                            if total_processed % 100 == 0:
+                                save_json(SERIES_DB, series_db)
+                                save_json(PROCESSED_FILE, list(processed_ids))
+                                print(f"  [CHECKPOINT] Sačuvano. Ukupno obrađeno: {total_processed}")
+                                
                     except Exception as e:
                         pass
         except Exception as e:
             print(f"Greška na kanalu {url}: {e}")
 
+    # Finalno čuvanje
     save_json(SERIES_DB, series_db)
+    save_json(PROCESSED_FILE, list(processed_ids))
     print(f"\nUkupno serija u bazi: {len(series_db)}")
 
     # =====================================================================
-    # GENERISANJE XML-a (U tvom starom formatu!)
+    # GENERISANJE XML-a
     # =====================================================================
     print("Generišem domace_serije.xml...")
-    
     sorted_series = sorted(series_db.items(), key=lambda x: str(x[1].get("year", "0")), reverse=True)
-    
     xml_lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<category name="Domace serije">']
     
     for s_name, s_data in sorted_series:
@@ -299,26 +298,21 @@ def process_domace_serije():
         xml_lines.append("    <seasons>")
         for season_num in sorted(s_data["seasons"].keys(), key=int):
             xml_lines.append(f'      <season number="{season_num}">')
-            
             episodes = sorted(s_data["seasons"][season_num], key=lambda x: x["episode_number"])
             for ep in episodes:
                 xml_lines.append("        <episode>")
-                # Tvoj stari XML je imao PRAZAN title tag ovde
                 xml_lines.append("          <title></title>")
                 xml_lines.append(f"          <imageUrl>{ep.get('imageUrl', '')}</imageUrl>")
                 xml_lines.append(f"          <videoId>{ep.get('video_id', '')}</videoId>")
                 xml_lines.append("        </episode>")
-                
             xml_lines.append("      </season>")
         xml_lines.append("    </seasons>")
         xml_lines.append("  </movie>")
         xml_lines.append("")
         
     xml_lines.append("</category>")
-    
     with open(XML_FILE, "w", encoding="utf-8") as f:
         f.write("\n".join(xml_lines))
-        
     print(f"✅ Uspešno generisan {XML_FILE}!")
 
 if __name__ == "__main__":
