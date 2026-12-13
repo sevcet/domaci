@@ -60,32 +60,51 @@ def latinize(s):
     return s
 
 def extract_series_info(raw_title: str):
+    """Potpuno nova, poboljšana funkcija za čišćenje naslova."""
     t = raw_title.replace("–", "-").strip()
     season, episode = 1, 1
-    base = t
-
+    
+    # 1. Pronalazimo Sezonu
     m_season = re.search(r'(?i)(?:sezona|season|s)\s*(\d+)', t)
     if m_season: season = int(m_season.group(1))
     
-    m_episode = re.search(r'(?i)(?:epizoda|episode|ep|e)\s*(\d+)', t)
-    if m_episode: episode = int(m_episode.group(1))
+    # 2. Pronalazimo Epizodu
+    m_episode = re.search(r'(?i)(?:epizoda|episode|ep\s*|e\s*)\s*(\d+)', t)
+    if m_episode: 
+        episode = int(m_episode.group(1))
     else:
         m_x = re.search(r'\b(\d+)\s*x\s*(\d+)\b', t, flags=re.I)
         if m_x:
             season = int(m_x.group(1))
             episode = int(m_x.group(2))
-
-    if "|" in t:
-        base = t.split("|")[0].strip()
-    else:
-        match = re.search(r'(?i)(?:sezona|season|s\s*\d+e\s*\d+|epizoda|episode|ep\s*\d+|e\s*\d+)', t)
-        if match:
-            base = t[:match.start()].strip(" -|_")
-        else:
-            base = t.split(" - ")[0].strip()
             
+    # 3. Ciscenje imena serije
+    base = t
+    
+    # Skidamo sve posle dvostruke kose crte (//)
+    if "//" in base:
+        base = base.split("//")[0].strip()
+        
+    # Skidamo sve posle uspravne crte (|)
+    if "|" in base:
+        base = base.split("|")[0].strip()
+        
+    # Skidamo sve posle obicne crtice (-)
+    if " - " in base:
+        parts = base.split(" - ")
+        if len(parts[0].strip()) > 2: # Ako je deo pre crtice smislen
+            base = parts[0].strip()
+            
+    # Ako je ostala rec Epizoda/Sezona u imenu, seci tu
+    match = re.search(r'(?i)(?:sezona|season|s\s*\d+e\s*\d+|epizoda|episode|ep\s*\d+|e\s*\d+)', base)
+    if match:
+        base = base[:match.start()].strip(" -|_")
+        
+    # Finalno ciscenje (zagrade, navodnici, visak razmaka)
     base = re.sub(r'\(.*?\)', '', base)
+    base = re.sub(r'[\"\']', '', base) 
     base = re.sub(r'\s+', ' ', base).strip(' -|_')
+    
     return base, season, episode
 
 def is_series_title(title: str) -> bool:
@@ -214,7 +233,7 @@ def process_domace_serije():
                         vid_opts = {
                             'quiet': True,
                             'skip_download': True,
-                            'ignore_no_formats_error': True, # OVO JE KLJUČNA ISPRAVKA
+                            'ignore_no_formats_error': True, # Resava "Requested format not available"
                             'js_runtimes': {'deno': {}},
                             'remote_components': ['ejs:github'],
                         }
