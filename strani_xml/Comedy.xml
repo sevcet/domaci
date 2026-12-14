@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<category name="Comedy">
+    <movie>
+        <title>Les gros malins</title>
+        <year>1969</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Paul Blanc runs a butcher's shop with his Neapolitan wife, the vivacious Giulia. One night, thanks to sleeping pills received from his brother in Argentina, he dreams of horse racing and sees in his dream the order of arrival of the horses. Giulia praises her husband's gift at the local café. But the turfmen dissuade her from betting on the nags chosen by Paul, who they consider to be real losers! But her vision proves to be right. When her secret is discovered, everyone wants to buy this miracle medicine. But the product is no longer manufactured, as it is considered dangerous and has been banned by the authorities.</description>
+        <imageUrl>https://img.youtube.com/vi/SHKgn4vDNoU/0.jpg</imageUrl>
+        <videoId>SHKgn4vDNoU</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>fr</sub>
+            <sub>en</sub>
+            <sub>pt</sub>
+            <sub>es</sub>
+            <sub>it</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>fr</audio>
+            <audio>fr-FR</audio>
+            <audio>en-US</audio>
+        </available_audio>
+    </movie>
+</category>

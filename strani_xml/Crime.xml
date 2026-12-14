@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<category name="Crime">
+    <movie>
+        <title>Paper Bullets</title>
+        <year>2000</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>Alcoholic cop John Rourke finds a trail of corruption after a gunman opens fire on a police conference.</description>
+        <imageUrl>https://img.youtube.com/vi/vdIcVfSfSX0/0.jpg</imageUrl>
+        <videoId>vdIcVfSfSX0</videoId>
+        <available_subtitles>
+            <sub>zh</sub>
+            <sub>ko</sub>
+            <sub>en</sub>
+            <sub>nl</sub>
+            <sub>el</sub>
+            <sub>it</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>cs</sub>
+            <sub>sw</sub>
+            <sub>fil</sub>
+            <sub>id</sub>
+            <sub>da</sub>
+            <sub>sr</sub>
+            <sub>fi</sub>
+            <sub>fr</sub>
+            <sub>de</sub>
+            <sub>te</sub>
+            <sub>vi</sub>
+            <sub>iw</sub>
+            <sub>no</sub>
+            <sub>tr</sub>
+            <sub>ja</sub>
+            <sub>bg</sub>
+            <sub>ro</sub>
+            <sub>ar</sub>
+            <sub>ru</sub>
+            <sub>pt</sub>
+            <sub>ms</sub>
+            <sub>es</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>pl</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+</category>
