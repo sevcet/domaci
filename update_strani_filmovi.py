@@ -35,15 +35,49 @@ if YT_COOKIES_B64:
     except Exception as e:
         print(f"⚠️ Greška pri učitavanju kolačića: {e}")
 
+# Proširena mapa žanrova (uključuje reči sa YouTube naslova)
 FINAL_GENRE_MAP = {
-    "action": "Action", "adventure": "Action", "war": "Action",
-    "comedy": "Comedy", "drama": "Drama", "history": "Drama", "tv movie": "Drama",
-    "thriller": "Thriller", "mystery": "Thriller", "horror": "Horror",
-    "romance": "Romance", "music": "Romance", "musical": "Romance",
-    "scifi": "SciFi", "sci-fi": "SciFi", "sci fi": "SciFi", "sf": "SciFi", "science fiction": "SciFi", "fantasy": "SciFi",
-    "crime": "Crime", "documentary": "Documentary", "western": "Western",
-    "family": "Family", "animation": "Family", "christmas": "Family", "holiday": "Family", "xmas": "Family", "seasonal": "Family", "festive": "Family",
-    "classics": "Classics"
+    "action": "Action",
+    "adventure": "Action",
+    "war": "Action",
+    "western": "Western",
+    "comedy": "Comedy",
+    "dark comedy": "Comedy",
+    "romantic comedy": "Comedy",
+    "drama": "Drama",
+    "history": "Drama",
+    "period drama": "Drama",
+    "true story": "Drama",
+    "sports": "Drama",
+    "teen": "Drama",
+    "tv movie": "Drama",
+    "thriller": "Thriller",
+    "mystery": "Thriller",
+    "suspense": "Thriller",
+    "horror": "Horror",
+    "found footage": "Horror",
+    "romance": "Romance",
+    "romantic": "Romance",
+    "passion": "Romance",
+    "music": "Romance",
+    "musical": "Romance",
+    "scifi": "SciFi",
+    "sci-fi": "SciFi",
+    "sci fi": "SciFi",
+    "sf": "SciFi",
+    "science fiction": "SciFi",
+    "fantasy": "SciFi",
+    "crime": "Crime",
+    "documentary": "Documentary",
+    "family": "Family",
+    "animation": "Family",
+    "christmas": "Family",
+    "holiday": "Family",
+    "xmas": "Family",
+    "seasonal": "Family",
+    "festive": "Family",
+    "kids": "Family",
+    "classics": "Classics",
 }
 
 # =====================================================================
@@ -63,17 +97,59 @@ def save_json(path, data):
         json.dump(data, f, ensure_ascii=False, indent=2)
 
 def normalize_genre(g):
-    if not g: return "Drama"
-    return FINAL_GENRE_MAP.get(g.strip().lower(), "Drama")
+    if not g:
+        return "Drama"
+    g = g.strip().lower()
+    return FINAL_GENRE_MAP.get(g, "Drama")
 
-def clean_title(title):
-    title = re.sub(r'\[.*?\]|\(.*?\)', '', title)
-    title = re.sub(r'(?i)\b(full movie|full film|film|movie|official trailer|trailer|sa prevodom|with subtitles|eng sub|hd|4k|1080p|720p|remastered)\b', '', title)
-    return title.strip()
+def detect_genre_from_title(raw_title):
+    """Izvlači žanr iz YouTube naslova (npr. '| HORROR, THRILLER |')."""
+    parts = [p.strip() for p in raw_title.split('|')]
+    # Prvo gledamo srednje delove (između prve i poslednje crte)
+    middle_parts = parts[1:-1] if len(parts) > 2 else parts[1:] if len(parts) == 2 else []
+    
+    for part in middle_parts:
+        # Delimo po zarezu da uzmemo prvi žanr
+        for token in part.split(','):
+            token = token.strip().lower()
+            if token in FINAL_GENRE_MAP:
+                return FINAL_GENRE_MAP[token]
+    
+    # Ako nema u crtama, pretražujemo ceo naslov
+    low = raw_title.lower()
+    # Sortiramo ključeve po dužini (duži imaju prednost, npr. "science fiction" pre "fiction")
+    for key in sorted(FINAL_GENRE_MAP.keys(), key=len, reverse=True):
+        if re.search(r'\b' + re.escape(key) + r'\b', low):
+            return FINAL_GENRE_MAP[key]
+    return None
+
+def clean_title(raw_title):
+    """Čisti naslov za TMDB pretragu i prikaz."""
+    # Uzimamo samo deo pre prve uspravne crte
+    t = raw_title.split('|')[0].strip()
+    
+    # Sklanjamo emodžije i specijalne simbole
+    t = "".join(ch for ch in t if ch.isalnum() or ch in " -:'&,.!?()[]")
+    
+    # Sklanjamo zagrade i sve u njima
+    t = re.sub(r'\[.*?\]|\(.*?\)', '', t)
+    
+    # Sklanjamo nepotrebne fraze
+    unwanted = [
+        r'full movie', r'full film', r'official trailer', r'trailer',
+        r'sa prevodom', r'with subtitles', r'eng sub', r'engsub',
+        r'english sub', r'english subtitles', r'closed captions',
+        r'uhd', r'hd', r'4k', r'1080p', r'720p', r'remastered'
+    ]
+    for pat in unwanted:
+        t = re.sub(pat, '', t, flags=re.I)
+        
+    t = re.sub(r'\s+', ' ', t).strip(' -|_')
+    return t
 
 def extract_subtitles_and_audio(info):
     subtitles = info.get("subtitles", {}) or {}
-    clean_subs = list(set([k.split('-')[0] for k in subtitles.keys() if k]))
+    clean_subs = sorted(list(set([k.split('-')[0] for k in subtitles.keys() if k])))
     
     formats = info.get("formats", [])
     audio_tracks = set()
@@ -83,7 +159,7 @@ def extract_subtitles_and_audio(info):
             if lang not in ["unknown", None, "", -1]:
                 audio_tracks.add(lang)
     
-    return clean_subs, list(audio_tracks) if audio_tracks else ["default"]
+    return clean_subs, sorted(list(audio_tracks)) if audio_tracks else ["default"]
 
 def search_tmdb(title):
     if not TMDB_API_KEY:
@@ -100,20 +176,27 @@ def search_tmdb(title):
             details = requests.get(d_url, timeout=10).json()
             
             genres = details.get("genres", [])
-            genre_name = genres[0]["name"] if genres else "Drama"
-            
+            mapped_genres = [normalize_genre(g["name"]) for g in genres]
+            # Uzimamo prvi žanr koji nije "Drama", ako postoji; inače prvi
+            chosen_genre = "Drama"
+            for mg in mapped_genres:
+                if mg != "Drama":
+                    chosen_genre = mg
+                    break
+            if mapped_genres and chosen_genre == "Drama":
+                chosen_genre = mapped_genres[0]
+                
             return {
                 "title": details.get("title", title),
                 "year": details.get("release_date", "")[:4] if details.get("release_date") else "Nedostupno",
                 "description": details.get("overview", "Nema opisa."),
-                "genre": normalize_genre(genre_name)
+                "genre": chosen_genre
             }
     except Exception:
         pass
     return None
 
 def safe_extract(ydl, url, retries=3):
-    """Pametno izvlačenje sa retry logikom za 429 greške."""
     for attempt in range(retries):
         try:
             return ydl.extract_info(url, download=False)
@@ -130,21 +213,128 @@ def safe_extract(ydl, url, retries=3):
     return None
 
 # =====================================================================
-# NOVA ROTACIJA PO TIMESTAMPU
+# POPRAVKA POSTOJEĆE BAZE (896 FILMOVA)
+# =====================================================================
+def repair_existing_db(db):
+    """Prolazi kroz postojeću bazu i popravlja naslove/žanrove/opise."""
+    repaired = 0
+    total = len(db)
+    print(f"\n🔧 Popravljam postojeću bazu ({total} filmova)...")
+    
+    for idx, (vid_id, m) in enumerate(db.items(), 1):
+        raw_title = m.get("title", "")
+        needs_repair = (
+            "|" in raw_title or
+            m.get("genre") == "Drama" or
+            m.get("description") in ["Nema opisa.", ""]
+        )
+        
+        if not needs_repair:
+            continue
+            
+        detected_genre = detect_genre_from_title(raw_title)
+        clean_t = clean_title(raw_title)
+        
+        # Ako je naslov čist, probaj TMDB ponovo
+        tmdb_data = search_tmdb(clean_t) if clean_t else None
+        
+        if tmdb_data:
+            m["title"] = tmdb_data["title"]
+            m["year"] = tmdb_data["year"]
+            m["description"] = tmdb_data["description"]
+            # Ako TMDB vrati Dramu, a YouTube kaže npr. Horror, koristi YouTube
+            if tmdb_data["genre"] == "Drama" and detected_genre:
+                m["genre"] = detected_genre
+            else:
+                m["genre"] = tmdb_data["genre"]
+        else:
+            m["title"] = clean_t
+            m["genre"] = detected_genre if detected_genre else "Drama"
+        
+        repaired += 1
+        if repaired % 50 == 0:
+            save_json(DB_FILE, db)
+            print(f"   🔧 Popravljeno {repaired}/{total}...")
+            time.sleep(0.3)
+            
+    print(f"✅ Popravljeno ukupno: {repaired} filmova.")
+    return db
+
+# =====================================================================
+# GENERISANJE XML FAJLOVA (OBIČNI + TOP 100)
+# =====================================================================
+def indent_xml(elem, level=0):
+    i = "\n" + level * "    "
+    if len(elem):
+        if not elem.text or not elem.text.strip():
+            elem.text = i + "    "
+        for e in elem:
+            indent_xml(e, level + 1)
+        if not e.tail or not e.tail.strip():
+            e.tail = i
+    if level and (not elem.tail or not elem.tail.strip()):
+        elem.tail = i
+
+def build_xml_root(genre, movies):
+    root = ET.Element("category")
+    root.set("name", genre)
+    
+    for m in movies:
+        movie_el = ET.SubElement(root, "movie")
+        ET.SubElement(movie_el, "title").text = m.get("title", "")
+        ET.SubElement(movie_el, "year").text = str(m.get("year", ""))
+        ET.SubElement(movie_el, "genre").text = genre
+        ET.SubElement(movie_el, "type").text = "film"
+        ET.SubElement(movie_el, "description").text = m.get("description", "")
+        ET.SubElement(movie_el, "imageUrl").text = m.get("imageUrl", "")
+        ET.SubElement(movie_el, "videoId").text = m.get("video_id", "")
+        
+        subs_parent = ET.SubElement(movie_el, "available_subtitles")
+        for s in m.get("available_subtitles", []):
+            ET.SubElement(subs_parent, "sub").text = s
+            
+        audio_parent = ET.SubElement(movie_el, "available_audio")
+        for a in m.get("available_audio_tracks", []):
+            ET.SubElement(audio_parent, "audio").text = a
+            
+    indent_xml(root)
+    return root
+
+def generate_all_xml(db):
+    print("\n📝 Generišem XML fajlove po žanrovima...")
+    os.makedirs(XML_DIR, exist_ok=True)
+    
+    grouped = {}
+    for m in db.values():
+        g = normalize_genre(m.get("genre", ""))
+        grouped.setdefault(g, []).append(m)
+        
+    for genre, movies in grouped.items():
+        # 1) OBICAN XML - sortiran po gledanosti (view_count)
+        by_views = sorted(movies, key=lambda x: int(x.get("view_count", 0) or 0), reverse=True)
+        root_views = build_xml_root(genre, by_views)
+        out_views = os.path.join(XML_DIR, f"{genre}.xml")
+        ET.ElementTree(root_views).write(out_views, encoding="utf-8", xml_declaration=True)
+        print(f"   → {out_views} ({len(by_views)} filmova)")
+        
+        # 2) TOP 100 XML - sortiran po datumu objave (upload_date), najnoviji prvi
+        by_date = sorted(movies, key=lambda x: str(x.get("upload_date", "00000000")), reverse=True)
+        top100 = by_date[:100]
+        root_top = build_xml_root(genre, top100)
+        out_top = os.path.join(XML_DIR, f"{genre}_100.xml")
+        ET.ElementTree(root_top).write(out_top, encoding="utf-8", xml_declaration=True)
+        print(f"   → {out_top} ({len(top100)} filmova)")
+
+# =====================================================================
+# ROTACIJA KANALA
 # =====================================================================
 def get_channels_to_process(channels, state):
-    """Vraća listu kanala za obradu - sortirano po timestampu (najstariji prvi)."""
     timestamps = state.get("channel_timestamps", {})
-    
     def sort_key(ch):
         url = ch.get("url", "")
-        ts = timestamps.get(url, "")  # Prazan string = nikad obrađen = prvi na listi
-        return ts
-    
+        return timestamps.get(url, "")
     sorted_channels = sorted(channels, key=sort_key)
-    to_process = sorted_channels[:CHANNELS_PER_RUN]
-    
-    return to_process
+    return sorted_channels[:CHANNELS_PER_RUN]
 
 # =====================================================================
 # GLAVNA LOGIKA
@@ -155,15 +345,20 @@ def process_strani_filmovi():
     channels = load_json(CHANNELS_FILE, [])
     state = load_json(STATE_FILE, {"channel_timestamps": {}})
 
+    # --- POPRAVKA POSTOJEĆE BAZE (samo jednom) ---
+    if not state.get("db_repaired_v2", False) and db:
+        db = repair_existing_db(db)
+        save_json(DB_FILE, db)
+        state["db_repaired_v2"] = True
+        save_json(STATE_FILE, state)
+
     known_ids = set(db.keys()) | processed_ids
 
-    # NOVO: Rotacija po timestampu
     channels_to_process = get_channels_to_process(channels, state)
-    
     new_channels = [ch for ch in channels_to_process 
                     if ch.get("url") not in state.get("channel_timestamps", {})]
 
-    print(f"📊 Stanje: {len(db)} filmova u bazi, {len(known_ids)} poznatih videa")
+    print(f"\n📊 Stanje: {len(db)} filmova u bazi, {len(known_ids)} poznatih videa")
     print(f"📺 Kanali za obradu u ovom pokretanju ({len(channels_to_process)}):")
     for ch in channels_to_process:
         marker = "🆕" if ch in new_channels else "♻️"
@@ -250,14 +445,24 @@ def process_strani_filmovi():
                             
                             raw_title = info.get("title", "")
                             clean_t = clean_title(raw_title)
+                            detected_genre = detect_genre_from_title(raw_title)
                             print(f"   [{idx}/{len(candidates)}] 🎬 {clean_t} ({duration//60}m, {len(subs)} titlova)")
                             
                             tmdb_data = search_tmdb(clean_t)
                             
-                            final_title = tmdb_data["title"] if tmdb_data else clean_t
-                            final_year = tmdb_data["year"] if tmdb_data else (info.get("upload_date", "")[:4] or "Nedostupno")
-                            final_desc = tmdb_data["description"] if tmdb_data else "Nema opisa."
-                            final_genre = tmdb_data["genre"] if tmdb_data else "Drama"
+                            if tmdb_data:
+                                final_title = tmdb_data["title"]
+                                final_year = tmdb_data["year"]
+                                final_desc = tmdb_data["description"]
+                                if tmdb_data["genre"] == "Drama" and detected_genre:
+                                    final_genre = detected_genre
+                                else:
+                                    final_genre = tmdb_data["genre"]
+                            else:
+                                final_title = clean_t
+                                final_year = (info.get("upload_date", "")[:4] or "Nedostupno")
+                                final_desc = "Nema opisa."
+                                final_genre = detected_genre if detected_genre else "Drama"
                             
                             db[vid_id] = {
                                 "video_id": vid_id,
@@ -286,7 +491,6 @@ def process_strani_filmovi():
         except Exception as e:
             print(f"   Greška na kanalu: {e}")
         
-        # NOVO: Ažuriraj timestamp za ovaj kanal (i ako je pukao, da se ne vrti u krug)
         state.setdefault("channel_timestamps", {})[url] = datetime.now().isoformat()
 
     save_json(DB_FILE, db)
@@ -296,44 +500,7 @@ def process_strani_filmovi():
     print(f"\n✅ Obrađeno u ovom pokretanju: {total_processed} novih filmova")
     print(f"📊 Ukupno filmova u bazi: {len(db)}")
 
-    # GENERISANJE XML-a
-    print("\n📝 Generišem XML fajlove po žanrovima...")
-    os.makedirs(XML_DIR, exist_ok=True)
-    
-    grouped = {}
-    for m in db.values():
-        g = m.get("genre", "Drama")
-        grouped.setdefault(g, []).append(m)
-
-    for genre, movies in grouped.items():
-        movies.sort(key=lambda x: x.get("view_count", 0), reverse=True)
-        
-        root = ET.Element("category")
-        root.set("name", genre)
-        
-        for m in movies:
-            movie_el = ET.SubElement(root, "movie")
-            ET.SubElement(movie_el, "title").text = m.get("title", "")
-            ET.SubElement(movie_el, "year").text = str(m.get("year", ""))
-            ET.SubElement(movie_el, "genre").text = genre
-            ET.SubElement(movie_el, "type").text = "film"
-            ET.SubElement(movie_el, "description").text = m.get("description", "")
-            ET.SubElement(movie_el, "imageUrl").text = m.get("imageUrl", "")
-            ET.SubElement(movie_el, "videoId").text = m.get("video_id", "")
-            
-            subs_parent = ET.SubElement(movie_el, "available_subtitles")
-            for s in m.get("available_subtitles", []):
-                ET.SubElement(subs_parent, "sub").text = s
-                
-            audio_parent = ET.SubElement(movie_el, "available_audio")
-            for a in m.get("available_audio_tracks", []):
-                ET.SubElement(audio_parent, "audio").text = a
-                
-        ET.indent(root, space="    ", level=0)
-        out_path = os.path.join(XML_DIR, f"{genre}.xml")
-        ET.ElementTree(root).write(out_path, encoding="utf-8", xml_declaration=True)
-        print(f"   → {out_path} ({len(movies)} filmova)")
-
+    generate_all_xml(db)
     print("✅ Završeno!")
 
 if __name__ == "__main__":
