@@ -14,9 +14,14 @@ from datetime import datetime
 CHANNELS_FILE = "strani_channels.json"
 DB_FILE = "strani_filmovi_baza.json"
 PROCESSED_FILE = "strani_processed.json"
+STATE_FILE = "strani_rotation_state.json"
 XML_DIR = "strani_xml"
 
-MIN_DURATION_MOVIE = 60 * 60 # 60 minuta
+MIN_DURATION_MOVIE = 60 * 60
+CHANNELS_PER_RUN = 4
+PLAYLISTEND = 1000
+SLEEP_BETWEEN = 1.5
+CHECKPOINT_EVERY = 50
 
 TMDB_API_KEY = os.environ.get("TMDB_API_KEY")
 YT_COOKIES_B64 = os.environ.get("YT_COOKIES_B64")
@@ -30,7 +35,6 @@ if YT_COOKIES_B64:
     except Exception as e:
         print(f"⚠️ Greška pri učitavanju kolačića: {e}")
 
-# Mapa žanrova (preuzeto iz tvog generate_genre_xml.py)
 FINAL_GENRE_MAP = {
     "action": "Action", "adventure": "Action", "war": "Action",
     "comedy": "Comedy", "drama": "Drama", "history": "Drama", "tv movie": "Drama",
@@ -60,19 +64,15 @@ def save_json(path, data):
 
 def normalize_genre(g):
     if not g: return "Drama"
-    g = g.strip().lower()
-    return FINAL_GENRE_MAP.get(g, "Drama")
+    return FINAL_GENRE_MAP.get(g.strip().lower(), "Drama")
 
 def clean_title(title):
-    """Čisti naslov od nepotrebnih reči (HD, film, zagrade...)."""
     title = re.sub(r'\[.*?\]|\(.*?\)', '', title)
     title = re.sub(r'(?i)\b(full movie|full film|film|movie|official trailer|trailer|sa prevodom|with subtitles|eng sub|hd|4k|1080p|720p|remastered)\b', '', title)
     return title.strip()
 
 def extract_subtitles_and_audio(info):
-    """Izvlači originalne titlove i audio zapise."""
     subtitles = info.get("subtitles", {}) or {}
-    # Čistimo kodove jezika (sklanjamo -holatrtIUCQ)
     clean_subs = list(set([k.split('-')[0] for k in subtitles.keys() if k]))
     
     formats = info.get("formats", [])
@@ -95,13 +95,6 @@ def search_tmdb(title):
         results = r.json().get("results", [])
         if results:
             best_match = results[0]
-            genre_names = [g for g in best_match.get("genre_ids", [])]
-            
-            # Uzimamo prvi žanr i mapiramo ga
-            raw_genre = best_match.get("genre_ids", [])
-            # Ovde nam treba ID -> Ime mapiranje, ali TMDB search vraća ID-jeve. 
-            # Za pojednostavljenje, koristićemo "Drama" ako ne možemo da mapiramo.
-            # U tvom kodu si imao poseban poziv za detalje, pa ćemo i ovde.
             movie_id = best_match.get("id")
             d_url = f"https://api.themoviedb.org/3/movie/{movie_id}?api_key={TMDB_API_KEY}&language=en-US"
             details = requests.get(d_url, timeout=10).json()
@@ -115,9 +108,43 @@ def search_tmdb(title):
                 "description": details.get("overview", "Nema opisa."),
                 "genre": normalize_genre(genre_name)
             }
-    except Exception as e:
+    except Exception:
         pass
     return None
+
+def safe_extract(ydl, url, retries=3):
+    """Pametno izvlačenje sa retry logikom za 429 greške."""
+    for attempt in range(retries):
+        try:
+            return ydl.extract_info(url, download=False)
+        except Exception as e:
+            err_str = str(e)
+            if "429" in err_str or "Too Many Requests" in err_str:
+                wait = 60 * (attempt + 1)
+                print(f"    ⏸️  429 greška - čekam {wait}s (pokušaj {attempt+1}/{retries})...")
+                time.sleep(wait)
+            elif any(x in err_str for x in ["Video unavailable", "not available", "Private video", "members"]):
+                return None
+            else:
+                return None
+    return None
+
+# =====================================================================
+# NOVA ROTACIJA PO TIMESTAMPU
+# =====================================================================
+def get_channels_to_process(channels, state):
+    """Vraća listu kanala za obradu - sortirano po timestampu (najstariji prvi)."""
+    timestamps = state.get("channel_timestamps", {})
+    
+    def sort_key(ch):
+        url = ch.get("url", "")
+        ts = timestamps.get(url, "")  # Prazan string = nikad obrađen = prvi na listi
+        return ts
+    
+    sorted_channels = sorted(channels, key=sort_key)
+    to_process = sorted_channels[:CHANNELS_PER_RUN]
+    
+    return to_process
 
 # =====================================================================
 # GLAVNA LOGIKA
@@ -126,15 +153,28 @@ def process_strani_filmovi():
     db = load_json(DB_FILE, {})
     processed_ids = set(load_json(PROCESSED_FILE, []))
     channels = load_json(CHANNELS_FILE, [])
+    state = load_json(STATE_FILE, {"channel_timestamps": {}})
 
     known_ids = set(db.keys()) | processed_ids
 
-    print(f"Učitano filmova: {len(db)}, poznatih videa: {len(known_ids)}")
+    # NOVO: Rotacija po timestampu
+    channels_to_process = get_channels_to_process(channels, state)
+    
+    new_channels = [ch for ch in channels_to_process 
+                    if ch.get("url") not in state.get("channel_timestamps", {})]
+
+    print(f"📊 Stanje: {len(db)} filmova u bazi, {len(known_ids)} poznatih videa")
+    print(f"📺 Kanali za obradu u ovom pokretanju ({len(channels_to_process)}):")
+    for ch in channels_to_process:
+        marker = "🆕" if ch in new_channels else "♻️"
+        print(f"   {marker} {ch.get('name', ch.get('url'))}")
+    if new_channels:
+        print(f"   (novih kanala u ovom pokretanju: {len(new_channels)})")
 
     ydl_opts = {
         'quiet': True,
         'extract_flat': True,
-        'playlistend': 5000,
+        'playlistend': PLAYLISTEND,
         'ignoreerrors': True,
         'js_runtimes': {'deno': {}},
         'remote_components': ['ejs:github'],
@@ -145,34 +185,45 @@ def process_strani_filmovi():
 
     total_processed = 0
 
-    for ch in channels:
+    for ch in channels_to_process:
         url = ch.get("url")
         if not url: continue
         
-        print(f"\nSkeniram kanal: {url}")
+        print(f"\n📺 Skeniram kanal: {ch.get('name', url)}")
         existing_streak = 0
         
         try:
             with yt_dlp.YoutubeDL(ydl_opts) as ydl:
-                channel_info = ydl.extract_info(url, download=False)
+                channel_info = safe_extract(ydl, url)
                 entries = channel_info.get('entries', []) if channel_info else []
                 
+                print(f"   Ukupno videa na kanalu: {len(entries)}")
+                
+                candidates = []
                 for entry in entries:
                     if not entry: continue
                     vid_id = entry.get("id")
                     if not vid_id: continue
 
-                    # 3-STRIKE
                     if vid_id in known_ids:
                         existing_streak += 1
                         if existing_streak >= 3:
-                            print("  -> 3 uzastopna poznata videa. Prekidam kanal.")
+                            print("   ⏹️  3 uzastopna poznata videa. Prekidam kanal.")
                             break
                         continue
                     else:
                         existing_streak = 0
                         processed_ids.add(vid_id)
                     
+                    title = entry.get("title", "")
+                    if not title or "members" in title.lower():
+                        continue
+                    
+                    candidates.append((vid_id, title))
+                
+                print(f"   Kandidata za detaljnu obradu: {len(candidates)}")
+                
+                for idx, (vid_id, title) in enumerate(candidates, 1):
                     vid_url = f"https://www.youtube.com/watch?v={vid_id}"
                     
                     try:
@@ -187,25 +238,19 @@ def process_strani_filmovi():
                             vid_opts['cookiefile'] = COOKIE_FILE
                             
                         with yt_dlp.YoutubeDL(vid_opts) as ydl_vid:
-                            info = ydl_vid.extract_info(vid_url, download=False)
+                            info = safe_extract(ydl_vid, vid_url)
                             if not info: continue
                             
                             duration = info.get("duration", 0) or 0
-                            if duration < MIN_DURATION_MOVIE:
-                                continue
-                            
-                            if not info.get("playable_in_embed", True):
-                                continue
+                            if duration < MIN_DURATION_MOVIE: continue
+                            if not info.get("playable_in_embed", True): continue
                             
                             subs, audios = extract_subtitles_and_audio(info)
-                            
-                            # MORA IMATI BAR JEDAN TITL
-                            if not subs:
-                                continue
+                            if not subs: continue
                             
                             raw_title = info.get("title", "")
                             clean_t = clean_title(raw_title)
-                            print(f"  [FILM] {clean_t} ({duration//60} min) - Titlovi: {len(subs)}")
+                            print(f"   [{idx}/{len(candidates)}] 🎬 {clean_t} ({duration//60}m, {len(subs)} titlova)")
                             
                             tmdb_data = search_tmdb(clean_t)
                             
@@ -229,26 +274,30 @@ def process_strani_filmovi():
                             }
                             
                             total_processed += 1
-                            time.sleep(0.5)
+                            time.sleep(SLEEP_BETWEEN)
                             
-                            if total_processed % 100 == 0:
+                            if total_processed % CHECKPOINT_EVERY == 0:
                                 save_json(DB_FILE, db)
                                 save_json(PROCESSED_FILE, list(processed_ids))
-                                print(f"  [CHECKPOINT] Sačuvano. Ukupno: {total_processed}")
+                                print(f"   💾 [CHECKPOINT] Sačuvano. Ukupno obrađeno: {total_processed}")
                                 
-                    except Exception as e:
+                    except Exception:
                         pass
         except Exception as e:
-            print(f"Greška na kanalu {url}: {e}")
+            print(f"   Greška na kanalu: {e}")
+        
+        # NOVO: Ažuriraj timestamp za ovaj kanal (i ako je pukao, da se ne vrti u krug)
+        state.setdefault("channel_timestamps", {})[url] = datetime.now().isoformat()
 
     save_json(DB_FILE, db)
     save_json(PROCESSED_FILE, list(processed_ids))
-    print(f"\nUkupno filmova u bazi: {len(db)}")
+    save_json(STATE_FILE, state)
+    
+    print(f"\n✅ Obrađeno u ovom pokretanju: {total_processed} novih filmova")
+    print(f"📊 Ukupno filmova u bazi: {len(db)}")
 
-    # =====================================================================
-    # GENERISANJE XML-a PO ŽANROVIMA
-    # =====================================================================
-    print("Generišem XML fajlove po žanrovima...")
+    # GENERISANJE XML-a
+    print("\n📝 Generišem XML fajlove po žanrovima...")
     os.makedirs(XML_DIR, exist_ok=True)
     
     grouped = {}
@@ -257,7 +306,6 @@ def process_strani_filmovi():
         grouped.setdefault(g, []).append(m)
 
     for genre, movies in grouped.items():
-        # Sortiramo po gledanosti
         movies.sort(key=lambda x: x.get("view_count", 0), reverse=True)
         
         root = ET.Element("category")
@@ -281,11 +329,10 @@ def process_strani_filmovi():
             for a in m.get("available_audio_tracks", []):
                 ET.SubElement(audio_parent, "audio").text = a
                 
-        # Lepo formatiranje
         ET.indent(root, space="    ", level=0)
         out_path = os.path.join(XML_DIR, f"{genre}.xml")
         ET.ElementTree(root).write(out_path, encoding="utf-8", xml_declaration=True)
-        print(f"  -> Generisan {out_path} ({len(movies)} filmova)")
+        print(f"   → {out_path} ({len(movies)} filmova)")
 
     print("✅ Završeno!")
 
