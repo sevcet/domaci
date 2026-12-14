@@ -1,9 +1,14 @@
 name: Daily Strani Filmovi Update
 
 on:
+  # Primarno: pali se kad Domace Serije uspešno završe
+  workflow_run:
+    workflows: ["Daily Domace Serije Update"]
+    types: [completed]
+  # Fallback: ipak se pali i u 08:00 UTC (10:00 lokalno) čak i ako je lanac pukao
   schedule:
-    - cron: '0 5 * * *' # Svakog dana u 05:00 UTC
-  workflow_dispatch:
+    - cron: '0 8 * * *'
+  workflow_dispatch:  # Ručno pokretanje
 
 permissions:
   contents: write
@@ -11,6 +16,12 @@ permissions:
 jobs:
   update-strani:
     runs-on: ubuntu-latest
+
+    # Uključi se ako:
+    #  - je korisnik ručno pokrenuo (workflow_dispatch), ILI
+    #  - je prošao cron (schedule), ILI
+    #  - je prethodni workflow (Serije) uspešno završio (zelen ✅)
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event_name == 'schedule' || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success') }}
 
     steps:
       - name: Checkout repozitorijuma
@@ -25,6 +36,11 @@ jobs:
         uses: denoland/setup-deno@v1
         with:
           deno-version: v2.x
+
+      - name: Instaliraj ffmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
 
       - name: Instaliraj zavisnosti
         run: |
@@ -41,6 +57,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add strani_filmovi_baza.json strani_processed.json strani_xml/
+          git add strani_filmovi_baza.json strani_processed.json strani_rotation_state.json strani_xml/
           git diff --staged --quiet || git commit -m "chore: automatsko ažuriranje stranih filmova [skip ci]"
           git push
