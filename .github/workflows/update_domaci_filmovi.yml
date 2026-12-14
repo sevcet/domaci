@@ -1,8 +1,11 @@
 name: Daily Domaci Filmovi Update
 
 on:
+  workflow_run:
+    workflows: ["Daily Domaci Filmovi Update"]
+    types: [completed]
   schedule:
-    - cron: '0 3 * * *'
+    - cron: '0 6 * * *'  # fallback u 06:00 UTC
   workflow_dispatch:
 
 permissions:
