@@ -1,12 +1,9 @@
 name: Daily Domaci Filmovi Update
 
 on:
-  workflow_run:
-    workflows: ["Daily Domaci Filmovi Update"]
-    types: [completed]
   schedule:
-    - cron: '0 6 * * *'  # fallback u 06:00 UTC
-  workflow_dispatch:
+    - cron: '0 3 * * *'   # Svakog dana u 03:00 UTC
+  workflow_dispatch:       # Ručno pokretanje
 
 permissions:
   contents: write
@@ -24,12 +21,10 @@ jobs:
         with:
           python-version: '3.11'
 
-      # --- OBAVEZNO: Instaliraj Deno pre svega ostalog ---
       - name: Postavi Deno (za yt-dlp)
         uses: denoland/setup-deno@v1
         with:
-          deno-version: v2.x # Preporučena verzija
-      # --------------------------------------------------
+          deno-version: v2.x
 
       - name: Instaliraj zavisnosti
         run: |
