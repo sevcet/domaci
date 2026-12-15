@@ -3,8 +3,9 @@ name: Daily Domace Serije Update
 on:
   workflow_run:
     workflows: ["Daily Domaci Filmovi Update"]
-    types:
-      - completed
+    types: [completed]
+  schedule:
+    - cron: '0 6 * * *'   # Fallback ako lanac pukne
   workflow_dispatch:
 
 permissions:
@@ -13,10 +14,10 @@ permissions:
 jobs:
   update-series:
     runs-on: ubuntu-latest
-    
-    # OVA LINIJA JE OBAVEZNA:
-    # Pokreće se ako je ručno pokreneš ILI ako je Skripta 1 uspešno završila
-    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+
+    # Pokreće se samo ako je prethodni workflow uspešno završio (zelen ✅)
+    # ili ako je ručno pokrenut / cron fallback
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event_name == 'schedule' || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success') }}
 
     steps:
       - name: Checkout repozitorijuma
@@ -47,6 +48,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add domace_serije_baza.json domace_serije.xml domace_serije_processed.json
+          git add domace_serije_baza.json domace_serije.xml
           git diff --staged --quiet || git commit -m "chore: automatsko ažuriranje domaćih serija [skip ci]"
           git push
