@@ -1,6 +1,61 @@
 <?xml version='1.0' encoding='utf-8'?>
 <category name="Comedy">
     <movie>
+        <title>Once Upon a Wedding</title>
+        <year>2005</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>A week before her marriage, a woman injures a man in a car accident. As she helps nurse him back to health, she starts to doubt the course her life is taking. Her father, a powerful dictator, is not pleased with the change of plans.</description>
+        <imageUrl>https://img.youtube.com/vi/IiAjADve-ec/0.jpg</imageUrl>
+        <videoId>IiAjADve-ec</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>ta</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>uk</sub>
+            <sub>ur</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>it</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>My Teacher's Romance</title>
         <year>2024</year>
         <genre>Comedy</genre>
@@ -203,6 +258,77 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Robodoc Part Man. Part Robot. All Doc</title>
+        <year>2024</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/PTr0hyCx9y4/0.jpg</imageUrl>
+        <videoId>PTr0hyCx9y4</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>ta</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>uk</sub>
+            <sub>ur</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>ar</audio>
+            <audio>bn</audio>
+            <audio>de-DE</audio>
+            <audio>en</audio>
+            <audio>en-US</audio>
+            <audio>es</audio>
+            <audio>es-US</audio>
+            <audio>fr-FR</audio>
+            <audio>hi</audio>
+            <audio>id</audio>
+            <audio>it</audio>
+            <audio>iw</audio>
+            <audio>ja</audio>
+            <audio>ko</audio>
+            <audio>ml</audio>
+            <audio>nl-NL</audio>
+            <audio>pl</audio>
+            <audio>pt-BR</audio>
+            <audio>ru</audio>
+            <audio>te</audio>
+            <audio>uk</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>He is unfaithful, I take revenge and marry him Comedy film directed by John Mark</title>
         <year>2024</year>
         <genre>Comedy</genre>
@@ -306,6 +432,85 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Intern</title>
+        <year>2015</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>70-year-old widower Ben Whittaker has discovered that retirement isn't all it's cracked up to be. Seizing an opportunity to get back in the game, he becomes a senior intern at an online fashion site, founded and run by Jules Ostin.</description>
+        <imageUrl>https://img.youtube.com/vi/9nW43btAGr0/0.jpg</imageUrl>
+        <videoId>9nW43btAGr0</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>ta</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>uk</sub>
+            <sub>ur</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Babysitter</title>
+        <year>2017</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>When Cole stays up past his bedtime, he discovers that his hot babysitter is part of a Satanic cult that will stop at nothing to keep him quiet.</description>
+        <imageUrl>https://img.youtube.com/vi/-jZ1TYjFVcY/0.jpg</imageUrl>
+        <videoId>-jZ1TYjFVcY</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bn</sub>
+            <sub>de</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Six L.A. Love Stories</title>
         <year>2016</year>
         <genre>Comedy</genre>
@@ -349,6 +554,53 @@
             <sub>tr</sub>
             <sub>uk</sub>
             <sub>ur</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Undertaking Betty To start a new life, she had to fake her own death!</title>
+        <year>2025</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/d_YsOzup2e8/0.jpg</imageUrl>
+        <videoId>d_YsOzup2e8</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
         </available_subtitles>
@@ -502,6 +754,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>ROAD TRIP COMEDY What We Find on the Road...</title>
+        <year>2026</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/eqzoVbtDXcc/0.jpg</imageUrl>
+        <videoId>eqzoVbtDXcc</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Happy Birthday</title>
         <year>2019</year>
         <genre>Comedy</genre>
@@ -514,6 +815,55 @@
         </available_subtitles>
         <available_audio>
             <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>He's addicted, she's got the cure</title>
+        <year>2025</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/wORMB6Zwois/0.jpg</imageUrl>
+        <videoId>wORMB6Zwois</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -608,6 +958,55 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Return of the Living Dead</title>
+        <year>1985</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Two employees at a medical supply warehouse accidentally release a toxic gas from a misplaced top-secret U.S. Army shipment, causing the dead to rise from a nearby cemetery with an insatiable hunger for human brains.</description>
+        <imageUrl>https://img.youtube.com/vi/Z_BNfcTaEbY/0.jpg</imageUrl>
+        <videoId>Z_BNfcTaEbY</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -709,6 +1108,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Falling in Love with Her Brother's Fiancée! GRAY MATTERS</title>
+        <year>2026</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/cqAtGfbeD_Y/0.jpg</imageUrl>
+        <videoId>cqAtGfbeD_Y</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Listen Out for Love</title>
         <year>2022</year>
         <genre>Comedy</genre>
@@ -803,6 +1251,52 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>A Son of Satan</title>
+        <year>1924</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>A Son of Satan is a 1924 silent race film directed, written, produced and distributed by Oscar Micheaux. The film follows the misadventures of a man who accepted a bet to spend a night in a haunted house. Micheaux shot the film in The Bronx, New York, and Roanoke, Virginia. A Son of Satan ran into distribution problems when state censorship boards rejected the film based on its contents. New York censors objected to the film’s depiction of violence, particularly against women and animals (a cat is killed onscreen in one scene, a Ku Klux Klan leader is slain and a man chokes his wife to death), while Virginia censors complained the film’s references to miscegenation would "prove offensive to Southern ladies". In at least one state the film was banned for its title alone  No print of the film is known to exist and it is presumed to be a lost film.</description>
+        <imageUrl>https://img.youtube.com/vi/G6Wr-nlf5hI/0.jpg</imageUrl>
+        <videoId>G6Wr-nlf5hI</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -1768,6 +2262,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Baldwin Beauty</title>
+        <year>2020</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Farrah, new to LA, goes on the mobile styling app Get Glam, to find new clients. When she arrives at an appointment, she finds a house of girls pre-gaming for a party and maybe a new crew of friends.</description>
+        <imageUrl>https://img.youtube.com/vi/p1yLZFavx8o/0.jpg</imageUrl>
+        <videoId>p1yLZFavx8o</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Battle of the Sexes James Thurber's Delightful Sex-War Satire</title>
         <year>2026</year>
         <genre>Comedy</genre>
@@ -1823,6 +2366,56 @@
             <audio>ko</audio>
             <audio>pl</audio>
             <audio>pt-BR</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Jay and Silent Bob Strike Back</title>
+        <year>2001</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>When Jay and Silent Bob learn that their comic-book alter egos, Bluntman and Chronic, have been sold to Hollywood as part of a big-screen movie that leaves them out of any royalties, the pair travel to Tinseltown to sabotage the production.</description>
+        <imageUrl>https://img.youtube.com/vi/CuQQVJf0_us/0.jpg</imageUrl>
+        <videoId>CuQQVJf0_us</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -2101,6 +2694,103 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The pill wasnt real but her libido sure was !</title>
+        <year>2025</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/Ie_JsU6EWrE/0.jpg</imageUrl>
+        <videoId>Ie_JsU6EWrE</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Con Artist</title>
+        <year>2026</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Fanny, 30 years old and pregnant, is exhausted from living with her father alongside Virgil, her partner who’s a master of procrastination. When she stumbles upon a rent-to-own listing for a charming Parisian apartment with vintage appeal, she begins to believe she’s found her chance to finally turn her life around. But the saleswoman, Masséna, is far from fitting the image of a fragile, dying property owner. Determined to seize what she sees as her chance at independence, Fanny launches into a ruthless war against the woman she perceives as a calculating con artist.</description>
+        <imageUrl>https://img.youtube.com/vi/LTU-dHthZDA/0.jpg</imageUrl>
+        <videoId>LTU-dHthZDA</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Imminent Danger!</title>
         <year>2011</year>
         <genre>Comedy</genre>
@@ -2214,6 +2904,58 @@
             <sub>fr</sub>
         </available_subtitles>
         <available_audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Intervention</title>
+        <year>2016</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>A weekend getaway for four couples takes a sharp turn when one of the couples discovers the entire trip was orchestrated to host an intervention on their marriage.</description>
+        <imageUrl>https://img.youtube.com/vi/Le73gG69oiI/0.jpg</imageUrl>
+        <videoId>Le73gG69oiI</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>es-419</audio>
             <audio>fr</audio>
         </available_audio>
     </movie>
@@ -2700,6 +3442,163 @@
         </available_audio>
     </movie>
     <movie>
+        <title>My Brother's Shoes Switch lives, find truth</title>
+        <year>2024</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/2hlN5hvHBgw/0.jpg</imageUrl>
+        <videoId>2hlN5hvHBgw</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>ta</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>uk</sub>
+            <sub>ur</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>en-US</audio>
+            <audio>es-US</audio>
+            <audio>id</audio>
+            <audio>it</audio>
+            <audio>ko</audio>
+            <audio>pl</audio>
+            <audio>pt-BR</audio>
+            <audio>uk</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>A vacation with his ex what could possibly go wrong?</title>
+        <year>2025</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/NoZCKj0_a70/0.jpg</imageUrl>
+        <videoId>NoZCKj0_a70</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>cs</audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Actress</title>
+        <year>1953</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>The true story of Ruth Gordon's early struggles on the road to stage stardom.</description>
+        <imageUrl>https://img.youtube.com/vi/aZeQN2MknZs/0.jpg</imageUrl>
+        <videoId>aZeQN2MknZs</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>She Ruined the Wrong Marriage by Mistake</title>
         <year>2026</year>
         <genre>Comedy</genre>
@@ -2785,6 +3684,28 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Gary Owen: Broken Family</title>
+        <year>2024</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Gary Owen takes to the stage in his long-awaited return to comedy! He touches on a wide range of gut-busting topics including his recent, publicly messy divorce, his not-too-kindly named father, trying the little red bear, and spilling the beans on what men really want on vacation. Owen finds the humor in every part of his life and invites you to be a part of his Broken Family.</description>
+        <imageUrl>https://img.youtube.com/vi/VYMvo6ITUlQ/0.jpg</imageUrl>
+        <videoId>VYMvo6ITUlQ</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>es-419</audio>
+            <audio>fr</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -3201,6 +4122,106 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Double Belgian</title>
+        <year>2019</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Two friends drive to New York City to secure an investment for their microbrewery. Once in New York, however, a hidden agenda and secret love interest threaten to derail their plans.</description>
+        <imageUrl>https://img.youtube.com/vi/pS7uBfY2oHk/0.jpg</imageUrl>
+        <videoId>pS7uBfY2oHk</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>ta</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>uk</sub>
+            <sub>ur</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Thursday Murder Club</title>
+        <year>2025</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>A group of senior sleuths passionate about solving cold cases get plunged into a real-life murder mystery in this comic crime caper.</description>
+        <imageUrl>https://img.youtube.com/vi/w2qSur-NfSY/0.jpg</imageUrl>
+        <videoId>w2qSur-NfSY</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Richard E. Grant - 1989 - Killing Dad British Dark Comedy</title>
         <year>2026</year>
         <genre>Comedy</genre>
@@ -3378,6 +4399,60 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>California Dreaming Full Length Movie</title>
+        <year>2024</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/eLAWBBtU4Wk/0.jpg</imageUrl>
+        <videoId>eLAWBBtU4Wk</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>ta</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>uk</sub>
+            <sub>ur</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>it</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -3581,6 +4656,103 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Softness of Bodies Desire fuels her poetry, chaos writes her story</title>
+        <year>2025</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/bK2tfyFu560/0.jpg</imageUrl>
+        <videoId>bK2tfyFu560</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>17 Year Old Troubled Teen Hates Everything, Even Animals</title>
+        <year>Nedostupno</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Lars Dunning, 17, and his mother Harper go on "Dr Marshall," a show aimed at helping troubled youth get back on track.</description>
+        <imageUrl>https://img.youtube.com/vi/QOv4p9xwd10/0.jpg</imageUrl>
+        <videoId>QOv4p9xwd10</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Andie The Great Adulting: Failing Forward</title>
         <year>2025</year>
         <genre>Comedy</genre>
@@ -3722,6 +4894,55 @@
             <sub>hr</sub>
             <sub>hu</sub>
             <sub>pl</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Five Stages of Grief</title>
+        <year>2011</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Daniel's father died yesterday. He seems to be totally fine. Luckily his friends can teach him to be miserable.</description>
+        <imageUrl>https://img.youtube.com/vi/VP8XUs-MCwk/0.jpg</imageUrl>
+        <videoId>VP8XUs-MCwk</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -3964,6 +5185,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Neighbors</title>
+        <year>2014</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>A couple with a newborn baby face unexpected difficulties after they are forced to live next to a fraternity house.</description>
+        <imageUrl>https://img.youtube.com/vi/EISxxUxNvAQ/0.jpg</imageUrl>
+        <videoId>EISxxUxNvAQ</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A Perfect Couple</title>
         <year>1979</year>
         <genre>Comedy</genre>
@@ -4010,6 +5280,55 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Baldwin Beauty</title>
+        <year>2020</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Farrah, new to LA, goes on the mobile styling app Get Glam, to find new clients. When she arrives at an appointment, she finds a house of girls pre-gaming for a party and maybe a new crew of friends.</description>
+        <imageUrl>https://img.youtube.com/vi/7L1qioq4X6s/0.jpg</imageUrl>
+        <videoId>7L1qioq4X6s</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -4111,6 +5430,123 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Dream Round After 15 years, it takes more than a stroke of luck</title>
+        <year>2024</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/vi_kjg3GPMk/0.jpg</imageUrl>
+        <videoId>vi_kjg3GPMk</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>ta</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>uk</sub>
+            <sub>ur</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>An Unlikely Friendship</title>
+        <year>2026</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>A bubbly barista tries to make friends with a grumpy old man, but it's harder than it looks...</description>
+        <imageUrl>https://img.youtube.com/vi/vaIUZPOFNpw/0.jpg</imageUrl>
+        <videoId>vaIUZPOFNpw</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>How to Heal a Broken Heart</title>
+        <year>2024</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>A young woman is diagnosed with a broken heart by her doctor. With the news that she has been dumped by her boyfriend, she must come to terms with her diagnosis and endure the symptoms in order to recover.</description>
+        <imageUrl>https://img.youtube.com/vi/LDmE8A7RDhE/0.jpg</imageUrl>
+        <videoId>LDmE8A7RDhE</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A Fire Friendship</title>
         <year>2026</year>
         <genre>Comedy</genre>
@@ -4207,6 +5643,55 @@
             <sub>tr</sub>
             <sub>uk</sub>
             <sub>ur</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Hysteria</title>
+        <year>2011</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Two doctors in Victorian England use manual stimulation of female genitalia to cure their patients' ills, leading to the invention of the vibrator.</description>
+        <imageUrl>https://img.youtube.com/vi/jzIbBAnClxY/0.jpg</imageUrl>
+        <videoId>jzIbBAnClxY</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
         </available_subtitles>
@@ -4516,6 +6001,103 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Unresolved Sexual Tension</title>
+        <year>2010</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>University Professor Juanjo falls into a tailspin of depression and confusion after being dumped by his girlfriend. Convinced that he is being manipulated by her, he persuades his boldest student, Nico, to help him regain his former love. However, their seemingly simple plan ends up being a perverse game.</description>
+        <imageUrl>https://img.youtube.com/vi/7ZCWJbg9pts/0.jpg</imageUrl>
+        <videoId>7ZCWJbg9pts</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Possessed by Aliens SCI-FI COMEDY</title>
+        <year>2026</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/enaUYHrG5a0/0.jpg</imageUrl>
+        <videoId>enaUYHrG5a0</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Engaged in Vegas 2021 Create the world's best engagement video</title>
         <year>2024</year>
         <genre>Comedy</genre>
@@ -4559,6 +6141,55 @@
             <sub>tr</sub>
             <sub>uk</sub>
             <sub>ur</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Brittany Murphy, Debbie Reynolds</title>
+        <year>2025</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/gWYfKdZNvKo/0.jpg</imageUrl>
+        <videoId>gWYfKdZNvKo</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
         </available_subtitles>
@@ -4613,6 +6244,55 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>I love Everything I Hate About You</title>
+        <year>2018</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>While  out  for  a  walk  in  the  forest  one  day,  Helena, who is in love with her twin sister’s boyfriend, stum-bles upon a group of scientists setting hormone traps. Anyone who is to come in contact with the hormones, falls in love with the first person they see. Well, what if everyone falls in love with the wrong person?</description>
+        <imageUrl>https://img.youtube.com/vi/tiaQeUcsTOc/0.jpg</imageUrl>
+        <videoId>tiaQeUcsTOc</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bn</sub>
+            <sub>cy</sub>
+            <sub>de</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Actress</title>
+        <year>1953</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>The true story of Ruth Gordon's early struggles on the road to stage stardom.</description>
+        <imageUrl>https://img.youtube.com/vi/McQ8fZB5_4Y/0.jpg</imageUrl>
+        <videoId>McQ8fZB5_4Y</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -4911,6 +6591,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Old Manor</title>
+        <year>1925</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Bertil Bergencrantz dislikes that his daughter Ann-Margret falls in love with the student Torsten. To prevent their romance, he tries to marry the daughter with the young Count Cronhielm. A 40-minute fragment survives.</description>
+        <imageUrl>https://img.youtube.com/vi/4rQ4qevdVto/0.jpg</imageUrl>
+        <videoId>4rQ4qevdVto</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Doldrums</title>
         <year>2022</year>
         <genre>Comedy</genre>
@@ -4959,6 +6688,149 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Airplane 2025</title>
+        <year>2025</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>In the 1970s on a airline flight, Gloria and her friends try to hook up with people to join the 'mile high club'.</description>
+        <imageUrl>https://img.youtube.com/vi/rONn9QyjEaE/0.jpg</imageUrl>
+        <videoId>rONn9QyjEaE</videoId>
+        <available_subtitles>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>She Knows Too Much</title>
+        <year>1989</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>In this comedy-drama set in Washington, D.C., an ex-burglar and a dumbbell detective must team up to solve several puzzling murders.</description>
+        <imageUrl>https://img.youtube.com/vi/XS4jKuZdjWY/0.jpg</imageUrl>
+        <videoId>XS4jKuZdjWY</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Husband on the Run</title>
+        <year>1954</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description />
+        <imageUrl>https://img.youtube.com/vi/DScdsWTVPlc/0.jpg</imageUrl>
+        <videoId>DScdsWTVPlc</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -5258,6 +7130,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Where do Broken Hearts Go ?</title>
+        <year>2026</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/l33qgM8v17Q/0.jpg</imageUrl>
+        <videoId>l33qgM8v17Q</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The only way to change her life is to go to Ukraine</title>
         <year>2025</year>
         <genre>Comedy</genre>
@@ -5265,6 +7186,55 @@
         <description>Nema opisa.</description>
         <imageUrl>https://img.youtube.com/vi/ZVmdI9Sr7LM/0.jpg</imageUrl>
         <videoId>ZVmdI9Sr7LM</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Big Mix-Up Small-time crooks. Big-time trouble</title>
+        <year>2025</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/EFidntOGNZA/0.jpg</imageUrl>
+        <videoId>EFidntOGNZA</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -5361,6 +7331,106 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Ovum How far would you go for the perfect role?</title>
+        <year>2024</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/R0TFDpobZIc/0.jpg</imageUrl>
+        <videoId>R0TFDpobZIc</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>ta</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>uk</sub>
+            <sub>ur</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Reckless Youth</title>
+        <year>1922</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>A cautionary tale for aspiring flappers.  Five of six reels survive.</description>
+        <imageUrl>https://img.youtube.com/vi/pzESUXO9XwI/0.jpg</imageUrl>
+        <videoId>pzESUXO9XwI</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Runaway Lover</title>
         <year>2025</year>
         <genre>Comedy</genre>
@@ -5407,6 +7477,101 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Greenskeeper On this course, the grass isnt the only thing getting cut!</title>
+        <year>2025</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/dqKAFi19QpM/0.jpg</imageUrl>
+        <videoId>dqKAFi19QpM</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Bad Mother One viral video turns her world upside down</title>
+        <year>2025</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/5pkJQgAwhvk/0.jpg</imageUrl>
+        <videoId>5pkJQgAwhvk</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -5471,6 +7636,106 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Sally's Irish Rogue</title>
+        <year>1960</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>A sincere young woman straightens out a wild and irresponsible ladies man</description>
+        <imageUrl>https://img.youtube.com/vi/8NjyELAbZ5Q/0.jpg</imageUrl>
+        <videoId>8NjyELAbZ5Q</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>A Guide to Dating at the End of the World</title>
+        <year>2022</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>After their first date, Alex declares she would not go out with John even if he were the last man on Earth. The next day she wakes to find he is exactly that. With everyone gone they have time to get to know each other and all is going swell until they meet Wendy, the smarter and prettier 'other woman' - and she has a plan to bring everyone back. Will Wendy come between Alex and John as she tries to save the world? Not if Alex and her trusty Epilady have anything to do with it. Sometimes all it takes is an apocalyptic catastrophe to help you find your true love.</description>
+        <imageUrl>https://img.youtube.com/vi/VuyK7Xm4YWw/0.jpg</imageUrl>
+        <videoId>VuyK7Xm4YWw</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>ta</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>uk</sub>
+            <sub>ur</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -5626,6 +7891,72 @@
         </available_audio>
     </movie>
     <movie>
+        <title>25-5-77 Before the world saw Star Wars, one teen saw his future</title>
+        <year>2025</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/YEYHow7GZi4/0.jpg</imageUrl>
+        <videoId>YEYHow7GZi4</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>How I Married My High School Crush</title>
+        <year>2007</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>A high-school girl makes a wish to marry her crush, the star of the football team who doesn't even know she's alive. Then a solar eclipse magically transports them 17 years into the future to the day of their wedding.</description>
+        <imageUrl>https://img.youtube.com/vi/RPNqkPMIPJU/0.jpg</imageUrl>
+        <videoId>RPNqkPMIPJU</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Being Considered Wicked British wit - a charming, inventive, and unmissable comedy</title>
         <year>2026</year>
         <genre>Comedy</genre>
@@ -5673,6 +8004,39 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Giant Mechanical Man</title>
+        <year>2012</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>An offbeat romantic comedy about a silver-painted street performer and the soft spoken zoo worker who falls for him.</description>
+        <imageUrl>https://img.youtube.com/vi/RZyd7dXIy6Q/0.jpg</imageUrl>
+        <videoId>RZyd7dXIy6Q</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bn</sub>
+            <sub>cy</sub>
+            <sub>de</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -5872,6 +8236,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Little White Lies</title>
+        <year>2010</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Despite a traumatic event, a group of friends decide to go ahead with their annual beach vacation. Their relationships, convictions, sense of guilt and friendship are sorely tested. They are finally forced to own up to the little white lies they've been telling each other.</description>
+        <imageUrl>https://img.youtube.com/vi/hnXDRlnvVYg/0.jpg</imageUrl>
+        <videoId>hnXDRlnvVYg</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>5 Twisted Tales, 1 Dangerous Mind Game Nevermind</title>
         <year>2026</year>
         <genre>Comedy</genre>
@@ -6041,6 +8454,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Dead Weight</title>
+        <year>2002</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>After winning the lottery, a convict must chase down the warden who has his winning ticket.</description>
+        <imageUrl>https://img.youtube.com/vi/xcy9F0mkz7I/0.jpg</imageUrl>
+        <videoId>xcy9F0mkz7I</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Acting Coach</title>
         <year>2024</year>
         <genre>Comedy</genre>
@@ -6070,6 +8532,55 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Informant!</title>
+        <year>2009</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>A rising star at agri-industry giant Archer Daniels Midland (ADM), Mark Whitacre suddenly turns whistleblower. Even as he exposes his company’s multi-national price-fixing conspiracy to the FBI, Whitacre envisions himself being hailed as a hero of the common man and handed a promotion.</description>
+        <imageUrl>https://img.youtube.com/vi/BaaKmUrJjS4/0.jpg</imageUrl>
+        <videoId>BaaKmUrJjS4</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -6114,6 +8625,72 @@
             <sub>te</sub>
             <sub>th</sub>
             <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Sorority House Party One wild night, endless surprisesn</title>
+        <year>2025</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/mMcjUsIIsIE/0.jpg</imageUrl>
+        <videoId>mMcjUsIIsIE</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Fame-Ish Where voices bring heroes to life!</title>
+        <year>2024</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/HqxrwsWHSoY/0.jpg</imageUrl>
+        <videoId>HqxrwsWHSoY</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>ta</sub>
+            <sub>te</sub>
+            <sub>tr</sub>
+            <sub>uk</sub>
+            <sub>ur</sub>
             <sub>vi</sub>
             <sub>zh</sub>
         </available_subtitles>
@@ -6172,6 +8749,57 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Destination: Dewsbury</title>
+        <year>2019</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Back in the 80s, five friends cause raucous in their schooldays. Twenty years on and they've got jobs they don't want and wives who don't want them. The leader of the gang, Frankie, is now dying in Yorkshire. The others find out and they get together for one last sad, mad, bad road trip to Dewsbury, before it's all too late. Mix in a dollop of The Inbetweeners' intellectual wit, add a pinch of bromancing from The World's End, and then stir in a few ladles of The Hangover's vomit and you've got Destination: Dewsbury, destined to be one of 2018's funniest releases.</description>
+        <imageUrl>https://img.youtube.com/vi/-XMxiqS5Pso/0.jpg</imageUrl>
+        <videoId>-XMxiqS5Pso</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>ta</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>uk</sub>
+            <sub>ur</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Mr. Jealousy Full Length Movie</title>
         <year>2024</year>
         <genre>Comedy</genre>
@@ -6186,6 +8814,55 @@
             <sub>fr</sub>
             <sub>it</sub>
             <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Chad and Rico: God's Disciples – A Tale of Love, Lust, and Vengeance</title>
+        <year>2020</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>After private detective Chad Ferguson’s dog is stolen, he and his best friend Rico Seaman embark on a chaotic journey in search of friendship, the missing dog, and simpler times.</description>
+        <imageUrl>https://img.youtube.com/vi/3RVwg827VFI/0.jpg</imageUrl>
+        <videoId>3RVwg827VFI</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
@@ -6288,6 +8965,104 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Get Happy - Is it possible to be too happy</title>
+        <year>2026</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/OvpSxAZ5M1k/0.jpg</imageUrl>
+        <videoId>OvpSxAZ5M1k</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Sensitivity Training She doesnt need therapy everyone else does !</title>
+        <year>2025</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/ekQHMv0_ti8/0.jpg</imageUrl>
+        <videoId>ekQHMv0_ti8</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Unexpected Confession</title>
         <year>2025</year>
         <genre>Comedy</genre>
@@ -6337,6 +9112,84 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Sexy deliveries : The batteries are included. The drama too</title>
+        <year>2025</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/HVwvGvVSQ9I/0.jpg</imageUrl>
+        <videoId>HVwvGvVSQ9I</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Love Chronicles: Secrets Revealed</title>
+        <year>2010</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Love Chronicles, a romantic “dramedy”, is set at Los Angeles radio station KLUV, where callers air their dirty laundry over the airwaves for all to hear. Over the course of one crazy day, show host and "relationship expert" Darren (Rockmond Dunbar) and Janet (Vivica Fox) have had another one of their epic fights that threatens to end their marriage and make a joke of Darren's career. At the radio station, street author Thomas Black (Mike Epps) advises cougar Monique (Elise Neal) how to stay married while DJ Mike V (Ving Rhames) helps out the good girl who falls for bad boy from the other side of the tracks.</description>
+        <imageUrl>https://img.youtube.com/vi/MB050cKa5qc/0.jpg</imageUrl>
+        <videoId>MB050cKa5qc</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Baldwin Beauty</title>
+        <year>2020</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Farrah, new to LA, goes on the mobile styling app Get Glam, to find new clients. When she arrives at an appointment, she finds a house of girls pre-gaming for a party and maybe a new crew of friends.</description>
+        <imageUrl>https://img.youtube.com/vi/hKMPjuamvww/0.jpg</imageUrl>
+        <videoId>hKMPjuamvww</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>ta</sub>
+            <sub>te</sub>
+            <sub>tr</sub>
+            <sub>uk</sub>
+            <sub>ur</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Frosted And Frisky</title>
         <year>2025</year>
         <genre>Comedy</genre>
@@ -6379,6 +9232,55 @@
             <sub>hr</sub>
             <sub>hu</sub>
             <sub>pl</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Heartbreak Kid</title>
+        <year>2007</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Eddie, the 40-year-old confirmed bachelor finally says "I do" to the beautiful and sexy Lila. But during their honeymoon in Mexico, the woman of his dreams turns out to be a total nightmare, and the guy who could never pull the trigger realizes he’s jumped the gun.</description>
+        <imageUrl>https://img.youtube.com/vi/1kAMALB2vhs/0.jpg</imageUrl>
+        <videoId>1kAMALB2vhs</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -6498,6 +9400,26 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Swipe right... on disaster The Lonely Italian</title>
+        <year>2025</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/KTAWnm4DdtY/0.jpg</imageUrl>
+        <videoId>KTAWnm4DdtY</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>it</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Her Luckiest Day</title>
         <year>2026</year>
         <genre>Comedy</genre>
@@ -6596,6 +9518,79 @@
         </available_audio>
     </movie>
     <movie>
+        <title>From Hollywood To Rose When on a mystical quest? Take the bus</title>
+        <year>2024</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/dxgn38mXlLI/0.jpg</imageUrl>
+        <videoId>dxgn38mXlLI</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>ta</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>uk</sub>
+            <sub>ur</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Secrets of a Wallaby Boy The ride of his life straight into trouble !</title>
+        <year>2025</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/TdxC6GKMO8o/0.jpg</imageUrl>
+        <videoId>TdxC6GKMO8o</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>it</sub>
+            <sub>pt</sub>
+            <sub>te</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A Taste of Life</title>
         <year>1919</year>
         <genre>Comedy</genre>
@@ -6645,6 +9640,101 @@
         </available_audio>
     </movie>
     <movie>
+        <title>A Second Chance Christmas</title>
+        <year>2026</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Anna and James Campbell have been divorced for five years, their once-happy union now a carefully managed truce for the sake of their children. When their daughter invites the entire family to meet her serious boyfriend over Christmas at her grandparents’ rustic Smoky Mountain cabin, the former couple reluctantly agrees. Arriving a day early to avoid awkwardness, Anna is surprised to find James has the same idea. But when the worst ice storm in a decade traps them in the mountains with no way out, the exes are forced to confront the history they share – and the possibility that their story may not be finished after all.</description>
+        <imageUrl>https://img.youtube.com/vi/4Q4JKj0nvYQ/0.jpg</imageUrl>
+        <videoId>4Q4JKj0nvYQ</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Echoes of Vengeance</title>
+        <year>2024</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>A child left behind by the deaths of his past is left with a grudge that consumes his life. That child, Joel, deals with his grudge and makes fatal mistakes when it takes over.</description>
+        <imageUrl>https://img.youtube.com/vi/KIT39GDysPk/0.jpg</imageUrl>
+        <videoId>KIT39GDysPk</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A Fresh Start</title>
         <year>1920</year>
         <genre>Comedy</genre>
@@ -6686,6 +9776,55 @@
             <sub>hr</sub>
             <sub>hu</sub>
             <sub>pl</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Paper Champions Embrace Life's Unpredictable Journey !</title>
+        <year>2025</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/CkmGHuxTgBE/0.jpg</imageUrl>
+        <videoId>CkmGHuxTgBE</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
@@ -6851,6 +9990,55 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Down Memory Lane</title>
+        <year>1949</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>This film is a compilation, with narration by Steve Allen, of comedies from the old Mack Sennett silent studio. Sennett, himself, appears in a cameo at the end of the film.</description>
+        <imageUrl>https://img.youtube.com/vi/GVR6aG1G9Do/0.jpg</imageUrl>
+        <videoId>GVR6aG1G9Do</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -7027,6 +10215,66 @@
         </available_audio>
     </movie>
     <movie>
+        <title>A tailor without a shop but not without purpose</title>
+        <year>2025</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/HbgRxNjUKWY/0.jpg</imageUrl>
+        <videoId>HbgRxNjUKWY</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Comeback King</title>
+        <year>2027</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>A country western star named Aubrey must return to college to earn his long-abandoned degree after a false rumor that he cheated on his girlfriend throws his career into free fall.</description>
+        <imageUrl>https://img.youtube.com/vi/yWpikUbUmVY/0.jpg</imageUrl>
+        <videoId>yWpikUbUmVY</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Snowboard Rivals</title>
         <year>2025</year>
         <genre>Comedy</genre>
@@ -7141,6 +10389,21 @@
         </available_audio>
     </movie>
     <movie>
+        <title>In Paris, every encounter is a new beginning</title>
+        <year>2025</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/qN2goK1DpWM/0.jpg</imageUrl>
+        <videoId>qN2goK1DpWM</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Hollywood Chaos</title>
         <year>2015</year>
         <genre>Comedy</genre>
@@ -7148,6 +10411,51 @@
         <description>When a naïve entertainment reporter is assigned to produce a special segment, exposing the decadent lifestyles of her celebrity friends, she is torn between accelerating her career and preserving their images.</description>
         <imageUrl>https://img.youtube.com/vi/7fHIZv1zLxw/0.jpg</imageUrl>
         <videoId>7fHIZv1zLxw</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Jane White is Sick and Twisted Reality bites, but Jane bites back !</title>
+        <year>2025</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/A9_Cj5b4Kmc/0.jpg</imageUrl>
+        <videoId>A9_Cj5b4Kmc</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Kat And The Band Fake it till you make it... with a killer soundtrack!</title>
+        <year>2025</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/2YzbDm1IO6A/0.jpg</imageUrl>
+        <videoId>2YzbDm1IO6A</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Modern Romeo &amp; Juliet</title>
+        <year>2025</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/gB7pEmyyS4Y/0.jpg</imageUrl>
+        <videoId>gB7pEmyyS4Y</videoId>
         <available_subtitles>
             <sub>en</sub>
         </available_subtitles>

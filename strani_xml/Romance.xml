@@ -300,6 +300,80 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Young Love</title>
+        <year>2001</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Jukka, 13, is coached in photography by his openly gay art teacher. With his dead father's old camera, Jukka sees Johanna, a beautiful girl in her early twenties being physically abused by her stepfather. With the help of the local fire department, Jukka comes to her rescue. He quickly befriends the girl who works in a nearby supermarket, claims to become her manager and enters her in a beauty contest.</description>
+        <imageUrl>https://img.youtube.com/vi/tROMT7s_U3A/0.jpg</imageUrl>
+        <videoId>tROMT7s_U3A</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bn</sub>
+            <sub>de</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Best Offer</title>
+        <year>2013</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Virgil Oldman is a world renowned antiques expert and auctioneer. An eccentric genius, he leads a solitary life, going to extreme lengths to keep his distance from the messiness of human relationships. When appointed by the beautiful but emotionally damaged Claire to oversee the valuation and sale of her family’s priceless art collection, Virgil allows himself to form an attachment to her – and soon he is engulfed by a passion which will rock his bland existence to the core.</description>
+        <imageUrl>https://img.youtube.com/vi/IyzN4T9uQfs/0.jpg</imageUrl>
+        <videoId>IyzN4T9uQfs</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Girl Who Had The World</title>
         <year>2025</year>
         <genre>Romance</genre>
@@ -398,6 +472,51 @@
         </available_audio>
     </movie>
     <movie>
+        <title>New School Musical</title>
+        <year>2022</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/fYQbw_usEa4/0.jpg</imageUrl>
+        <videoId>fYQbw_usEa4</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>live_chat</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sw</sub>
+            <sub>ta</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>uk</sub>
+            <sub>ur</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>That Is All</title>
         <year>2019</year>
         <genre>Romance</genre>
@@ -464,6 +583,56 @@
         </available_audio>
     </movie>
     <movie>
+        <title>L'usine à rêves 2019</title>
+        <year>2023</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/mtlloaCamEw/0.jpg</imageUrl>
+        <videoId>mtlloaCamEw</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>ta</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>uk</sub>
+            <sub>ur</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Heartbreaker</title>
         <year>2010</year>
         <genre>Romance</genre>
@@ -510,6 +679,61 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Bread, My Sweet We Met Once, Would You Marry Me?</title>
+        <year>2024</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/dWUOClefYtI/0.jpg</imageUrl>
+        <videoId>dWUOClefYtI</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>ta</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>uk</sub>
+            <sub>ur</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>it</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -560,6 +784,71 @@
         </available_subtitles>
         <available_audio>
             <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Christmas Setup</title>
+        <year>2020</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Follows the story of New York lawyer Hugo who heads to Milwaukee with his best friend Madelyn to spend the holidays with his brother Aiden and his mom Kate, who is also in charge of the local Christmas celebrations. Ever the matchmaker, Kate arranges for Hugo to run into Patrick, Hugo’s high school friend and secret crush, who has recently returned after a successful stint in Silicon Valley. As they enjoy the local holiday festivities together, Hugo and Patrick’s attraction to each other is undeniable and it looks as though Kate’s Santa-style matchmaking is a success. But as Hugo receives word of a big promotion requiring a move to London, he must decide what is most important to him.</description>
+        <imageUrl>https://img.youtube.com/vi/9oAkHfO5Mhc/0.jpg</imageUrl>
+        <videoId>9oAkHfO5Mhc</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Until Death Do Us Part</title>
+        <year>1979</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Scenes from an East German marriage. A young couple, Sonya and Jens, are very much in love; they get married and have a child. When Sonya wants to go back to work after her maternity leave, they clash for the first time; Jens insists that she remain a full-time wife and mother. Until Death Do Us Part turns an actual police report into a gripping drama, as the director explores the depths of his characters' emotions, driving the conflict to a catastrophic climax.</description>
+        <imageUrl>https://img.youtube.com/vi/oEvqrwofjFU/0.jpg</imageUrl>
+        <videoId>oEvqrwofjFU</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -664,6 +953,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Doro: 20 Years a Warrior Soul</title>
+        <year>2006</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>20 Years – A Warrior Soul is a double DVD video album by hard rock singer Doro Pesch, released in 2006 by AFM Records. The first DVD contains a movie shot by director Ronald Matthes during the tour supporting the release of the album Warrior Soul in 2006; it features also a selection of commented songs from the special concert held at Phillips Halle in Düsseldorf, Germany on 13 December 2003, celebrating 20 years of career of the German singer with many guests, and footage of the party after the show. The second DVD features the full 20th anniversary concert.[1]  The double DVD package was also marketed as 20 Years - A Warrior Soul – Winter Edition, with a different cover and the inclusion of a bonus CD</description>
+        <imageUrl>https://img.youtube.com/vi/25hF2Hdx_70/0.jpg</imageUrl>
+        <videoId>25hF2Hdx_70</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A Damsel in Distress</title>
         <year>1937</year>
         <genre>Romance</genre>
@@ -753,6 +1091,55 @@
             <sub>sv</sub>
             <sub>sw</sub>
             <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Beauty in the Broken</title>
+        <year>2017</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>The worlds of a depressed psychologist and an emotionally disturbed homeless woman collide. While trying to rescue her they fall in love, and each gets a second chance at a new life.</description>
+        <imageUrl>https://img.youtube.com/vi/bzOO4dibSfE/0.jpg</imageUrl>
+        <videoId>bzOO4dibSfE</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
             <sub>th</sub>
             <sub>tr</sub>
             <sub>vi</sub>
@@ -917,6 +1304,55 @@
         <description>Nema opisa.</description>
         <imageUrl>https://img.youtube.com/vi/F-LjIx186sc/0.jpg</imageUrl>
         <videoId>F-LjIx186sc</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Romance in the Wilds</title>
+        <year>2021</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Deep in the Rocky Mountains, lightning strikes a mining site, sparking a deadly wildfire and igniting an unexpected romance between a forest ranger and a geologist as they race to escape the flames.</description>
+        <imageUrl>https://img.youtube.com/vi/juLlCqjjGa4/0.jpg</imageUrl>
+        <videoId>juLlCqjjGa4</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -1254,6 +1690,38 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Risky Business</title>
+        <year>1983</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Meet Joel Goodson, an industrious, college-bound 17-year-old and a responsible, trustworthy son. However, when his parents go away and leave him home alone in the wealthy Chicago suburbs with the Porsche at his disposal he quickly decides he has been good for too long and it is time to enjoy himself. After an unfortunate incident with the Porsche Joel must raise some cash, in a risky way.</description>
+        <imageUrl>https://img.youtube.com/vi/GaAqC0b7kYw/0.jpg</imageUrl>
+        <videoId>GaAqC0b7kYw</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bn</sub>
+            <sub>cy</sub>
+            <sub>de</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Broke With Benefits</title>
         <year>2026</year>
         <genre>Romance</genre>
@@ -1551,6 +2019,55 @@
             <sub>hr</sub>
             <sub>hu</sub>
             <sub>pl</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Servant</title>
+        <year>2010</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>A servant falls in love with a girl whom his master also desires. Although the girl loves the servant, she also longs to improve her station in life.</description>
+        <imageUrl>https://img.youtube.com/vi/WGGJyvX7tJM/0.jpg</imageUrl>
+        <videoId>WGGJyvX7tJM</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -1906,6 +2423,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>L'amour à Manhattan</title>
+        <year>2022</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/N5g2rk5wTJc/0.jpg</imageUrl>
+        <videoId>N5g2rk5wTJc</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>live_chat</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>cs</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Her Biggest Fan</title>
         <year>1987</year>
         <genre>Romance</genre>
@@ -2119,6 +2654,55 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Introvert</title>
+        <year>2018</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Ray, an introverted photo studio owner, forms a quiet connection with Lunar, a new customer, as her film develops, and so does something between them.</description>
+        <imageUrl>https://img.youtube.com/vi/hmRf3UtcNy4/0.jpg</imageUrl>
+        <videoId>hmRf3UtcNy4</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -2669,6 +3253,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Royal Nannies</title>
+        <year>2026</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Carter is tasked with serving as both nanny and protector to Princess Isabella while the King and Queen are away on a trade mission. Under the guardianship of her uncle, Prince Theo, the family is faced with unexpected challenges, and as Carter and Theo grow closer, she finds herself torn between love and duty.</description>
+        <imageUrl>https://img.youtube.com/vi/LIDJ89A8KQs/0.jpg</imageUrl>
+        <videoId>LIDJ89A8KQs</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>First Love 2022 Drama, Romantic</title>
         <year>2024</year>
         <genre>Romance</genre>
@@ -2765,6 +3398,54 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Corruption</title>
+        <year>1986</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Anna, a beautiful lawyer's wife, feels abandoned by her husband and grows closer to their maid, Angela. The maid convinces Anna to try increasingly daring erotic games.</description>
+        <imageUrl>https://img.youtube.com/vi/bHq8cZWoPis/0.jpg</imageUrl>
+        <videoId>bHq8cZWoPis</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bn</sub>
+            <sub>cy</sub>
+            <sub>de</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Brooklyn Love Stories</title>
+        <year>2019</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>What do a young graffiti artist, a middle-aged widow, a teenage poet, a vampire, and two lovers stuck in separate timelines have in common? Though their paths don't always cross, their lives unfold in Brooklyn's vibrantly multicultural neighborhood of Bushwick, which becomes a distinctive character that ties together these six diverse stories about the power of unconditional love.</description>
+        <imageUrl>https://img.youtube.com/vi/1708Ahu4bJw/0.jpg</imageUrl>
+        <videoId>1708Ahu4bJw</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -3166,6 +3847,72 @@
         </available_audio>
     </movie>
     <movie>
+        <title>A Girl from the Lighthouse</title>
+        <year>1957</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>On a small island is a lighthouse. The lighthouse keeper, the old boatswain Yemelyan Leleka, lives here with his wife and daughter. The boat that delivers supplies is the only guest from the big world. Over time, the girl feels romantic feelings for the boat captain - Igor.</description>
+        <imageUrl>https://img.youtube.com/vi/GXQYlz1UHBE/0.jpg</imageUrl>
+        <videoId>GXQYlz1UHBE</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Break-Up</title>
+        <year>2006</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Pushed to the breaking-up point after their latest 'why can't you do this one little thing for me?' argument, Brooke calls it quits with her boyfriend Gary. What follows is a hilarious series of remedies, war tactics, overtures and undermining tricks – all encouraged by the former couple's friends and confidantes …and the occasional total stranger! When neither ex is willing to move out of their shared apartment, the only solution is to continue living as hostile roommates until one of them reaches breaking point.</description>
+        <imageUrl>https://img.youtube.com/vi/VGxAOL9_HFI/0.jpg</imageUrl>
+        <videoId>VGxAOL9_HFI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Girl Who Left Home</title>
         <year>2020</year>
         <genre>Romance</genre>
@@ -3419,6 +4166,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Memory of Love</title>
+        <year>2009</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>A woman, He Sizhu, and her lover, Chen Mo, are in a car accident. When she wakes up at the hospital where her husband is a surgeon, she has forgotten everything. Her lover has become a stranger, but he wants her back.</description>
+        <imageUrl>https://img.youtube.com/vi/39iqY-FVFZM/0.jpg</imageUrl>
+        <videoId>39iqY-FVFZM</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Red Rose His past catches up with him... as does marital affairs.</title>
         <year>2025</year>
         <genre>Romance</genre>
@@ -3669,6 +4465,55 @@
             <sub>hr</sub>
             <sub>hu</sub>
             <sub>pl</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Lost and Found</title>
+        <year>1996</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>A woman diagnosed with leukemia meets a Chinese-Scottish sailor who she loses contact with. In order to find him she enlists Worm, a man who runs a “lost and found” business, and the two set out to find what she’s looking for.</description>
+        <imageUrl>https://img.youtube.com/vi/6mtDdV6KWyo/0.jpg</imageUrl>
+        <videoId>6mtDdV6KWyo</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -4200,6 +5045,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Last Goodbye</title>
+        <year>2025</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>It takes us back to the early 2000s, where handwritten letters held unspoken emotions, and love was both beautiful and fleeting. It follows the story of two souls drawn together by pain, healed by love, yet tested by fate.</description>
+        <imageUrl>https://img.youtube.com/vi/F0rsTMtRnUg/0.jpg</imageUrl>
+        <videoId>F0rsTMtRnUg</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>1938 - In Old Mexico - DANGER TAKES THE TRAIL...and ROMANCE rides the range!</title>
         <year>2026</year>
         <genre>Romance</genre>
@@ -4408,6 +5302,23 @@
             <sub>hr</sub>
             <sub>hu</sub>
             <sub>pl</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Behemoth!</title>
+        <year>2026</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.</description>
+        <imageUrl>https://img.youtube.com/vi/SaJuNAiB5Ow/0.jpg</imageUrl>
+        <videoId>SaJuNAiB5Ow</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -4889,6 +5800,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Rebound</title>
+        <year>2009</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Upon discovering her husband's infidelity, Sandy leaves the suburbs and moves into the city. There, she befriends Aram, a guy whose wife only married him so she could get a green card. Sandy hires Aram to be her nanny, and it isn't long until Aram and Sandy find out they get along wonderfully and start to date. But is their relationship real or is it, in fact, just a rebound for both of them?</description>
+        <imageUrl>https://img.youtube.com/vi/QfOqND0w-S0/0.jpg</imageUrl>
+        <videoId>QfOqND0w-S0</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Last Goodbye</title>
         <year>2025</year>
         <genre>Romance</genre>
@@ -4935,6 +5895,102 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Opposites Attract</title>
+        <year>2015</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>She's a divorce lawyer, single mother and perpetually at war against men, he is a couple's therapist, single and not looking, they meet and collide in a bourgeois and romantic Rome...</description>
+        <imageUrl>https://img.youtube.com/vi/l2Kn6IJLNlw/0.jpg</imageUrl>
+        <videoId>l2Kn6IJLNlw</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>A Chef's Last Hope</title>
+        <year>2025</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/fKoH5p7PulY/0.jpg</imageUrl>
+        <videoId>fKoH5p7PulY</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -5101,6 +6157,102 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Dirt Road to Lafayette Music has no borders</title>
+        <year>2026</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/1IYQO5ZuTRw/0.jpg</imageUrl>
+        <videoId>1IYQO5ZuTRw</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Wall Street Prodigy</title>
+        <year>2026</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/Y-W_jejLv8U/0.jpg</imageUrl>
+        <videoId>Y-W_jejLv8U</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Break-Up</title>
         <year>2006</year>
         <genre>Romance</genre>
@@ -5113,6 +6265,55 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Catwalk Confessions</title>
+        <year>2026</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/wVl16iSfk-8/0.jpg</imageUrl>
+        <videoId>wVl16iSfk-8</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -5180,6 +6381,87 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Unfinished Story</title>
+        <year>1955</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>The local doctor Yelizaveta Maksimovna is a beautiful woman and a wonderful sympathetic person. She is lonely, although she is cared for by a confident and promising colleague. Yelizaveta Maksimovna has one patient, a manly, full-energy ship builder Yershov, chained to the bed with a paralysis of both legs.  All doctors recommend him rest, and Elizaveta Maksimovna advises to work and not feel sorry for herself. Yershov with all his heart falls in love with his doctor, and she loves him, but she does not dare to say her feelings. Ershov thinks that he has no hopes, but...</description>
+        <imageUrl>https://img.youtube.com/vi/DfhTcdNGrgM/0.jpg</imageUrl>
+        <videoId>DfhTcdNGrgM</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Forever Young: How Rock 'n' Roll Grew Up</title>
+        <year>2010</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Despite the mantra of 'live fast, die young', Britain's first rock 'n' roll generations are now enjoying old age. What was once about youth and taking risks is now about longevity, survival, nostalgia and refusing to grow up, give up or shut up. But what happens when the music refuses to die and its performers refuse to leave the stage? What happens when rock's youthful rebelliousness is delivered wrapped in wrinkles?</description>
+        <imageUrl>https://img.youtube.com/vi/XmlcqkUGE6k/0.jpg</imageUrl>
+        <videoId>XmlcqkUGE6k</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Kendrick Lamar Live: The Big Steppers Tour</title>
+        <year>2022</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Kendrick Lamar is back and performing live from Paris. Inspired by Lamar’s critically-acclaimed latest album, The Big Steppers Tour is not to be missed.</description>
+        <imageUrl>https://img.youtube.com/vi/z6yQOBSoHXM/0.jpg</imageUrl>
+        <videoId>z6yQOBSoHXM</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Sunday School Musical</title>
         <year>2008</year>
         <genre>Romance</genre>
@@ -5187,6 +6469,134 @@
         <description>Two competing groups of high school students must rally together and enter a song and dance competition in order to save their church from closing.</description>
         <imageUrl>https://img.youtube.com/vi/PPVUR2YNcMA/0.jpg</imageUrl>
         <videoId>PPVUR2YNcMA</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Runaways</title>
+        <year>2010</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Joan Jett and Cherie Currie, two rebellious teenagers from Southern California, become the frontwomen for The Runaways -- the now-legendary group that paved the way for future generations of female rockers. Under the Svengali-like influence of impresario Kim Fowley, the band becomes a huge success.</description>
+        <imageUrl>https://img.youtube.com/vi/9WSsMS4JtCk/0.jpg</imageUrl>
+        <videoId>9WSsMS4JtCk</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Throwdown: Together Forever United</title>
+        <year>2004</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Orange County punk rock band Throwdown flings off the gauntlet in this riotous and rowdy romp through their musical history. Find out how the group first got together, how they rose through the punk rock ranks and what fuels their raucous performances. Features behind-the-scenes footage from the Summer Tour of 1999, 2000 and 2001; photos shot in the United States and around the world; a music video for "Forever"; interviews and more.</description>
+        <imageUrl>https://img.youtube.com/vi/rS6OarKtS0Y/0.jpg</imageUrl>
+        <videoId>rS6OarKtS0Y</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>A Man Wishes for the First, A Woman Wishes for the Last</title>
+        <year>2023</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>A love story of four seasons. “Spring, the first time they met”; The moment Dongjun saw Hyeji, flowers bloomed like it was springtime. He seized the moment and confessed his feelings for her. But Hyeji turns him down, saying they'll meet again if they are meant to be. And just like a miracle, Dongjun runs into Hyeji again. Dongjun’s heart starts beating, and their love blossoms. Their story is follows four more seasons; “Hot, fierce summer”, “Fall, falling out of love”, “Cold, miserable winter” and finally, “Again, Spring”.</description>
+        <imageUrl>https://img.youtube.com/vi/yEb7i_BpaNM/0.jpg</imageUrl>
+        <videoId>yEb7i_BpaNM</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Eating Me Up Confront the past to save the present</title>
+        <year>2025</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/0V-CFoAdcAc/0.jpg</imageUrl>
+        <videoId>0V-CFoAdcAc</videoId>
         <available_subtitles>
             <sub>en</sub>
         </available_subtitles>
