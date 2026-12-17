@@ -9,22 +9,13 @@ if not TOKEN:
     print("⚠️  MIRROR_TOKEN nije postavljen — preskačem mirror.")
     sys.exit(0)
 
-# Kome ide šta. Ključ = "user/repo", vrednost = lista lokalnih fajlova
-# (remote putanja = ime fajla u rootu ciljanog repoa)
-MIRROR_FILES = {
-    "sevcet/schoder": [
-        "domaci_filmovi.xml",
-        "domace_serije.xml",
-    ],
-    "sevcet/exyuflix": [
-        "domaci_filmovi.xml",
-        "domace_serije.xml",
-    ],
-}
-
-# strani_xml folder → svi XML fajlovi unutra idu u root ovih repoa
+# Mapping: strani XML fajlovi iz strani_xml/ → schoder (u koren repoa)
 STARANI_XML_DIR = "strani_xml"
-STARANI_XML_REPOS = ["sevcet/schoder", "sevcet/exyuflix"]
+STARANI_XML_REPO = "sevcet/schoder"
+
+# Domaći fajlovi → exyuflix (u koren repoa)
+DOMACI_FILES = ["domaci_filmovi.xml", "domace_serije.xml"]
+DOMACI_REPO = "sevcet/exyuflix"
 
 
 def upload(repo: str, remote_path: str, local_path: str):
@@ -52,21 +43,18 @@ def upload(repo: str, remote_path: str, local_path: str):
 def main():
     print("=== Mirror u stare repoe ===\n")
 
-    # 1) Domaći fajlovi (filmovi + serije) u oba repoa
-    for repo, files in MIRROR_FILES.items():
-        print(f"→ {repo}")
-        for f in files:
-            upload(repo, f, f)
+    # 1) Domaći fajlovi → exyuflix
+    print(f"→ {DOMACI_REPO}")
+    for f in DOMACI_FILES:
+        upload(DOMACI_REPO, f, f)
 
-    # 2) Strani XML fajlovi (svi iz strani_xml foldera)
+    # 2) Strani XML fajlovi → schoder (flatten: iz strani_xml/ u koren)
     if Path(STARANI_XML_DIR).exists():
         xml_files = sorted(Path(STARANI_XML_DIR).glob("*.xml"))
         if xml_files:
-            print(f"\n→ strani_xml ({len(xml_files)} fajlova)")
-            for repo in STARANI_XML_REPOS:
-                print(f"   u {repo}:")
-                for f in xml_files:
-                    upload(repo, f.name, str(f))
+            print(f"\n→ {STARANI_XML_REPO} ({len(xml_files)} fajlova iz strani_xml/)")
+            for f in xml_files:
+                upload(STARANI_XML_REPO, f.name, str(f))
 
 
 if __name__ == "__main__":
