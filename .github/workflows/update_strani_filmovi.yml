@@ -54,3 +54,8 @@ jobs:
           git add strani_filmovi_baza.json strani_processed.json strani_rotation_state.json strani_xml/
           git diff --staged --quiet || git commit -m "chore: automatsko ažuriranje stranih filmova [skip ci]"
           git push
+
+      - name: Mirror u stare repoe
+        env:
+          MIRROR_TOKEN: ${{ secrets.MIRROR_TOKEN }}
+        run: python mirror.py
