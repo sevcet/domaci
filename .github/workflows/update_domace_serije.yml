@@ -15,8 +15,6 @@ jobs:
   update-series:
     runs-on: ubuntu-latest
 
-    # Pokreće se samo ako je prethodni workflow uspešno završio (zelen ✅)
-    # ili ako je ručno pokrenut / cron fallback
     if: ${{ github.event_name == 'workflow_dispatch' || github.event_name == 'schedule' || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success') }}
 
     steps:
@@ -48,6 +46,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add domace_serije_baza.json domace_serije.xml
+          git add domace_serije_baza.json domace_serije_processed.json domace_serije.xml
           git diff --staged --quiet || git commit -m "chore: automatsko ažuriranje domaćih serija [skip ci]"
           git push
+
+      - name: Mirror u stare repoe
+        env:
+          MIRROR_TOKEN: ${{ secrets.MIRROR_TOKEN }}
+        run: python mirror.py
