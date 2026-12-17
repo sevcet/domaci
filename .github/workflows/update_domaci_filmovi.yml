@@ -3,7 +3,7 @@ name: Daily Domaci Filmovi Update
 on:
   schedule:
     - cron: '0 3 * * *'   # Svakog dana u 03:00 UTC
-  workflow_dispatch:       # Ručno pokretanje
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -44,3 +44,8 @@ jobs:
           git add domaci_filmovi_baza.json domaci_filmovi.xml
           git diff --staged --quiet || git commit -m "chore: automatsko ažuriranje domaćih filmova [skip ci]"
           git push
+
+      - name: Mirror u stare repoe
+        env:
+          MIRROR_TOKEN: ${{ secrets.MIRROR_TOKEN }}
+        run: python mirror.py
