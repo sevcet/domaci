@@ -880,6 +880,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Glassland</title>
+        <year>2015</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>In a desperate attempt to reunite his broken family, a young taxi driver becomes entangled in the criminal underworld.</description>
+        <imageUrl>https://img.youtube.com/vi/qQX_mmUmHuU/0.jpg</imageUrl>
+        <videoId>qQX_mmUmHuU</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>She Has 30 Days to Get PregnantAnd Zero Boyfriend! Rom-Com</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -2314,6 +2363,55 @@
             <sub>th</sub>
             <sub>tr</sub>
             <sub>ur</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Goldie</title>
+        <year>2020</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Goldie, a precocious teenager in a family shelter, wages war against the system to keep her sisters together while she pursues her dreams of being a dancer. This is a story about displaced youth, ambition, and maintaining your spirit in the face of insurmountable obstacles.</description>
+        <imageUrl>https://img.youtube.com/vi/b0os1tmjz1Y/0.jpg</imageUrl>
+        <videoId>b0os1tmjz1Y</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
         </available_subtitles>
@@ -3801,6 +3899,57 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Eve's Bayou</title>
+        <year>1997</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Summer heats up in rural Louisiana beside Eve’s Bayou, 1962, as the Batiste family tries to survive the secrets they’ve kept and the betrayals they’ve endured.</description>
+        <imageUrl>https://img.youtube.com/vi/DUQWnrRtufo/0.jpg</imageUrl>
+        <videoId>DUQWnrRtufo</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Locked In An Asylum With A Sinister Doctor! Shock Vincent Price</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -3860,6 +4009,55 @@
         <description>Two former friends find themselves summoned to their late friend's estate hearing. To claim their inheritance, they must first confront their past relationship while undergoing a polygraph test.</description>
         <imageUrl>https://img.youtube.com/vi/uizhSmRm7_4/0.jpg</imageUrl>
         <videoId>uizhSmRm7_4</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Ruby's Choice</title>
+        <year>2022</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>After being forced to share her room with her dementia-suffering grandmother, a teen's resentment turns to love as she uncovers family secrets and gains a new understanding of her grandmother's past.</description>
+        <imageUrl>https://img.youtube.com/vi/mlTxXal7c_Q/0.jpg</imageUrl>
+        <videoId>mlTxXal7c_Q</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -4253,171 +4451,6 @@
         <description>Nema opisa.</description>
         <imageUrl>https://img.youtube.com/vi/G035LJezQZs/0.jpg</imageUrl>
         <videoId>G035LJezQZs</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>cs</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fi</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>sr</sub>
-            <sub>sv</sub>
-            <sub>sw</sub>
-            <sub>te</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>When The Worst Handyman Gets Hired Adventures of a Plumber's Mate</title>
-        <year>2026</year>
-        <genre>Drama</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/ryzPTklOHfc/0.jpg</imageUrl>
-        <videoId>ryzPTklOHfc</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>cs</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fi</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>sr</sub>
-            <sub>sv</sub>
-            <sub>sw</sub>
-            <sub>te</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>THE FIRST UNDERWATER MONSTER MOVIE! The Mysterious Island</title>
-        <year>2026</year>
-        <genre>Drama</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/nIyohJhVaxg/0.jpg</imageUrl>
-        <videoId>nIyohJhVaxg</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>cs</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>nl</sub>
-            <sub>pa</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>sr</sub>
-            <sub>sv</sub>
-            <sub>ta</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>ur</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Une combine à plusieurs millions qui tourne mal</title>
-        <year>2026</year>
-        <genre>Drama</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/CfpWyZBRNfw/0.jpg</imageUrl>
-        <videoId>CfpWyZBRNfw</videoId>
-        <available_subtitles>
-            <sub>de</sub>
-            <sub>fr</sub>
-            <sub>en</sub>
-            <sub>pt</sub>
-            <sub>es</sub>
-            <sub>it</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>fr</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>2026 - An Impossible Journey Through Nazi Germany</title>
-        <year>2026</year>
-        <genre>Drama</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/6TzAOm-CvI8/0.jpg</imageUrl>
-        <videoId>6TzAOm-CvI8</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>

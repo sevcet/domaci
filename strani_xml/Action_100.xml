@@ -342,6 +342,54 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Lost Horizon</title>
+        <year>1973</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>While escaping war-torn China, a group of Europeans crash in the Himalayas, where they are rescued and taken to the mysterious Valley of the Blue Moon, Shangri-La.</description>
+        <imageUrl>https://img.youtube.com/vi/gLykJTyzmcQ/0.jpg</imageUrl>
+        <videoId>gLykJTyzmcQ</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Widowed &amp; Alone in 1848: Can She Survive?</title>
         <year>2026</year>
         <genre>Action</genre>
@@ -848,6 +896,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Turbo Kid</title>
+        <year>2015</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>In a post-apocalyptic wasteland, an orphaned teen must battle a ruthless warlord to save the girl of his dreams.</description>
+        <imageUrl>https://img.youtube.com/vi/JeSr0RJnITQ/0.jpg</imageUrl>
+        <videoId>JeSr0RJnITQ</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Miyamoto Musashi</title>
         <year>1973</year>
         <genre>Action</genre>
@@ -1093,6 +1190,55 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Survive the Night</title>
+        <year>2020</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>A disgraced doctor and his family are held hostage at their home by criminals on the run, when a robbery-gone-awry requires them to seek immediate medical attention.</description>
+        <imageUrl>https://img.youtube.com/vi/q07RQiftbMI/0.jpg</imageUrl>
+        <videoId>q07RQiftbMI</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -1792,6 +1938,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Haunted House on Kirby Road</title>
+        <year>2016</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Six stoner best friends discover a viral video of a local teen who disappeared years ago from an alleged haunted house in their neighbourhood. Searching for one last adventure before graduating high school, the teens decide to investigate this local urban legend, only to discover this night could be their worst, and possible last, experience of their lives.</description>
+        <imageUrl>https://img.youtube.com/vi/PKH9j1mtRSg/0.jpg</imageUrl>
+        <videoId>PKH9j1mtRSg</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Child He Saved</title>
         <year>2026</year>
         <genre>Action</genre>
@@ -1939,6 +2134,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Eagle Wings</title>
+        <year>2021</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Two Nigerian Airforce Officers owe a duty to rescue their colleague and coursemate who crashed in enemy territory, the rescue operation becomes a major offensive attack on the stronghold of the terrorist.</description>
+        <imageUrl>https://img.youtube.com/vi/-Y9WM1YHag0/0.jpg</imageUrl>
+        <videoId>-Y9WM1YHag0</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Last Legion</title>
         <year>2007</year>
         <genre>Action</genre>
@@ -1985,6 +2229,55 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Redbad</title>
+        <year>2018</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>In the year of 754 AD, during a time of epic battles and bloodshed, the legend of the pagan warrior king, Rebad, is born, but so is a new weapon against his people: Christianity. Redbad must ultimately unite a Viking army powerful enough to defeat the seemingly invincible Franks.</description>
+        <imageUrl>https://img.youtube.com/vi/foJM1oUYyTs/0.jpg</imageUrl>
+        <videoId>foJM1oUYyTs</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -2329,6 +2622,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Substitute: Failure Is Not an Option</title>
+        <year>2001</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>A former mercenary joins a military academy as a teacher. He soon discovers a neo-Nazi group, code-named Werewolves, formed among the cadets. He also quickly finds that they have military leadership among the officers at the Academy.</description>
+        <imageUrl>https://img.youtube.com/vi/50MUb7nnuLs/0.jpg</imageUrl>
+        <videoId>50MUb7nnuLs</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Undercover Cop Caught Between Two Rival Mobs! CROSSFIRE</title>
         <year>2026</year>
         <genre>Action</genre>
@@ -2427,6 +2769,55 @@
             <audio>en-US</audio>
             <audio>es</audio>
             <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The World of the Dead</title>
+        <year>1970</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Santo and Blue Demon take on a 300-year-old witch with a nasty attitude. She raises a legion of zombies and sends them to fight Santo in his home and in the rings.</description>
+        <imageUrl>https://img.youtube.com/vi/o2Q1Vvmzl9E/0.jpg</imageUrl>
+        <videoId>o2Q1Vvmzl9E</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -2968,6 +3359,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>ROAR : Predator's Land</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/tOFK0ybrRds/0.jpg</imageUrl>
+        <videoId>tOFK0ybrRds</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>GUARDIANS OF TIME - Trapped in a Magical Realm!</title>
         <year>2026</year>
         <genre>Action</genre>
@@ -3112,6 +3552,59 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Vigilante Diaries</title>
+        <year>2016</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>The Vigilante Diaries is a high octane action-adventure film featuring 90's movie heroes, explosive action, and international espionage. The film revolves around a team of black-ops agents turned crime-fighters, led by a brooding anti-hero, known only as "The Vigilante." These jam-packed missions of rescue and revenge take us from the mega-mansions and underbelly of Los Angeles to far away places like Iraq, Armenia, Russia, and The United Kingdom to introduce us to a cast of colorful, dangerous, and hilarious characters. From Beverly Hills filmmaker Mike Hanover, to a trio of Asian femme fatales, to ruthless Armenian mobsters, and at the top, a pair of deep cover super spies hell bent on throwing the world into chaos.</description>
+        <imageUrl>https://img.youtube.com/vi/8h4OAm4NF48/0.jpg</imageUrl>
+        <videoId>8h4OAm4NF48</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>fr</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -4159,6 +4652,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Final Run</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Pierce Butler, a former Marine and long-retired marijuana smuggler, whose wife is suffering from a rare type of cancer, must return to his drug-running ways and make one Final Load in order to save his house, his company, and his wife.</description>
+        <imageUrl>https://img.youtube.com/vi/VmMgF4HkU2o/0.jpg</imageUrl>
+        <videoId>VmMgF4HkU2o</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A Magical Family Adventure! Jungle Boy</title>
         <year>2026</year>
         <genre>Action</genre>
@@ -4329,532 +4871,6 @@
         <videoId>Nbwr2x_nyqs</videoId>
         <available_subtitles>
             <sub>en</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>The Survivor</title>
-        <year>2022</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>Harry Haft is a boxer who fought fellow prisoners in the concentration camps to survive. Haunted by the memories and his guilt, he attempts to use high-profile fights against boxing legends like Rocky Marciano as a way to find his first love again.</description>
-        <imageUrl>https://img.youtube.com/vi/wDk0lHO1kAw/0.jpg</imageUrl>
-        <videoId>wDk0lHO1kAw</videoId>
-        <available_subtitles>
-            <sub>zh</sub>
-            <sub>ko</sub>
-            <sub>en</sub>
-            <sub>nl</sub>
-            <sub>el</sub>
-            <sub>it</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>su</sub>
-            <sub>hi</sub>
-            <sub>fil</sub>
-            <sub>id</sub>
-            <sub>da</sub>
-            <sub>fa</sub>
-            <sub>de</sub>
-            <sub>fr</sub>
-            <sub>si</sub>
-            <sub>jv</sub>
-            <sub>vi</sub>
-            <sub>iw</sub>
-            <sub>no</sub>
-            <sub>bn</sub>
-            <sub>tr</sub>
-            <sub>ja</sub>
-            <sub>bg</sub>
-            <sub>ro</sub>
-            <sub>ar</sub>
-            <sub>ru</sub>
-            <sub>pt</sub>
-            <sub>ms</sub>
-            <sub>es</sub>
-            <sub>ml</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>pl</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Hamburger Hill</title>
-        <year>1987</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>The men of Bravo Company are facing a battle that's all uphill… up Hamburger Hill. Fourteen war-weary soldiers are battling for a mud-covered mound of earth so named because it chews up soldiers like chopped meat. They are fighting for their country, their fellow soldiers and their lives. War is hell, but this is worse. Hamburger Hill tells it the way it was, the way it really was. It's a raw, gritty and totally unrelenting dramatic depiction of one of the fiercest battles of America's bloodiest war. This happened. Hamburger Hill - war at its worst, men at their best.</description>
-        <imageUrl>https://img.youtube.com/vi/KHOQ6TJR2W0/0.jpg</imageUrl>
-        <videoId>KHOQ6TJR2W0</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Diplomatic Siege</title>
-        <year>1999</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>When Steve Mitchell is clandestinely sent to the US embassy in Bucharest, Romania to disarm a nuclear bomb that has secretly remained in the building since the end of the Cold War, little does he know that other problems will soon erupt. He must join Erica Long, a diplomatic attaché who is not all that she appears, to work together on setting the correct computer code that will disable the weapon and accomplish the mission. But while watching video monitors from inside a long-forgotten surveillance room, Steve witnesses a surprising deadly takeover of the building by the Serbian Liberation Front.</description>
-        <imageUrl>https://img.youtube.com/vi/-zYsQJj1MYo/0.jpg</imageUrl>
-        <videoId>-zYsQJj1MYo</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Saviour of the Soul</title>
-        <year>1991</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>A woman blinds a martial arts master and his pupil vows revenge on her. She is forced to abandon her loved ones without explanation in order to protect them from her ill-intentioned pursuer.</description>
-        <imageUrl>https://img.youtube.com/vi/UfNbGE_lpZs/0.jpg</imageUrl>
-        <videoId>UfNbGE_lpZs</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Electrifying... Supercharged Action! High Voltage</title>
-        <year>2026</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/6mUXyXY4hCo/0.jpg</imageUrl>
-        <videoId>6mUXyXY4hCo</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>cs</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fi</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>sr</sub>
-            <sub>sv</sub>
-            <sub>sw</sub>
-            <sub>te</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-            <audio>fr</audio>
-            <audio>pl</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Sunsi le formidable karatéka Action, Kung Fu</title>
-        <year>2026</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/Kh3Q7u1e13s/0.jpg</imageUrl>
-        <videoId>Kh3Q7u1e13s</videoId>
-        <available_subtitles>
-            <sub>fr</sub>
-            <sub>ja</sub>
-            <sub>cs</sub>
-            <sub>zh</sub>
-            <sub>hi</sub>
-            <sub>ko</sub>
-            <sub>ro</sub>
-            <sub>es</sub>
-            <sub>en</sub>
-            <sub>id</sub>
-            <sub>vi</sub>
-            <sub>fil</sub>
-            <sub>ms</sub>
-            <sub>pt</sub>
-            <sub>iw</sub>
-            <sub>tr</sub>
-            <sub>pl</sub>
-            <sub>th</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-            <audio>fr</audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Terror at the Water Park: The Cyber-Beast is Hungry - CORIN NEMEC</title>
-        <year>2026</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/0Ou6qbh9inU/0.jpg</imageUrl>
-        <videoId>0Ou6qbh9inU</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>cs</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fi</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>sr</sub>
-            <sub>sv</sub>
-            <sub>sw</sub>
-            <sub>te</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-            <audio>es</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Future Hunters</title>
-        <year>1988</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>A man from a post-apocalyptic future travels back in time to prevent the coming nuclear holocaust and enlists the help of a young couple.</description>
-        <imageUrl>https://img.youtube.com/vi/FxK5jFSLBE4/0.jpg</imageUrl>
-        <videoId>FxK5jFSLBE4</videoId>
-        <available_subtitles>
-            <sub>zh</sub>
-            <sub>ko</sub>
-            <sub>en</sub>
-            <sub>nl</sub>
-            <sub>el</sub>
-            <sub>it</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>su</sub>
-            <sub>hi</sub>
-            <sub>fil</sub>
-            <sub>id</sub>
-            <sub>da</sub>
-            <sub>fa</sub>
-            <sub>de</sub>
-            <sub>fr</sub>
-            <sub>si</sub>
-            <sub>jv</sub>
-            <sub>vi</sub>
-            <sub>iw</sub>
-            <sub>no</sub>
-            <sub>bn</sub>
-            <sub>tr</sub>
-            <sub>ja</sub>
-            <sub>bg</sub>
-            <sub>ro</sub>
-            <sub>ar</sub>
-            <sub>ru</sub>
-            <sub>pt</sub>
-            <sub>ms</sub>
-            <sub>es</sub>
-            <sub>ml</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>pl</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Blowback</title>
-        <year>2022</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>When a master thief is sabotaged during a bank heist and left for dead, he seeks revenge on his former crew one target at a time. Now, with the cops and the mob closing in, he's in the race of his life to reclaim an untold fortune in cryptocurrency from those who double-crossed him.</description>
-        <imageUrl>https://img.youtube.com/vi/nYnNIsbD74o/0.jpg</imageUrl>
-        <videoId>nYnNIsbD74o</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Assault on VA-33</title>
-        <year>2021</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>Decorated army veteran Jason Hill is on a routine visit to the local VA hospital when organized terrorists infiltrate the building and take hostages, including a decorated general, and Hill’s wife. The highly trained veteran is outnumbered and the last line of defense, taking on a building full of armed insurgents before it’s too late.</description>
-        <imageUrl>https://img.youtube.com/vi/lE_H9cK6KMk/0.jpg</imageUrl>
-        <videoId>lE_H9cK6KMk</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Unbeatable</title>
-        <year>2013</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>Fai, once a world champion in boxing, escapes to Macau from the loan sharks and unexpectedly encounters Qi, a young chap who is determined to win a boxing match. Fai becomes Qi's mentor and rediscovers his passion to fight not only in the ring but for his life and the cares.</description>
-        <imageUrl>https://img.youtube.com/vi/Ok-6dPnNH2o/0.jpg</imageUrl>
-        <videoId>Ok-6dPnNH2o</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
         </available_subtitles>
         <available_audio>
             <audio>en</audio>

@@ -1035,6 +1035,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Winter: Battleground</title>
+        <year>2026</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Hunted by an AI-controlled regime, a rogue soldier hiding in the forest must outfight elite assassins, cybernetic soldiers, and corrupted machines to stop an artificial intelligence from seizing total control of America.</description>
+        <imageUrl>https://img.youtube.com/vi/-1JFfwHW9ek/0.jpg</imageUrl>
+        <videoId>-1JFfwHW9ek</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>100 Million BC</title>
         <year>2008</year>
         <genre>SciFi</genre>
@@ -1326,6 +1375,70 @@
             <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Planetarium</title>
+        <year>2016</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>In 1930s France, two sisters who are thought to be able to communicate with ghosts meet a visionary producer while performing in Paris.</description>
+        <imageUrl>https://img.youtube.com/vi/Kr8S0sWom3Q/0.jpg</imageUrl>
+        <videoId>Kr8S0sWom3Q</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Volcanic Ash Chaos: Inside the Eruption</title>
+        <year>Nedostupno</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Featuring eyewitness footage, this documentary charts the global impact of the 2010 eruption of a volcano in Iceland, which caused the greatest disruption to air travel since 9/11.</description>
+        <imageUrl>https://img.youtube.com/vi/orizFCwQVwA/0.jpg</imageUrl>
+        <videoId>orizFCwQVwA</videoId>
+        <available_subtitles>
+            <sub>live_chat</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -1793,6 +1906,55 @@
             <audio>nl-NL</audio>
             <audio>pt-BR</audio>
             <audio>ru</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Quiet Hour</title>
+        <year>2026</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>"The Quiet Hour" is a gripping, intimate drama set over the course of one relentless night shift in an NHS hospital, where overworked nurse Riya battles exhaustion, guilt, and the ghosts of past mistakes while caring for her patients. As she juggles a collapsing system, an understaffed ward, and a stream of emergencies—from dying patients to Fred, a combative amputee, and a medical error that nearly costs a life—her professional composure begins to fracture. Haunted by the memory of a young girl she couldn’t save and the growing distance from her teenage daughter, Riya’s night spirals into a raw reckoning with compassion, burnout, and the quiet heroism that holds the health service together.</description>
+        <imageUrl>https://img.youtube.com/vi/f5mN4rxSX5Y/0.jpg</imageUrl>
+        <videoId>f5mN4rxSX5Y</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -2311,6 +2473,55 @@
             <sub>su</sub>
             <sub>sv</sub>
             <sub>th</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Darken</title>
+        <year>2017</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Darken is set in a bizarre, mysterious, and violent unknown world with danger and death around every corner. After a young woman is accosted by a dying warrior in the middle of the street, a bizarre incantation propels her into the realm of Darken - a violent prison-like world of labyrinthine rooms, interconnected with no apparent rhyme or reason and no way of escape. As she fights for survival within this brutal place, she finds allies who are rebelling against the rule of a self-appointed religious despot who demands allegiance to an all-powerful god called "Mother Darken." Eve and her allies must fight with everything they have if they are to have any hope of surviving the horrors Darken has in store for them.</description>
+        <imageUrl>https://img.youtube.com/vi/jhc-mDYc99I/0.jpg</imageUrl>
+        <videoId>jhc-mDYc99I</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
         </available_subtitles>
@@ -2859,6 +3070,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>White Sky</title>
+        <year>2021</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>When three campers witness an alien mothership descending on their town and turning the population into "Altered" human beings, they team up with a reclusive stranger who offers to guide them to safety. As they're chased deep into the forest and one of them becomes infected, they realize there's nowhere to hide from the Altered horde that seems intent upon finding and assimilating them.</description>
+        <imageUrl>https://img.youtube.com/vi/a3tIePkvZ-s/0.jpg</imageUrl>
+        <videoId>a3tIePkvZ-s</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Abraxas, Guardian of the Universe</title>
         <year>1990</year>
         <genre>SciFi</genre>
@@ -2917,6 +3177,55 @@
         <description>In this sci-fi/western film set two hundred years from now, a bank robber, Grange is captured and sentenced to the penal colony on the mining planet Proxima Centauri 3 where he meets bounty-hunter Walker, and the Colonel, a retired policeman from LA who was considered the best of his kind. Grange is a dangerous lunatic and Walker and the Colonel must team up to keep him from escaping.</description>
         <imageUrl>https://img.youtube.com/vi/h5KEBxrtslA/0.jpg</imageUrl>
         <videoId>h5KEBxrtslA</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Locked in Space</title>
+        <year>2026</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/luS_lcHBCUk/0.jpg</imageUrl>
+        <videoId>luS_lcHBCUk</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -3129,6 +3438,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Timestalker</title>
+        <year>2024</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Hapless Agnes repeatedly falls for the wrong guy, dies a grim death, and is reincarnated a century later. As she experiences romantic misfortune spanning various eras, Agnes aims to avoid repeat mistakes and finally break the cycle.</description>
+        <imageUrl>https://img.youtube.com/vi/VRNjjtJ6ynQ/0.jpg</imageUrl>
+        <videoId>VRNjjtJ6ynQ</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Crab Island Survival begins when the net is empty</title>
         <year>2025</year>
         <genre>SciFi</genre>
@@ -3301,6 +3659,55 @@
             <audio>es</audio>
             <audio>fr</audio>
             <audio>it</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Secret of Karma</title>
+        <year>2020</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>The story of a man who sees his past lives from before he was born after being declared dead for the second time.</description>
+        <imageUrl>https://img.youtube.com/vi/tYtSnb1f_SM/0.jpg</imageUrl>
+        <videoId>tYtSnb1f_SM</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -3550,6 +3957,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Restart the Earth</title>
+        <year>2021</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>When a drug to replicate plant cells creates a sentient form of flower, the planet is over taken by flora and humankind is depleted. A Chinese task force, a widowed father and his young daughter fight to survive in a mission to inject an antidote to the core of the plants to reverse their growth.</description>
+        <imageUrl>https://img.youtube.com/vi/C1zN-5LU9Q4/0.jpg</imageUrl>
+        <videoId>C1zN-5LU9Q4</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A.I. Rising</title>
         <year>2018</year>
         <genre>SciFi</genre>
@@ -3711,6 +4167,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Polaris</title>
+        <year>2017</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>A psychologically traumatized war photographer is locked in a desperate struggle to protect her secrets and escape her inevitable return to the Middle East.</description>
+        <imageUrl>https://img.youtube.com/vi/5yD8L_jcSws/0.jpg</imageUrl>
+        <videoId>5yD8L_jcSws</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>NHL's Masked Men: The Last Line of Defense</title>
         <year>1998</year>
         <genre>SciFi</genre>
@@ -3862,6 +4367,104 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Saturnalia</title>
+        <year>2022</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>A cave-girl from outer space wreaks havoc after she is brought to life by a top secret super-weapon that transforms drawings into real people.</description>
+        <imageUrl>https://img.youtube.com/vi/JJ0dLXxkod4/0.jpg</imageUrl>
+        <videoId>JJ0dLXxkod4</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Angel's Tide</title>
+        <year>1995</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Diane Collier, a woman of the 90's who has achieved almost everything a career woman could want, is stricken with a terminal illness that even her good credit cards cannot protect her from. As she balances denial and acceptance, she tries to "hold on" to her world through indulgence in sex and chocolate and consumption of material goods while trying to make peace with her father after years of self-imposed exile. Her father, a painter who never forgave Diane for going into the commercial art field, tries to welcome her back, but their personalities are on a crash collision course, and he is unable to be the willing ear for her secret, that she will soon die. The image of time slipping by is accentuated for Diane when she meets a wise clock-shop owner who rents her an apartment near her parents' house, while a mysterious angel, a cherubic little girl appears to Diane alone, calling her, inspiring her to paint a portrait of the angel and to face her destiny.</description>
+        <imageUrl>https://img.youtube.com/vi/1NjX8h_N0I0/0.jpg</imageUrl>
+        <videoId>1NjX8h_N0I0</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Deep Freeze Rescue</title>
         <year>2026</year>
         <genre>SciFi</genre>
@@ -3962,6 +4565,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Imitation Girl</title>
+        <year>2017</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>A mysterious young woman materializes in the middle of the southwestern desert, where each step teaches her about her new world and her new body. As she assumes her new life, she discovers she has a twin with whom she shares more than just an outward appearance.</description>
+        <imageUrl>https://img.youtube.com/vi/McjFj1QPaYI/0.jpg</imageUrl>
+        <videoId>McjFj1QPaYI</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Betwitched</title>
         <year>1972</year>
         <genre>SciFi</genre>
@@ -4054,6 +4706,55 @@
             <sub>hr</sub>
             <sub>hu</sub>
             <sub>pl</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Drowning of Arthur Braxton</title>
+        <year>2021</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>When an awkward, heavily bullied schoolboy from a dysfunctional home discovers a beautiful water nymph hiding in an abandoned Edwardian bathhouse, he must confront his own personal demons in order to save them both from the depraved custodian who keeps the enchanted waters alive with the ritual sacrifice of children.</description>
+        <imageUrl>https://img.youtube.com/vi/bq7FtVYCs3U/0.jpg</imageUrl>
+        <videoId>bq7FtVYCs3U</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>

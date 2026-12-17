@@ -307,6 +307,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Satudarah - One Blood</title>
+        <year>2015</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>An intimate documentary about motorclub Satudarah, often in the news in Holland for its alleged criminal activities.</description>
+        <imageUrl>https://img.youtube.com/vi/bGq4PutXxMY/0.jpg</imageUrl>
+        <videoId>bGq4PutXxMY</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Bears : Ultimate Survivors</title>
         <year>2019</year>
         <genre>Documentary</genre>
@@ -701,6 +750,153 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Baptism</title>
+        <year>1969</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>A Mexican boy lost his parents in a fire. Terribly disfigured, he wanders through the country looking for shelter. After being turned away several times, he comes to an orphanage. The young community welcomes him. A parable shows that baptism also means acceptance into the community of Christians.</description>
+        <imageUrl>https://img.youtube.com/vi/m6IJcyxv-PU/0.jpg</imageUrl>
+        <videoId>m6IJcyxv-PU</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Dead Man Walking: Dan Walker on Death Row</title>
+        <year>2025</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>In this feature-length documentary, Dan Walker embarks on a hard-hitting investigation to uncover the truth about capital punishment in the US, and explores the reality of life on death row.</description>
+        <imageUrl>https://img.youtube.com/vi/gLVtjtCBLLg/0.jpg</imageUrl>
+        <videoId>gLVtjtCBLLg</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Vice News Presents - City Under Fire: Inside the War in Ukraine</title>
+        <year>2023</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>With exclusive access to soldiers and civilians, explore the human cost and decisions made to save Ukraine's most key city in an endless Russian war.</description>
+        <imageUrl>https://img.youtube.com/vi/RVMOHFfE_wk/0.jpg</imageUrl>
+        <videoId>RVMOHFfE_wk</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Nightmare Factory</title>
         <year>2011</year>
         <genre>Documentary</genre>
@@ -842,6 +1038,55 @@
             <sub>hr</sub>
             <sub>hu</sub>
             <sub>pl</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Death Sounds a Quiet Gong</title>
+        <year>2025</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>‘Death Sounds a Quiet Gong’ was originally screened at Village Works (12 St. Marks Place, New York City, NY) on October 24, 2025. The poem was first published in the inaugural release of biannual literary journal the Tough Poets Review.</description>
+        <imageUrl>https://img.youtube.com/vi/3iFlpMVy-kc/0.jpg</imageUrl>
+        <videoId>3iFlpMVy-kc</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -1051,6 +1296,55 @@
         <description>What killed King Tutankhamun? Ever since his spectacular tomb was discovered, the boy king has been the most famous pharaoh of all ancient Egypt. But his mysterious death, at just 19 years old, has never been explained. In this BBC One special, presenter Dallas Campbell reveals new scientific research and carries out unique experiments to get to the truth. For the first time, a virtual autopsy of Tut's mummified body reveals astonishing secrets about the pharaoh. Using CT scan data, the programme creates the first ever full size, scientifically accurate image of the real Tutankhamun. Brand new DNA analysis uncovers a shocking secret about Tut's family background, and the genetic trail of clues leads to a radical and revolutionary new theory to explain Tut's sudden and unexpected death. This is an epic detective story that uncovers the extraordinary truth of the boy behind the golden mask.</description>
         <imageUrl>https://img.youtube.com/vi/CuE_EnAgeV8/0.jpg</imageUrl>
         <videoId>CuE_EnAgeV8</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>My Beautiful Broken Brain</title>
+        <year>2014</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>A profoundly personal voyage into the complexity, fragility and wonder of the human brain, after Lotje Sodderland miraculously survives a hemorrhagic stroke and finds herself starting again in an alien world, bereft of language and logic. This feature documentary takes us on a genre-twisting tale that is by turns excruciating and exquisite - from the devastating consequences of a first-time neurological experiment, through to the extraordinary revelations of her altered sensory perception.</description>
+        <imageUrl>https://img.youtube.com/vi/Pe4gNVGgG1k/0.jpg</imageUrl>
+        <videoId>Pe4gNVGgG1k</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -1681,6 +1975,107 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Inner Mongolia Youth Volunteer Army - Inland Training Chapter, Kabakawa Prefecture, Chijinhara Seed Nursery</title>
+        <year>Nedostupno</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>Scenes of the Mongolian Youth Volunteer Army of Qianzhen Township.</description>
+        <imageUrl>https://img.youtube.com/vi/5N73Fz8B-ZY/0.jpg</imageUrl>
+        <videoId>5N73Fz8B-ZY</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>fr</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>King of Chaos</title>
+        <year>2025</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>4088 miles and 25 days of racing over 3 of the world's biggest bikepacking races. The Tour Divide, Colorado Trail, and Arizona Trail make up the Triple Crown. Often seen as the holy grail of bikepacking races, the Triple Crown is a badge of honor for even the hardiest of bike riders. Follow as he, Jusinas Leveika, fully cements himself in the cycling history books.  Meet the King of Chaos, one of the best racers and biggest personalities from the world of bikepacking. Always pushing at the pointy end and never failing to crack a smile. But what does it take to dig so deep?  Set against the backdrop of Justinas’s attempt at the Triple Crown, we dive into his motivation, backstory, and infectious attitude for life. With one goal in mind, “kicking ass”. He aims to race the Tour Divide, Colorado Trail, and Arizona Trail in one calendar year.</description>
+        <imageUrl>https://img.youtube.com/vi/CmvbUiBQmo8/0.jpg</imageUrl>
+        <videoId>CmvbUiBQmo8</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Boris Karloff: The Man Behind the Monster</title>
         <year>2021</year>
         <genre>Documentary</genre>
@@ -1786,6 +2181,104 @@
         <description />
         <imageUrl>https://img.youtube.com/vi/OML2ifWZrME/0.jpg</imageUrl>
         <videoId>OML2ifWZrME</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Indira Gandhi: The Death of Mother India</title>
+        <year>2004</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>The film focuses on the political issues and conflicts that led to the assassination of India's leader.</description>
+        <imageUrl>https://img.youtube.com/vi/g2LB2CsxrGo/0.jpg</imageUrl>
+        <videoId>g2LB2CsxrGo</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>I Was a Soldier</title>
+        <year>1970</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>Three young Texans try to adjust to small-town life after experiencing the emotional toll of combat in the jungles of Vietnam.</description>
+        <imageUrl>https://img.youtube.com/vi/IJQBv2fFbAE/0.jpg</imageUrl>
+        <videoId>IJQBv2fFbAE</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
