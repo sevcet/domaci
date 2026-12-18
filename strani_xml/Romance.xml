@@ -7460,6 +7460,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Perfect Catch</title>
+        <year>2017</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>When Jessica Parker’s former high school boyfriend, superstar baseball player Chase Taynor, returns to town, she finds the inspiration to reinvent her struggling diner… and revisits the past to find something even better for the future.</description>
+        <imageUrl>https://img.youtube.com/vi/6mXLeGWZZTQ/0.jpg</imageUrl>
+        <videoId>6mXLeGWZZTQ</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Forever Young: How Rock 'n' Roll Grew Up</title>
         <year>2010</year>
         <genre>Romance</genre>
