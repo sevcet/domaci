@@ -7138,6 +7138,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Heart's Creek</title>
+        <year>2024</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>After having a small car accident, a young event planner finds herself lost in the Rocky Mountains only to be rescued by a handsome mountain guide on horseback. At first the two are like oil and water but over time an attraction grows, and they learn to appreciate their difference.</description>
+        <imageUrl>https://img.youtube.com/vi/qnXRSEWoml8/0.jpg</imageUrl>
+        <videoId>qnXRSEWoml8</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Dirt Road to Lafayette Music has no borders</title>
         <year>2026</year>
         <genre>Romance</genre>
@@ -7651,6 +7700,55 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Second Chance at Happiness</title>
+        <year>2026</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/vQzB1jlc4n8/0.jpg</imageUrl>
+        <videoId>vQzB1jlc4n8</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
