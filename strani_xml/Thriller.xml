@@ -27862,6 +27862,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Bedlam</title>
+        <year>1946</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>London, 1761. St. Mary's of Bethlehem, a sinister madhouse, is visited by wealthy people who enjoy watching the patients confined there as if they were caged animals. Nell Bowen, one of the visitors, is horrified by the deplorable living conditions of the unfortunate inhabitants of this godforsaken place, better known as Bedlam.</description>
+        <imageUrl>https://img.youtube.com/vi/uXm7wPW-3iU/0.jpg</imageUrl>
+        <videoId>uXm7wPW-3iU</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Dark Sense</title>
         <year>2019</year>
         <genre>Thriller</genre>
