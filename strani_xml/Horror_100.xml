@@ -1,6 +1,55 @@
 <?xml version='1.0' encoding='utf-8'?>
 <category name="Horror">
     <movie>
+        <title>Island Escape</title>
+        <year>2023</year>
+        <genre>Horror</genre>
+        <type>film</type>
+        <description>Trapped on an island, a team of mercenaries on a rescue mission begin to question everything around them as they encounter threatening creatures living in the shadows.</description>
+        <imageUrl>https://img.youtube.com/vi/gFKDHsVIgJw/0.jpg</imageUrl>
+        <videoId>gFKDHsVIgJw</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>SHE REFUSED TO SELL THE CASTLE! The Doll of Satan</title>
         <year>2026</year>
         <genre>Horror</genre>
@@ -4874,55 +4923,6 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Soul Survivors</title>
-        <year>2001</year>
-        <genre>Horror</genre>
-        <type>film</type>
-        <description>A college freshman involved in a fatal car crash discovers she may not have survived after all when she becomes caught between the worlds of the living and the dead.</description>
-        <imageUrl>https://img.youtube.com/vi/TsHKI-PAGEI/0.jpg</imageUrl>
-        <videoId>TsHKI-PAGEI</videoId>
-        <available_subtitles>
-            <sub>zh</sub>
-            <sub>ko</sub>
-            <sub>en</sub>
-            <sub>nl</sub>
-            <sub>el</sub>
-            <sub>it</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>su</sub>
-            <sub>hi</sub>
-            <sub>fil</sub>
-            <sub>id</sub>
-            <sub>da</sub>
-            <sub>fa</sub>
-            <sub>de</sub>
-            <sub>fr</sub>
-            <sub>si</sub>
-            <sub>jv</sub>
-            <sub>vi</sub>
-            <sub>iw</sub>
-            <sub>no</sub>
-            <sub>bn</sub>
-            <sub>tr</sub>
-            <sub>ja</sub>
-            <sub>bg</sub>
-            <sub>ro</sub>
-            <sub>ar</sub>
-            <sub>ru</sub>
-            <sub>pt</sub>
-            <sub>ms</sub>
-            <sub>es</sub>
-            <sub>ml</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>pl</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
         </available_audio>
     </movie>
 </category>
