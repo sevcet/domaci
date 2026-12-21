@@ -21797,6 +21797,43 @@
         </available_audio>
     </movie>
     <movie>
+        <title>THE LIONHEARTAmbushed Before Taking the Throne</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/QWIHqP5ArEA/0.jpg</imageUrl>
+        <videoId>QWIHqP5ArEA</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fi</sub>
+            <sub>fr</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>it</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>tr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Freedom's Bullet</title>
         <year>2025</year>
         <genre>Action</genre>
