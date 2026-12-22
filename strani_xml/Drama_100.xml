@@ -1,6 +1,55 @@
 <?xml version='1.0' encoding='utf-8'?>
 <category name="Drama">
     <movie>
+        <title>The Terrible Mother</title>
+        <year>1972</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>In the kitchen of a Vermont farmhouse, four people come to sit around a table. The silence of solstice holds them together. Before a ritualized meal they each tell a story. Their stories are ominous, yet, as in the first OOBIELAND film (INTRODUCTION TO OOBIELAND), they are incomplete. Earlier, the titular mother has passed on her powers to a young woman. At the close of the film, this young woman enters the farmhouse and, with final simplicity, restores the old order.</description>
+        <imageUrl>https://img.youtube.com/vi/6tnZBeXBuTE/0.jpg</imageUrl>
+        <videoId>6tnZBeXBuTE</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Clemency</title>
         <year>2019</year>
         <genre>Drama</genre>
@@ -202,6 +251,55 @@
             <audio>it</audio>
             <audio>pl</audio>
             <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Mother Daughter Conflict</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/B14WBJ_Tg9Q/0.jpg</imageUrl>
+        <videoId>B14WBJ_Tg9Q</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -4396,76 +4494,6 @@
         </available_subtitles>
         <available_audio>
             <audio>es</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>DOS VAGABUNDOS Y UNA HERENCIA! Dios los cría Tin-Tan</title>
-        <year>2026</year>
-        <genre>Drama</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/pz8zYLvP34g/0.jpg</imageUrl>
-        <videoId>pz8zYLvP34g</videoId>
-        <available_subtitles>
-            <sub>de</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>it</sub>
-            <sub>pt</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>es</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Stranded in the Snow with the Last Man She Expected</title>
-        <year>2026</year>
-        <genre>Drama</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/aUJDhZ6s-e4/0.jpg</imageUrl>
-        <videoId>aUJDhZ6s-e4</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>cs</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fi</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>sr</sub>
-            <sub>sv</sub>
-            <sub>sw</sub>
-            <sub>te</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
         </available_audio>
     </movie>
 </category>
