@@ -185330,5 +185330,56 @@
     "available_audio_tracks": [
       "en"
     ]
+  },
+  "65XZDaIQ0oU": {
+    "video_id": "65XZDaIQ0oU",
+    "title": "THE TEACHER'S DARK LEGACY - Trapped in School With a Ruthless Killer",
+    "year": "2026",
+    "genre": "Thriller",
+    "description": "Nema opisa.",
+    "imageUrl": "https://img.youtube.com/vi/65XZDaIQ0oU/0.jpg",
+    "duration": 5612,
+    "view_count": 3020,
+    "upload_date": "20261222",
+    "available_subtitles": [
+      "ar",
+      "bg",
+      "cs",
+      "da",
+      "de",
+      "el",
+      "en",
+      "es",
+      "fa",
+      "fi",
+      "fil",
+      "fr",
+      "hi",
+      "hr",
+      "hu",
+      "id",
+      "it",
+      "iw",
+      "ja",
+      "ko",
+      "ms",
+      "nl",
+      "no",
+      "pl",
+      "pt",
+      "ro",
+      "ru",
+      "sr",
+      "sv",
+      "sw",
+      "te",
+      "th",
+      "tr",
+      "vi",
+      "zh"
+    ],
+    "available_audio_tracks": [
+      "en"
+    ]
   }
 }
