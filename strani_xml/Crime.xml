@@ -3840,6 +3840,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Highway Killer</title>
+        <year>2022</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>Created in GTA 5 using Rockstar Editor: Detectives in the BCSO pursue a killer that always seems to be one step ahead.</description>
+        <imageUrl>https://img.youtube.com/vi/DdmXz1P8aHE/0.jpg</imageUrl>
+        <videoId>DdmXz1P8aHE</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>1946 film - Dick Tracy vs. Cueball - HE'S TERRIFIC! Your Favorite Crime Crusader!</title>
         <year>2026</year>
         <genre>Crime</genre>

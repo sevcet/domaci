@@ -1,6 +1,55 @@
 <?xml version='1.0' encoding='utf-8'?>
 <category name="Documentary">
     <movie>
+        <title>Roger Rabbit and the Secrets of Toon Town</title>
+        <year>1988</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>A behind-the-scenes documentary hosted by Joanna Cassidy on the making of Who Framed Roger Rabbit.</description>
+        <imageUrl>https://img.youtube.com/vi/OFYMRJGSQyM/0.jpg</imageUrl>
+        <videoId>OFYMRJGSQyM</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>I Love My Bicycle: The Story of FBM Bikes</title>
         <year>Nedostupno</year>
         <genre>Documentary</genre>
@@ -4482,22 +4531,6 @@
             <audio>en</audio>
             <audio>fr</audio>
             <audio>it</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Homeless Not Hopeless In America Ft. "Brook"</title>
-        <year>2024</year>
-        <genre>Documentary</genre>
-        <type>film</type>
-        <description>Homeless Not Hopeless in America is a multi-award winning progressive sociological documentary which provides an up-close and vivid expression of the unreal realities, and street trenches of the impoverished environments many disenfranchised homeless Americans attempt to survive daily. Additionally, the film strongly illuminates how drug abuse is truly a mental disease that should be treated holistically, with modern medical and social services. Therefore, this emotional educational film depicts alarming statistics and substantiative research which prove that individuals should not be criminalized or incarcerated for suffering from a mental disorder (drug abuse) in which they greatly need rehabilitative assistance to overcome. Innovatively, this unprecedented documentary intensely shows how both the use of both Methamphetamine and Fentanyl have utterly destroyed the homeless population in Los Angeles, CA.</description>
-        <imageUrl>https://img.youtube.com/vi/pgtpFHOt4vs/0.jpg</imageUrl>
-        <videoId>pgtpFHOt4vs</videoId>
-        <available_subtitles>
-            <sub>fr</sub>
-            <sub>en</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
         </available_audio>
     </movie>
 </category>
