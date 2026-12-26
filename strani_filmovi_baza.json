@@ -186316,5 +186316,56 @@
     "available_audio_tracks": [
       "default"
     ]
+  },
+  "IX2SFohtuDo": {
+    "video_id": "IX2SFohtuDo",
+    "title": "Hero on the Front",
+    "year": "2018",
+    "genre": "Action",
+    "description": "A Portuguese soldier, who got stranded from his team during the La Lys battle, struggles by himself through dozens of German offensives so he can guarantee the safety of his companions.",
+    "imageUrl": "https://img.youtube.com/vi/IX2SFohtuDo/0.jpg",
+    "duration": 5317,
+    "view_count": 30250,
+    "upload_date": "20261225",
+    "available_subtitles": [
+      "ar",
+      "bg",
+      "bn",
+      "da",
+      "de",
+      "el",
+      "en",
+      "es",
+      "fa",
+      "fil",
+      "fr",
+      "hi",
+      "hr",
+      "hu",
+      "id",
+      "it",
+      "iw",
+      "ja",
+      "jv",
+      "ko",
+      "ml",
+      "ms",
+      "nl",
+      "no",
+      "pl",
+      "pt",
+      "ro",
+      "ru",
+      "si",
+      "su",
+      "sv",
+      "th",
+      "tr",
+      "vi",
+      "zh"
+    ],
+    "available_audio_tracks": [
+      "default"
+    ]
   }
 }
