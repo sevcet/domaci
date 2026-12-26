@@ -1,6 +1,72 @@
 <?xml version='1.0' encoding='utf-8'?>
 <category name="Drama">
     <movie>
+        <title>SEUL CONTRE DEUX PARRAINS DU CARTEL ! Le Tigre sort ses griffes</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/yIBWucvUYzE/0.jpg</imageUrl>
+        <videoId>yIBWucvUYzE</videoId>
+        <available_subtitles>
+            <sub>af</sub>
+            <sub>ar</sub>
+            <sub>be</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>bs</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>hy</sub>
+            <sub>id</sub>
+            <sub>is</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ka</sub>
+            <sub>kk</sub>
+            <sub>kn</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>ne</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pa</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sk</sub>
+            <sub>sl</sub>
+            <sub>sq</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>ta</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>uk</sub>
+            <sub>ur</sub>
+            <sub>uz</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Can Tarzan Save Them from the High Priest of Zar? Tarzan the Invincible Colorized</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -4487,54 +4553,6 @@
         </available_subtitles>
         <available_audio>
             <audio>es</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>A COLONIAL SCANDAL &amp; COLD-BLOODED MURDER! The Letter Oscar-Nominated Pre-Code Masterpiece!</title>
-        <year>2026</year>
-        <genre>Drama</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/MzIHG3c2exY/0.jpg</imageUrl>
-        <videoId>MzIHG3c2exY</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>cs</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>nl</sub>
-            <sub>pa</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>sr</sub>
-            <sub>sv</sub>
-            <sub>ta</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>ur</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
         </available_audio>
     </movie>
 </category>
