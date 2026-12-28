@@ -3823,6 +3823,21 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Countdown</title>
+        <year>2019</year>
+        <genre>Horror</genre>
+        <type>film</type>
+        <description>A young nurse downloads an app that tells her she only has three days to live. With time ticking away and a mysterious figure haunting her, she must find a way to save her life before time runs out.</description>
+        <imageUrl>https://img.youtube.com/vi/GN4j1Y2VcPI/0.jpg</imageUrl>
+        <videoId>GN4j1Y2VcPI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Leprechaun: Back 2 tha Hood</title>
         <year>2003</year>
         <genre>Horror</genre>
@@ -9451,6 +9466,21 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Night of the Hunted</title>
+        <year>1980</year>
+        <genre>Horror</genre>
+        <type>film</type>
+        <description>A woman with no memories runs in fear through the night when she is rescued by a man passing by. They will both have to figure out who her mysterious enemies are and what they want to achieve.</description>
+        <imageUrl>https://img.youtube.com/vi/F-TPgAFI5Eo/0.jpg</imageUrl>
+        <videoId>F-TPgAFI5Eo</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>

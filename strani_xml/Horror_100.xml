@@ -50,6 +50,21 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Night of the Hunted</title>
+        <year>1980</year>
+        <genre>Horror</genre>
+        <type>film</type>
+        <description>A woman with no memories runs in fear through the night when she is rescued by a man passing by. They will both have to figure out who her mysterious enemies are and what they want to achieve.</description>
+        <imageUrl>https://img.youtube.com/vi/F-TPgAFI5Eo/0.jpg</imageUrl>
+        <videoId>F-TPgAFI5Eo</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Island Escape</title>
         <year>2023</year>
         <genre>Horror</genre>
@@ -194,6 +209,21 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Countdown</title>
+        <year>2019</year>
+        <genre>Horror</genre>
+        <type>film</type>
+        <description>A young nurse downloads an app that tells her she only has three days to live. With time ticking away and a mysterious figure haunting her, she must find a way to save her life before time runs out.</description>
+        <imageUrl>https://img.youtube.com/vi/GN4j1Y2VcPI/0.jpg</imageUrl>
+        <videoId>GN4j1Y2VcPI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -4813,116 +4843,6 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Obsessed by Murder</title>
-        <year>2026</year>
-        <genre>Horror</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/564UNQy2-UQ/0.jpg</imageUrl>
-        <videoId>564UNQy2-UQ</videoId>
-        <available_subtitles>
-            <sub>zh</sub>
-            <sub>ko</sub>
-            <sub>en</sub>
-            <sub>nl</sub>
-            <sub>el</sub>
-            <sub>it</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>su</sub>
-            <sub>hi</sub>
-            <sub>fil</sub>
-            <sub>id</sub>
-            <sub>da</sub>
-            <sub>fa</sub>
-            <sub>de</sub>
-            <sub>fr</sub>
-            <sub>si</sub>
-            <sub>jv</sub>
-            <sub>vi</sub>
-            <sub>iw</sub>
-            <sub>no</sub>
-            <sub>bn</sub>
-            <sub>tr</sub>
-            <sub>ja</sub>
-            <sub>bg</sub>
-            <sub>ro</sub>
-            <sub>ar</sub>
-            <sub>ru</sub>
-            <sub>pt</sub>
-            <sub>ms</sub>
-            <sub>es</sub>
-            <sub>ml</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>pl</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>SEARING TERROR! BURNING IN ITS INTENSITY! Night of the Big Heat Sci-Fi Horror</title>
-        <year>2026</year>
-        <genre>Horror</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/uWO9X3l1lK4/0.jpg</imageUrl>
-        <videoId>uWO9X3l1lK4</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>cs</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fi</sub>
-            <sub>fil</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>lo</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>sr</sub>
-            <sub>sv</sub>
-            <sub>sw</sub>
-            <sub>te</sub>
-            <sub>tg</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>ur</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>ar</audio>
-            <audio>bn</audio>
-            <audio>de-DE</audio>
-            <audio>en-US</audio>
-            <audio>hi</audio>
-            <audio>it</audio>
-            <audio>ml</audio>
-            <audio>nl-NL</audio>
-            <audio>pl</audio>
-            <audio>ru</audio>
-            <audio>uk</audio>
         </available_audio>
     </movie>
 </category>

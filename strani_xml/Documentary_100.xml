@@ -295,6 +295,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Gold and Glory</title>
+        <year>1953</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>A second part of a documentary covering the 1952 Olympic Games in Helsinki.</description>
+        <imageUrl>https://img.youtube.com/vi/RcacRDzRGBc/0.jpg</imageUrl>
+        <videoId>RcacRDzRGBc</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de-DE</audio>
+            <audio>en</audio>
+            <audio>en-US</audio>
+            <audio>es-US</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>One Year in a Life of Crime</title>
         <year>1989</year>
         <genre>Documentary</genre>
@@ -1237,6 +1255,26 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>A Kingdom of Tea &amp; Strangers</title>
+        <year>2024</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>At L'Abri, a short-term "hospitality community" in the English countryside, five strangers spend a summer together exploring their big questions about faith, being human, and finding belonging back home.</description>
+        <imageUrl>https://img.youtube.com/vi/4AGumnpLH1E/0.jpg</imageUrl>
+        <videoId>4AGumnpLH1E</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de-DE</audio>
+            <audio>en</audio>
+            <audio>en-US</audio>
+            <audio>hi</audio>
+            <audio>it</audio>
+            <audio>pt-BR</audio>
         </available_audio>
     </movie>
     <movie>
@@ -4449,77 +4487,6 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Like Tears in Rain</title>
-        <year>2024</year>
-        <genre>Documentary</genre>
-        <type>film</type>
-        <description>His entire life, the charismatic actor Rutger Hauer kept the outside world at a distance. His inner circle included only a small group of people, among them director and goddaughter Sanna Fabery de Jonge. In this film, she unravels the mystery surrounding Rutger and reveals a man even more fascinating than the roles he played.</description>
-        <imageUrl>https://img.youtube.com/vi/YXtBdpE2zU4/0.jpg</imageUrl>
-        <videoId>YXtBdpE2zU4</videoId>
-        <available_subtitles>
-            <sub>en</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Brad Pitt: More Than a Pretty Face</title>
-        <year>2022</year>
-        <genre>Documentary</genre>
-        <type>film</type>
-        <description>Brad Pitt is a singular actor in Hollywood's glamorous world, breaking through his "playboy image" and embodying American cinema's renewal. At the beginning there was a humble Midwestern aware of being a smokescreen for the illusions of his time, who has managed to keep control of his image to better serve the most talented directors of our time. To name but a few: David Fincher, Quentin Tarantino, the Coen brothers, Terrence Malick, James Gray and soon Damien Chazelle. This documentary dives into the brain of a complex, brilliant and endearing personality, far from the cliché of a world-famous movie icon to discover the hidden side of the most handsome man in the world.</description>
-        <imageUrl>https://img.youtube.com/vi/KW2uJeM6MBQ/0.jpg</imageUrl>
-        <videoId>KW2uJeM6MBQ</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fi</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>sr</sub>
-            <sub>sv</sub>
-            <sub>sw</sub>
-            <sub>ta</sub>
-            <sub>te</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>uk</sub>
-            <sub>ur</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>bn</audio>
-            <audio>default</audio>
-            <audio>en</audio>
-            <audio>es</audio>
-            <audio>ru</audio>
-            <audio>ta</audio>
-            <audio>te</audio>
         </available_audio>
     </movie>
 </category>

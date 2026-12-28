@@ -724,6 +724,26 @@
         </available_audio>
     </movie>
     <movie>
+        <title>A Kingdom of Tea &amp; Strangers</title>
+        <year>2024</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>At L'Abri, a short-term "hospitality community" in the English countryside, five strangers spend a summer together exploring their big questions about faith, being human, and finding belonging back home.</description>
+        <imageUrl>https://img.youtube.com/vi/4AGumnpLH1E/0.jpg</imageUrl>
+        <videoId>4AGumnpLH1E</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de-DE</audio>
+            <audio>en</audio>
+            <audio>en-US</audio>
+            <audio>hi</audio>
+            <audio>it</audio>
+            <audio>pt-BR</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A Good Band Is Easy to Kill</title>
         <year>2005</year>
         <genre>Documentary</genre>
@@ -1197,6 +1217,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Gold and Glory</title>
+        <year>1953</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>A second part of a documentary covering the 1952 Olympic Games in Helsinki.</description>
+        <imageUrl>https://img.youtube.com/vi/RcacRDzRGBc/0.jpg</imageUrl>
+        <videoId>RcacRDzRGBc</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de-DE</audio>
+            <audio>en</audio>
+            <audio>en-US</audio>
+            <audio>es-US</audio>
         </available_audio>
     </movie>
     <movie>

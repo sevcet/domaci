@@ -1264,6 +1264,29 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Last Outpost</title>
+        <year>1951</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>The cavalry defend a small town from indians.</description>
+        <imageUrl>https://img.youtube.com/vi/8AVroiq7ses/0.jpg</imageUrl>
+        <videoId>8AVroiq7ses</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de-DE</audio>
+            <audio>en</audio>
+            <audio>en-US</audio>
+            <audio>es-US</audio>
+            <audio>fr-FR</audio>
+            <audio>hi</audio>
+            <audio>id</audio>
+            <audio>it</audio>
+            <audio>pt-BR</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Priest's Vengeance Lee Van Cleef &amp; Jack Palance</title>
         <year>2026</year>
         <genre>Western</genre>
@@ -2696,6 +2719,52 @@
             <audio>bn</audio>
             <audio>es-US</audio>
             <audio>pl</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Wolf Girl 12: The Western Princess Wont Let Go True Love Missed! trending viral movie</title>
+        <year>2025</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/I4n-m2KOURc/0.jpg</imageUrl>
+        <videoId>I4n-m2KOURc</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>

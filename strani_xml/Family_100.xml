@@ -497,6 +497,25 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Star Wars: The Clone Wars - The Nightsisters Trilogy</title>
+        <year>2010</year>
+        <genre>Family</genre>
+        <type>film</type>
+        <description>For the first time ever, Sith training will be explored, and with it, truths about the very nature of the dark side itself! A warrior forged by a dark sorcery as mystical and powerful as the Force, Opress will uncover shocking revelations about the galaxy’s tenuous balance of power, including secrets about one of the Sith’s most infamous villains Darth Maul! From his origins to his fate, Maul’s mysteries will at long last be uncovered!</description>
+        <imageUrl>https://img.youtube.com/vi/BmhfWaM4zQo/0.jpg</imageUrl>
+        <videoId>BmhfWaM4zQo</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de-DE</audio>
+            <audio>en</audio>
+            <audio>en-US</audio>
+            <audio>it</audio>
+            <audio>pt-BR</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>SAVING THE ESTATE BEFORE CHRISTMAS! Christmas at the Chateau</title>
         <year>2026</year>
         <genre>Family</genre>
@@ -2472,6 +2491,52 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Wolf Girl ①Purple-eyed girl defends family, drives wolves away with just a slingshot! viral movie</title>
+        <year>2025</year>
+        <genre>Family</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/jgz3PY53_CY/0.jpg</imageUrl>
+        <videoId>jgz3PY53_CY</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
