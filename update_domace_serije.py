@@ -5,6 +5,7 @@ import requests
 import yt_dlp
 import base64
 import time
+import urllib.parse
 from rapidfuzz import fuzz
 
 # =====================================================================
@@ -156,6 +157,30 @@ def search_tmdb_tv(title):
     return None
 
 # =====================================================================
+# NOVO: NORMALIZACIJA URL-a (kanal ili plejlista)
+# =====================================================================
+def normalize_source_url(url: str):
+    """
+    Vraća (scan_url, is_playlist).
+    - Ako je plejlista: https://www.youtube.com/playlist?list=PLxxx
+    - Ako je kanal: skloni /videos sa kraja
+    """
+    if not url:
+        return url, False
+    
+    if "list=" in url:
+        parsed = urllib.parse.urlparse(url)
+        params = urllib.parse.parse_qs(parsed.query)
+        list_id = params.get("list", [None])[0]
+        if list_id:
+            return f"https://www.youtube.com/playlist?list={list_id}", True
+        return url, True
+    
+    if url.endswith("/videos"):
+        url = url.replace("/videos", "")
+    return url, False
+
+# =====================================================================
 # GLAVNA LOGIKA
 # =====================================================================
 def process_domace_serije():
@@ -189,18 +214,27 @@ def process_domace_serije():
     total_processed = 0
 
     for ch in channels:
-        url = ch.get("url")
-        if not url: continue
+        raw_url = ch.get("url")
+        if not raw_url: continue
         
-        print(f"\nSkeniram kanal: {url}")
+        # NOVO: prepoznaj da li je plejlista ili kanal
+        scan_url, is_playlist = normalize_source_url(raw_url)
+        label = "plejlistu" if is_playlist else "kanal"
+        name = ch.get("name", scan_url)
+        
+        print(f"\nSkeniram {label}: {name} ({scan_url})")
         existing_streak = 0
         
         try:
             with yt_dlp.YoutubeDL(ydl_opts) as ydl:
-                channel_info = ydl.extract_info(url, download=False)
+                channel_info = ydl.extract_info(scan_url, download=False)
                 entries = channel_info.get('entries', []) if channel_info else []
                 
-                print(f"  Ukupno videa na kanalu: {len(entries)}")
+                if not entries:
+                    print(f"  ⚠️  Nema videa (možda je plejlista privatna ili prazna)")
+                    continue
+                
+                print(f"  Ukupno videa: {len(entries)}")
                 
                 # === FAZA 1: Brzi filter ===
                 candidates = []
@@ -212,7 +246,7 @@ def process_domace_serije():
                     if vid_id in all_known:
                         existing_streak += 1
                         if existing_streak >= 3:
-                            print("  -> 3 uzastopna poznata videa. Prekidam kanal.")
+                            print("  -> 3 uzastopna poznata videa. Prekidam.")
                             break
                         continue
                     else:
@@ -233,7 +267,7 @@ def process_domace_serije():
                         vid_opts = {
                             'quiet': True,
                             'skip_download': True,
-                            'ignore_no_formats_error': True, # Resava "Requested format not available"
+                            'ignore_no_formats_error': True,
                             'js_runtimes': {'deno': {}},
                             'remote_components': ['ejs:github'],
                         }
@@ -277,7 +311,7 @@ def process_domace_serije():
                                 })
                             
                             total_processed += 1
-                            time.sleep(0.5) # Mala pauza da ne bombardujemo YouTube
+                            time.sleep(0.5)
                             
                             if total_processed % 100 == 0:
                                 save_json(SERIES_DB, series_db)
@@ -287,7 +321,7 @@ def process_domace_serije():
                     except Exception as e:
                         pass
         except Exception as e:
-            print(f"Greška na kanalu {url}: {e}")
+            print(f"Greška na {label}u {scan_url}: {e}")
 
     save_json(SERIES_DB, series_db)
     save_json(PROCESSED_FILE, list(processed_ids))
