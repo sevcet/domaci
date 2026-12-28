@@ -4,6 +4,7 @@ import re
 import requests
 import yt_dlp
 import base64
+import urllib.parse
 from rapidfuzz import fuzz
 
 # =====================================================================
@@ -151,13 +152,39 @@ def search_tmdb(title):
     return None
 
 # =====================================================================
+# NOVO: NORMALIZACIJA URL-a (kanal ili plejlista)
+# =====================================================================
+def normalize_source_url(url: str):
+    """
+    Vraća (scan_url, is_playlist).
+    - Ako je plejlista: https://www.youtube.com/playlist?list=PLxxx
+    - Ako je kanal: skloni /videos sa kraja
+    """
+    if not url:
+        return url, False
+    
+    # Detekcija plejliste: URL sadrži list=
+    if "list=" in url:
+        parsed = urllib.parse.urlparse(url)
+        params = urllib.parse.parse_qs(parsed.query)
+        list_id = params.get("list", [None])[0]
+        if list_id:
+            return f"https://www.youtube.com/playlist?list={list_id}", True
+        # Fallback ako nema list_id (neobično)
+        return url, True
+    
+    # Kanal
+    if url.endswith("/videos"):
+        url = url.replace("/videos", "")
+    return url, False
+
+# =====================================================================
 # GLAVNA LOGIKA
 # =====================================================================
 def process_domaci_filmovi():
     db = load_json(DB_FILE, {})
     
     # --- AUTOMATSKO ČIŠĆENJE BAZE OD SERIJA ---
-    # Ako je prethodni test ubacio serije, ovde ih čistimo.
     initial_count = len(db)
     db = {vid: data for vid, data in db.items() if not is_series_title(data.get("title", ""))}
     if initial_count != len(db):
@@ -165,12 +192,12 @@ def process_domaci_filmovi():
 
     channels = load_json(CHANNELS_FILE, [])
 
-    print(f"Učitano {len(db)} filmova iz baze i {len(channels)} kanala.")
+    print(f"Učitano {len(db)} filmova iz baze i {len(channels)} kanala/plejlisti.")
 
     ydl_opts = {
         'quiet': True,
         'extract_flat': True,
-        'playlistend': 5000, # <--- OVO JE KLJUČNO: Skida SVE video sa kanala
+        'playlistend': 5000,
         'ignoreerrors': True,
         'js_runtimes': {'deno': {}},
         'remote_components': ['ejs:github'],
@@ -180,18 +207,27 @@ def process_domaci_filmovi():
         ydl_opts['cookiefile'] = COOKIE_FILE
 
     for ch in channels:
-        url = ch.get("url")
-        if not url: continue
+        raw_url = ch.get("url")
+        if not raw_url: continue
         
-        if url.endswith("/videos"): url = url.replace("/videos", "")
-
-        print(f"\nSkeniram kanal: {url}")
-        existing_streak = 0 # Brojač uzastopnih videa koji su već u bazi
+        # NOVO: prepoznaj da li je plejlista ili kanal
+        scan_url, is_playlist = normalize_source_url(raw_url)
+        label = "plejlistu" if is_playlist else "kanal"
+        name = ch.get("name", scan_url)
+        
+        print(f"\nSkeniram {label}: {name} ({scan_url})")
+        existing_streak = 0
         
         try:
             with yt_dlp.YoutubeDL(ydl_opts) as ydl:
-                channel_info = ydl.extract_info(url, download=False)
+                channel_info = ydl.extract_info(scan_url, download=False)
                 entries = channel_info.get('entries', []) if channel_info else []
+                
+                if not entries:
+                    print(f"  ⚠️  Nema videa (možda je plejlista privatna ili prazna)")
+                    continue
+                
+                print(f"  Ukupno videa: {len(entries)}")
                 
                 for entry in entries:
                     if not entry: continue
@@ -203,11 +239,11 @@ def process_domaci_filmovi():
                         existing_streak += 1
                         print(f"  [PRESKACEM] Vec u bazi ({existing_streak}/3): {vid_id}")
                         if existing_streak >= 3:
-                            print("  -> Pronađena 3 uzastopna videa iz baze. Preskačem ostatak kanala.")
-                            break # Prekidamo skeniranje ovog kanala
-                        continue # Idi na sledeći video
+                            print("  -> Pronađena 3 uzastopna videa iz baze. Preskačem ostatak.")
+                            break
+                        continue
                     else:
-                        existing_streak = 0 # Resetujemo brojač jer je ovo novi video
+                        existing_streak = 0
 
                     vid_url = f"https://www.youtube.com/watch?v={vid_id}"
                     
@@ -271,7 +307,7 @@ def process_domaci_filmovi():
                     except Exception as e:
                         print(f"    Greška pri analizi videa {vid_id}: {e}")
         except Exception as e:
-            print(f"Greška na kanalu {url}: {e}")
+            print(f"Greška na {label}u {scan_url}: {e}")
 
     save_json(DB_FILE, db)
     print(f"\nUkupno filmova u bazi: {len(db)}")
@@ -280,7 +316,6 @@ def process_domaci_filmovi():
     # GENERISANJE XML-a
     # =====================================================================
     print("Generišem XML...")
-    # Dodatna provera pre generisanja XML-a (da slučajno ne uleti serija)
     movies_sorted = sorted(
         [m for m in db.values() if not is_series_title(m.get("title", ""))], 
         key=lambda m: m.get("view_count", 0), 
