@@ -1046,6 +1046,36 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Multi-subFierce Fist</title>
+        <year>2024</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/kr_FpDNYKN0/0.jpg</imageUrl>
+        <videoId>kr_FpDNYKN0</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tk</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Hamburger Hill</title>
         <year>1987</year>
         <genre>Action</genre>
@@ -1525,6 +1555,66 @@
             <audio>bn</audio>
             <audio>tr</audio>
             <audio>te</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Multi-subSnake in the Eagle's Shadow</title>
+        <year>2024</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/9quOt8WHrQ4/0.jpg</imageUrl>
+        <videoId>9quOt8WHrQ4</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Multi-subThe Man From Macau 3</title>
+        <year>2024</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/O0OjnnLpRQk/0.jpg</imageUrl>
+        <videoId>O0OjnnLpRQk</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>live_chat</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -2257,6 +2347,21 @@
             <audio>default</audio>
             <audio>fr-FR</audio>
             <audio>en-US</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Martyr's Blade</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/6RVA4siL2Xs/0.jpg</imageUrl>
+        <videoId>6RVA4siL2Xs</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -3031,6 +3136,52 @@
         </available_audio>
     </movie>
     <movie>
+        <title>War of Rebirth! Valkyrie Falls into a Demon Trap, Then Turns the Tide! viral trending action</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/Le7akCYUkzI/0.jpg</imageUrl>
+        <videoId>Le7akCYUkzI</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Last GunFight</title>
         <year>2025</year>
         <genre>Action</genre>
@@ -3398,6 +3549,37 @@
         <available_audio>
             <audio>en</audio>
             <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Multi-subBangkok Storm</title>
+        <year>2023</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/yqjqiYu8g-g/0.jpg</imageUrl>
+        <videoId>yqjqiYu8g-g</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -4316,6 +4498,35 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Multi-subKungfu Ghostbusters</title>
+        <year>2024</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/zGgKZytZjno/0.jpg</imageUrl>
+        <videoId>zGgKZytZjno</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Last Assignment</title>
         <year>2014</year>
         <genre>Action</genre>
@@ -4638,6 +4849,37 @@
         </available_subtitles>
         <available_audio>
             <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Multi-subA Punch to Revenge</title>
+        <year>2023</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/a7oWwYjlSdo/0.jpg</imageUrl>
+        <videoId>a7oWwYjlSdo</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -4965,6 +5207,36 @@
         </available_audio>
     </movie>
     <movie>
+        <title>2025 latest action film! Superpowered ninjas clash and chosen one slays shadow assassins</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/6UbyPiIPml4/0.jpg</imageUrl>
+        <videoId>6UbyPiIPml4</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Diplomatic Siege</title>
         <year>1999</year>
         <genre>Action</genre>
@@ -5059,6 +5331,37 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>2025 latest action film! Femme assassin groped erupts in fury and wipes out the gang</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/uSTHLJiHldY/0.jpg</imageUrl>
+        <videoId>uSTHLJiHldY</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -7132,6 +7435,36 @@
         </available_audio>
     </movie>
     <movie>
+        <title>2025 latest action film! Woman strays into gang den, uses combat to slaughter thugs</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/XprihU6Oybc/0.jpg</imageUrl>
+        <videoId>XprihU6Oybc</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Dropped behind enemy lines, they are the last hope</title>
         <year>2025</year>
         <genre>Action</genre>
@@ -7556,6 +7889,28 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Wild Discovery</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/ZP3FFnpREwk/0.jpg</imageUrl>
+        <videoId>ZP3FFnpREwk</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de-DE</audio>
+            <audio>en</audio>
+            <audio>en-US</audio>
+            <audio>es-US</audio>
+            <audio>fr-FR</audio>
+            <audio>hi</audio>
+            <audio>it</audio>
+            <audio>pt-BR</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Heartbreak Redemption is just a shot away</title>
         <year>2024</year>
         <genre>Action</genre>
@@ -7675,6 +8030,40 @@
         </available_audio>
     </movie>
     <movie>
+        <title>2025 Mythic EpicMonkey King Awakens! One Strike Shakes All Realms! movie action wukong</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/0SUFbCwuAvc/0.jpg</imageUrl>
+        <videoId>0SUFbCwuAvc</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Pluie de balles - 2014</title>
         <year>2025</year>
         <genre>Action</genre>
@@ -7724,6 +8113,50 @@
             <audio>default</audio>
             <audio>en</audio>
             <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>2026 ACTION HIT: The mafia picked the wrong target! A bounty hunter comes alone for revenge!</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/RjA9a5thH2g/0.jpg</imageUrl>
+        <videoId>RjA9a5thH2g</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -8275,6 +8708,66 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>World War Z: Zombie Virus Was Inside Her Teddy BearMark Wahlberg Headshot His Wife for His Daughter</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/bc4eWHuuDtY/0.jpg</imageUrl>
+        <videoId>bc4eWHuuDtY</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Multi-subKung Fu Master Su: The Pirates</title>
+        <year>2024</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/HQluqc4P4eY/0.jpg</imageUrl>
+        <videoId>HQluqc4P4eY</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -9357,6 +9850,36 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Multi-subGhost Punting</title>
+        <year>2023</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/ivYYc_-2xcM/0.jpg</imageUrl>
+        <videoId>ivYYc_-2xcM</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Full Metal Jacket</title>
         <year>1987</year>
         <genre>Action</genre>
@@ -10362,6 +10885,39 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Multi-subThe Infernal Fighter</title>
+        <year>2024</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/cp6YYYSZJlY/0.jpg</imageUrl>
+        <videoId>cp6YYYSZJlY</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Arachnid</title>
         <year>2001</year>
         <genre>Action</genre>
@@ -11327,6 +11883,80 @@
         </available_audio>
     </movie>
     <movie>
+        <title>2025 ActionTerrorists hit a resort? Beauties drop gownsspecial forces revealed! viral trending</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/KjwysNzPi4g/0.jpg</imageUrl>
+        <videoId>KjwysNzPi4g</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>2025 latest action film! Mutants strike, rookie SWAT face citywide supernatural terror</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/nnOCLXSVZZc/0.jpg</imageUrl>
+        <videoId>nnOCLXSVZZc</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A Girl is a Gun You were born a woman, not a slave</title>
         <year>2025</year>
         <genre>Action</genre>
@@ -11730,6 +12360,49 @@
         <available_audio>
             <audio>en</audio>
             <audio>es-419</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Action LegendA girl cries from a coffin? A swordsman strikes down evil!</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/8gyVpcboV_A/0.jpg</imageUrl>
+        <videoId>8gyVpcboV_A</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -12721,6 +13394,35 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Multi-subThe Kingdom Of Mob</title>
+        <year>2024</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/-uDpV3gKJ44/0.jpg</imageUrl>
+        <videoId>-uDpV3gKJ44</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>BATTLEBORN</title>
         <year>2026</year>
         <genre>Action</genre>
@@ -13093,6 +13795,21 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Edge of Fear English Action Crime Thriller Movie</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/MhDlPSFzFbU/0.jpg</imageUrl>
+        <videoId>MhDlPSFzFbU</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -14645,6 +15362,36 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Multi-subLuban Thaumaturgy</title>
+        <year>2024</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/q1_1Fs7CB2Y/0.jpg</imageUrl>
+        <videoId>q1_1Fs7CB2Y</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Tactical Warfare</title>
         <year>2025</year>
         <genre>Action</genre>
@@ -15551,6 +16298,35 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Multi-subMy War</title>
+        <year>2024</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/o802rFoJnqY/0.jpg</imageUrl>
+        <videoId>o802rFoJnqY</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Secret Executioners</title>
         <year>1982</year>
         <genre>Action</genre>
@@ -15864,6 +16640,21 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Extraction</title>
+        <year>2021</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>As the sun sets, a shady operation begins within the city. However, not everything is as it seems, and this operation has a caffeinated twist...</description>
+        <imageUrl>https://img.youtube.com/vi/SvJsNbfGzaE/0.jpg</imageUrl>
+        <videoId>SvJsNbfGzaE</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Invasion: Planet Earth</title>
         <year>2019</year>
         <genre>Action</genre>
@@ -15965,6 +16756,37 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Aliens Come to Visit Earth Humans Pissed Them off and Ignited a Brutal War</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/A0GD5nYh7-Q/0.jpg</imageUrl>
+        <videoId>A0GD5nYh7-Q</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Earthfall</title>
         <year>2015</year>
         <genre>Action</genre>
@@ -16008,6 +16830,83 @@
             <sub>hr</sub>
             <sub>hu</sub>
             <sub>pl</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>2025 ActionFather alone strikes human traffickers to save his kidnapped son from mafia! movie</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/3GL0fvWjMNs/0.jpg</imageUrl>
+        <videoId>3GL0fvWjMNs</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Cops Declare War on a Drug LordOne-Eyed Sniper Faces the Polices Top Marksman</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/wlZe0eXwb20/0.jpg</imageUrl>
+        <videoId>wlZe0eXwb20</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -16833,6 +17732,21 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Ravager Full English Movie</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/K-CoeRROwVY/0.jpg</imageUrl>
+        <videoId>K-CoeRROwVY</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Cops and Robbers</title>
         <year>2017</year>
         <genre>Action</genre>
@@ -17483,6 +18397,37 @@
         </available_audio>
     </movie>
     <movie>
+        <title>2025 latest action film! Undercover cop raids a drug den but is hunted by the mob boss</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/bfzz424YuPk/0.jpg</imageUrl>
+        <videoId>bfzz424YuPk</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>One Boy. Six Soldiers. Zero Idea Who to Trust</title>
         <year>2026</year>
         <genre>Action</genre>
@@ -17919,6 +18864,35 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Multi-subZhong Kui Subdues Demons</title>
+        <year>2024</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/Yqnyue3Aafo/0.jpg</imageUrl>
+        <videoId>Yqnyue3Aafo</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Agent of Destruction</title>
         <year>2025</year>
         <genre>Action</genre>
@@ -17965,6 +18939,37 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>2025 latest action film! Special forces rush to rescue, but hostages strapped with bombs</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/dK2HrEIsUsE/0.jpg</imageUrl>
+        <videoId>dK2HrEIsUsE</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -18639,6 +19644,52 @@
         </available_audio>
     </movie>
     <movie>
+        <title>2025 ActionMob hitmen target the narcotics captain, not knowing theyre the prey! movie viral</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/is1xyM4libY/0.jpg</imageUrl>
+        <videoId>is1xyM4libY</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Secret Executioners</title>
         <year>1982</year>
         <genre>Action</genre>
@@ -18976,6 +20027,39 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Multi-subBloody Cops</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/waTfNltigRs/0.jpg</imageUrl>
+        <videoId>waTfNltigRs</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Caught in Trouble</title>
         <year>2025</year>
         <genre>Action</genre>
@@ -19062,6 +20146,72 @@
             <sub>si</sub>
             <sub>su</sub>
             <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>2026 Action Movie 8KThey Were Sent to DieSpecial Forces Collapse Under the Terrorists Power</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/KFYg-gLWf_Y/0.jpg</imageUrl>
+        <videoId>KFYg-gLWf_Y</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Multi-subA Fight to the Finish</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/Z-_2bTzRuIg/0.jpg</imageUrl>
+        <videoId>Z-_2bTzRuIg</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>live_chat</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
             <sub>th</sub>
             <sub>tr</sub>
             <sub>vi</sub>
@@ -19717,6 +20867,35 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Multi-subBlade of Destiny</title>
+        <year>2024</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/llYZ5GlPw48/0.jpg</imageUrl>
+        <videoId>llYZ5GlPw48</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Black Sea Corsair</title>
         <year>2026</year>
         <genre>Action</genre>
@@ -19763,6 +20942,37 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Multi-subKung Fu Master Su: Red Lotus Worm</title>
+        <year>2023</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/zaI5N_R0fc0/0.jpg</imageUrl>
+        <videoId>zaI5N_R0fc0</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>ha</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -20288,6 +21498,52 @@
             <sub>th</sub>
             <sub>tr</sub>
             <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>2025 AdventureTrapped on treacherous Mount Everest, he risks everything to protect human dignity!</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/QUSkRknQsTA/0.jpg</imageUrl>
+        <videoId>QUSkRknQsTA</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -21298,6 +22554,43 @@
         </available_audio>
     </movie>
     <movie>
+        <title>2025 Action BlockbusterPrison Breaker Stars in a RealLife Fast &amp; Furious! movie action</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/Pr5gvrPzVGI/0.jpg</imageUrl>
+        <videoId>Pr5gvrPzVGI</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Deadly Ruins</title>
         <year>2025</year>
         <genre>Action</genre>
@@ -21860,6 +23153,39 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Multi-subThe House of the Sword</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/KL3whGS72hg/0.jpg</imageUrl>
+        <videoId>KL3whGS72hg</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -23182,6 +24508,52 @@
         </available_audio>
     </movie>
     <movie>
+        <title>2025 Disaster ActionEast Africa Hit by Nuclear Quake! FBI Agent Exposes Capitals Dark Secret!</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/SPJP-Fqi-TE/0.jpg</imageUrl>
+        <videoId>SPJP-Fqi-TE</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Steel Vengeance: Moe Unleashed</title>
         <year>2024</year>
         <genre>Action</genre>
@@ -23376,6 +24748,52 @@
         <available_audio>
             <audio>en</audio>
             <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Everyone Doubted HimThen He KOd the Mafia Champion! trending viral action</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/qR29eR49ZqU/0.jpg</imageUrl>
+        <videoId>qR29eR49ZqU</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -23717,6 +25135,36 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Multi-subDefying Chase</title>
+        <year>2024</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/Q_XXyZ4IFl4/0.jpg</imageUrl>
+        <videoId>Q_XXyZ4IFl4</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>They Drilled Too Deep...Now They Are Trapped Miles Underground!</title>
         <year>2026</year>
         <genre>Action</genre>
@@ -23765,6 +25213,39 @@
             <audio>en</audio>
             <audio>es</audio>
             <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Multi-subKilling Skill</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/19FM_wgfVww/0.jpg</imageUrl>
+        <videoId>19FM_wgfVww</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -24435,6 +25916,74 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Multi-subNinja School Faces Extermination! Boy Awakens and Strikes Back! movie action ninja</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/6JyKz1cZZ2U/0.jpg</imageUrl>
+        <videoId>6JyKz1cZZ2U</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>2024 Action Movie: Asian Special Forces speeds into Child Trafficker's hideout action kungfu</title>
+        <year>2024</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/2kNtES07wgA/0.jpg</imageUrl>
+        <videoId>2kNtES07wgA</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Mesrine: Killer Instinct</title>
         <year>2008</year>
         <genre>Action</genre>
@@ -24747,6 +26296,35 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Full Action MovieBangkok Storm</title>
+        <year>2024</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/XXmGK5dU8j4/0.jpg</imageUrl>
+        <videoId>XXmGK5dU8j4</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Beyond Fear</title>
         <year>1993</year>
         <genre>Action</genre>
@@ -24839,6 +26417,35 @@
             <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Multi-subThe Dragon Pearl</title>
+        <year>2024</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/LOK1SOCjN0M/0.jpg</imageUrl>
+        <videoId>LOK1SOCjN0M</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -24952,6 +26559,36 @@
             <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>2025 latest action film! Assassin attacks the martial arts leader with deadly weapons</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/X9EpAZvNWO8/0.jpg</imageUrl>
+        <videoId>X9EpAZvNWO8</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -25234,6 +26871,52 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Iron Justice: Million Black Gold Rocks Southeast Asia! movie action viral trending</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/M91gwiA2l60/0.jpg</imageUrl>
+        <videoId>M91gwiA2l60</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Escapee 3: The Final Escape</title>
         <year>2024</year>
         <genre>Action</genre>
@@ -25312,6 +26995,39 @@
         </available_audio>
     </movie>
     <movie>
+        <title>2024 Action MovieGeneral's betrayed, turns into killing machine to fight his way out kungfu</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/E9sqNsO-htM/0.jpg</imageUrl>
+        <videoId>E9sqNsO-htM</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Pilot In Training</title>
         <year>2025</year>
         <genre>Action</genre>
@@ -25351,6 +27067,35 @@
             <sub>si</sub>
             <sub>su</sub>
             <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Multi-subChu Liu Xiang: Chief of Thieves</title>
+        <year>2024</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/p9mQSd7Qoic/0.jpg</imageUrl>
+        <videoId>p9mQSd7Qoic</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
             <sub>th</sub>
             <sub>tr</sub>
             <sub>vi</sub>
@@ -25751,6 +27496,43 @@
             <audio>pt</audio>
             <audio>en</audio>
             <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>2025 ActionWilling to Die for Their People? They Never Hesitated 'cause Blood Still Burns! movie</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/7CdX1jXT-hs/0.jpg</imageUrl>
+        <videoId>7CdX1jXT-hs</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -26493,6 +28275,36 @@
         </available_audio>
     </movie>
     <movie>
+        <title>2025 latest action film! SWAT infiltrates terrorist lair but faces heavy fire counterattack</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/15vZHx4YkF8/0.jpg</imageUrl>
+        <videoId>15vZHx4YkF8</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Combat beauty strikes! Provoking her? Auntie will put you in your place! trending viral action</title>
         <year>2025</year>
         <genre>Action</genre>
@@ -26965,6 +28777,35 @@
             <sub>si</sub>
             <sub>su</sub>
             <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Multi-subA Deal with Devil</title>
+        <year>2024</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/g_vD-p_LDWw/0.jpg</imageUrl>
+        <videoId>g_vD-p_LDWw</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
             <sub>th</sub>
             <sub>tr</sub>
             <sub>vi</sub>
@@ -27463,6 +29304,52 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Empire's Prince Flees on an Epic Adventure! He Encounters Mystical Beasts Along the Way!</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/4XhHdZaZKls/0.jpg</imageUrl>
+        <videoId>4XhHdZaZKls</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Action Movie</title>
         <year>2020</year>
         <genre>Action</genre>
@@ -27912,6 +29799,65 @@
         </available_audio>
     </movie>
     <movie>
+        <title>2025 latest action film! Two gangs send top killers with knives into bloody combat</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/eEjOuPUMfT8/0.jpg</imageUrl>
+        <videoId>eEjOuPUMfT8</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Full Action MovieDead Give No Witness</title>
+        <year>2024</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/KANYc51KE5g/0.jpg</imageUrl>
+        <videoId>KANYc51KE5g</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Vows of Vengeance</title>
         <year>2025</year>
         <genre>Action</genre>
@@ -28200,6 +30146,48 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Mortals Defy the Gods! Zeus Unleashes Dragons to Ravage the War Fleet!</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/WBALNSxWp1g/0.jpg</imageUrl>
+        <videoId>WBALNSxWp1g</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Epic Takedown</title>
         <year>2026</year>
         <genre>Action</genre>
@@ -28341,6 +30329,39 @@
             <sub>hr</sub>
             <sub>hu</sub>
             <sub>pl</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>2024 Action MovieThe bullied soldier got the top swordsmanship, bloodbath revenge actionmovies</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/KTdWfGgcqpE/0.jpg</imageUrl>
+        <videoId>KTdWfGgcqpE</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -28643,6 +30664,35 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Multi-subOn The Run</title>
+        <year>2024</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/dFU8-4yQQpM/0.jpg</imageUrl>
+        <videoId>dFU8-4yQQpM</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A Father's Fight</title>
         <year>2021</year>
         <genre>Action</genre>
@@ -28699,6 +30749,35 @@
             <sub>si</sub>
             <sub>su</sub>
             <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Multi-subAmbush with Rage Kungfu Agent's Punch to RevengeOshima Yukari</title>
+        <year>2024</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/CnTkq2N4lHg/0.jpg</imageUrl>
+        <videoId>CnTkq2N4lHg</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
             <sub>th</sub>
             <sub>tr</sub>
             <sub>vi</sub>
@@ -28812,6 +30891,67 @@
         </available_audio>
     </movie>
     <movie>
+        <title>2025 latest action film! Soldiers face terrorists fierce assault with one armored car</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/2qoY_K5CSLw/0.jpg</imageUrl>
+        <videoId>2qoY_K5CSLw</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>2025 latest action film! Young hero fights Shadow Assassins alone to save hostages</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/TArXvRJ76ts/0.jpg</imageUrl>
+        <videoId>TArXvRJ76ts</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A Scammer's Revenge</title>
         <year>2025</year>
         <genre>Action</genre>
@@ -28906,6 +31046,36 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>2025 latest action film! Kung fu brothers betrayed, ruthless lord hunts them with troops</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/pzWkv22xNFw/0.jpg</imageUrl>
+        <videoId>pzWkv22xNFw</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -29149,6 +31319,96 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The One-Armed Assassin Forges a Demon Blade and Becomes Unstoppable! trending viral action movie</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/hi0tf4DIuvQ/0.jpg</imageUrl>
+        <videoId>hi0tf4DIuvQ</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Crime ActionLawless! Clown Gang Robs HSBC Hong Kong, Streets Soaked in Blood!</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/29uTkWkXNvM/0.jpg</imageUrl>
+        <videoId>29uTkWkXNvM</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Dcoumentary - 1937 - Borneo - When adventure filmmakers became the story</title>
         <year>2026</year>
         <genre>Action</genre>
@@ -29164,6 +31424,77 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Journey to the WestA Duel on the Faith</title>
+        <year>2024</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/0DJQ8pcaxj4/0.jpg</imageUrl>
+        <videoId>0DJQ8pcaxj4</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Female special forces assemble! Who is the deadliest rose blade? trending viral</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/T0JoJ5MCy-4/0.jpg</imageUrl>
+        <videoId>T0JoJ5MCy-4</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>2025 Action HitCapital Falls! Female Commando Goes Undercover, Anti-Terror Fight Begins!</title>
         <year>2025</year>
         <genre>Action</genre>
@@ -29171,6 +31502,52 @@
         <description>Nema opisa.</description>
         <imageUrl>https://img.youtube.com/vi/hFEjDRQgTz4/0.jpg</imageUrl>
         <videoId>hFEjDRQgTz4</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Tomb of Doom Millennia-old Mummy Awakens! Humanitys Bloody War with Mutant Spiders!</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/wfoUz4nGB00/0.jpg</imageUrl>
+        <videoId>wfoUz4nGB00</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -29252,6 +31629,40 @@
         </available_audio>
     </movie>
     <movie>
+        <title>I didnt mean to surrender, but damnher aim's as hot as her!</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/Q4GjQYvY5os/0.jpg</imageUrl>
+        <videoId>Q4GjQYvY5os</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Return of the Fox Hopalong's Greatest Adventure in Romantic Old Mexico!</title>
         <year>2026</year>
         <genre>Action</genre>
@@ -29322,6 +31733,48 @@
             <sub>si</sub>
             <sub>su</sub>
             <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>2026 Epic War: He Blocks a Tank Barrel With His Body to Save His Brothers! trending viral action</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/brZ0lQZ-4b8/0.jpg</imageUrl>
+        <videoId>brZ0lQZ-4b8</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
             <sub>th</sub>
             <sub>tr</sub>
             <sub>vi</sub>
@@ -29431,6 +31884,35 @@
             <sub>si</sub>
             <sub>su</sub>
             <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Multi-subBloody Temptation</title>
+        <year>2024</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/Du-W2blWJJo/0.jpg</imageUrl>
+        <videoId>Du-W2blWJJo</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
             <sub>th</sub>
             <sub>tr</sub>
             <sub>vi</sub>
@@ -29578,6 +32060,66 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>2025 latest action film! Wounded martial lord awakens demonic power, slays assassins</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/br0LOXpgT98/0.jpg</imageUrl>
+        <videoId>br0LOXpgT98</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>2025 latest action film! Superpowered girl avenges father, kills prince but sparks royal war</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/wLArqmQukOM/0.jpg</imageUrl>
+        <videoId>wLArqmQukOM</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -29859,6 +32401,35 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Multi-subDefying Chase</title>
+        <year>2024</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/XHjrnpnb9_A/0.jpg</imageUrl>
+        <videoId>XHjrnpnb9_A</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Russian Revenge</title>
         <year>2025</year>
         <genre>Action</genre>
@@ -29871,6 +32442,81 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Action Epic20 Years Calling His Enemy Father, ONE KILL for Blood Revenge! viral trending</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/fGGjgfnzKGY/0.jpg</imageUrl>
+        <videoId>fGGjgfnzKGY</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Multi-subShock Wave 2</title>
+        <year>2024</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/uxobIMeayvs/0.jpg</imageUrl>
+        <videoId>uxobIMeayvs</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -30072,6 +32718,39 @@
         <videoId>Mr40rjNPzO4</videoId>
         <available_subtitles>
             <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>2025 Action MovieWar goddess fought for 6 days, was betrayed and started a killing spreekungfu</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/003DSGd57Us/0.jpg</imageUrl>
+        <videoId>003DSGd57Us</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -30447,6 +33126,52 @@
         </available_audio>
     </movie>
     <movie>
+        <title>2025 Bloody ActionAddict Tortured by Drug Dealers! Stay Defiant or Betray the Police?</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/AbWU8iPwCJo/0.jpg</imageUrl>
+        <videoId>AbWU8iPwCJo</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Action Movie</title>
         <year>2020</year>
         <genre>Action</genre>
@@ -30483,6 +33208,35 @@
             <sub>th</sub>
             <sub>tr</sub>
             <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Multi-subPath of Freedom</title>
+        <year>2024</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/QmFyQawA4wI/0.jpg</imageUrl>
+        <videoId>QmFyQawA4wI</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -30769,6 +33523,39 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Multi-subPrincess the Secret Service</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/RiFxHpPyXCs/0.jpg</imageUrl>
+        <videoId>RiFxHpPyXCs</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Shaolin Temple Destroyed OvernightMonks Swear Vengeance! trending action viral</title>
         <year>2025</year>
         <genre>Action</genre>
@@ -30815,6 +33602,48 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Explosive ActionGym Attacked by Terrorists, Female Agent Jumps Cliff and Escapes at Sea!</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/GY2GE0GSqBY/0.jpg</imageUrl>
+        <videoId>GY2GE0GSqBY</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Action Movie</title>
         <year>2020</year>
         <genre>Action</genre>
@@ -30851,6 +33680,50 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>2025 Disaster ActionThe Expedition Escapes Beasts, Enters Cannibal Hell! trending viral</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/m9yI9x5vKeg/0.jpg</imageUrl>
+        <videoId>m9yI9x5vKeg</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -31301,6 +34174,95 @@
         </available_audio>
     </movie>
     <movie>
+        <title>2026 Explosive ActionTerrorists Raid Her Room at Night, Robe-Clad Beauty Turns Gun Ace!</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/udHul-ifmXo/0.jpg</imageUrl>
+        <videoId>udHul-ifmXo</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Biker Girl Saves a FugitiveTurns Out Hes the Son of a War King!</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/M6mBlC5GoV0/0.jpg</imageUrl>
+        <videoId>M6mBlC5GoV0</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Action Movie</title>
         <year>2020</year>
         <genre>Action</genre>
@@ -31354,6 +34316,49 @@
             <sub>en</sub>
             <sub>es</sub>
             <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>2025 Gang ActionBetrayers Die! Mafia Uprising, Heiress Metes Cold Retribution! trending movie</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/etE2f0rUbk4/0.jpg</imageUrl>
+        <videoId>etE2f0rUbk4</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -31492,6 +34497,49 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Explosive Action! Agent infiltrates Saudi nuclear facility, dismantles elite squad alone!</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/4uin33I9Fgo/0.jpg</imageUrl>
+        <videoId>4uin33I9Fgo</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Fist Of Fate</title>
         <year>2025</year>
         <genre>Action</genre>
@@ -31564,6 +34612,73 @@
         </available_audio>
     </movie>
     <movie>
+        <title>2025 Action MovieCrews entered deadly sea with viruses, fierce battle mutant shark! actionmovies</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/cuxdHZm3xDg/0.jpg</imageUrl>
+        <videoId>cuxdHZm3xDg</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>2025 Action FilmMafia Mocked HerShe Took Out the Whole Squad in Seconds!</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/GCdztlu3vwU/0.jpg</imageUrl>
+        <videoId>GCdztlu3vwU</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>2012: Supernova The end is closer than you think</title>
         <year>2025</year>
         <genre>Action</genre>
@@ -31578,6 +34693,48 @@
             <audio>en</audio>
             <audio>es</audio>
             <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>2025 ActionAgainst All Odds! How Volunteers Fought Back The Truth of the 1950 War viral movie</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/8VPyEa8GJXI/0.jpg</imageUrl>
+        <videoId>8VPyEa8GJXI</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -31843,6 +35000,78 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Multi-subSPECIAL FORCEKung Fu VS High-Tech Weapons Action Sci-Fi Movie</title>
+        <year>2024</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/42aRyxn8Vvw/0.jpg</imageUrl>
+        <videoId>42aRyxn8Vvw</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>2025 Action HitCapital Falls! Female Commando Goes Undercover, Anti-Terror Fight Begins!</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/SFvpNdS_kgI/0.jpg</imageUrl>
+        <videoId>SFvpNdS_kgI</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Action Movie</title>
         <year>2020</year>
         <genre>Action</genre>
@@ -32018,6 +35247,69 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Female detective hunted by international drug lords, CIA agent rushes in!</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/1TAs6Qrj4dQ/0.jpg</imageUrl>
+        <videoId>1TAs6Qrj4dQ</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Multi-subMutant Invasion</title>
+        <year>2024</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/TZi1SfZerRs/0.jpg</imageUrl>
+        <videoId>TZi1SfZerRs</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Action Movie</title>
         <year>2020</year>
         <genre>Action</genre>
@@ -32052,6 +35344,48 @@
             <sub>th</sub>
             <sub>tr</sub>
             <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>1990s Hong Kong Gang Rule! Thugs Hijack Armoured Van! trending viral movie</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/wfFkFi3geMo/0.jpg</imageUrl>
+        <videoId>wfFkFi3geMo</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -32223,6 +35557,52 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Our Pearl Harbor A Landmine, A Moment of Life and Death, Love Burns in the Flames of War!</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/TszJRmiU-OY/0.jpg</imageUrl>
+        <videoId>TszJRmiU-OY</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Bloodfight Bolo Yeung, Yasuaki Kurata, Simon Yam, Ken-Ming Lum</title>
         <year>2023</year>
         <genre>Action</genre>
@@ -32327,6 +35707,68 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Martial Arts Movie Piercing Heart Sword</title>
+        <year>2024</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/MXyN-fxX3NU/0.jpg</imageUrl>
+        <videoId>MXyN-fxX3NU</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>2024 Action MovieKung Fu warrior slaughters immortals, no one dares to challenge hollywood</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/nnIxZtgOn1w/0.jpg</imageUrl>
+        <videoId>nnIxZtgOn1w</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Titanic II Full Length Movie</title>
         <year>2023</year>
         <genre>Action</genre>
@@ -32379,6 +35821,39 @@
             <sub>th</sub>
             <sub>tr</sub>
             <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Multi-subRival Destinies</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/lhoVfwHYaFc/0.jpg</imageUrl>
+        <videoId>lhoVfwHYaFc</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -32879,6 +36354,39 @@
         </available_audio>
     </movie>
     <movie>
+        <title>2025 Action MovieUnderdog rises as martial arts master, fire stick became top weapon kungfu</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/8KYG5bVmO2k/0.jpg</imageUrl>
+        <videoId>8KYG5bVmO2k</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Action Movie</title>
         <year>2020</year>
         <genre>Action</genre>
@@ -32977,6 +36485,132 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Deadly ActionCaught in a global jewel heist and hunted? He strikes back!</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/doN4Ciw0SF8/0.jpg</imageUrl>
+        <videoId>doN4Ciw0SF8</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>2025 ActionTo save his girl, he jumped in as a superman and ruled Bangkoks ring! movie film</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/S1K7PIGi8Kw/0.jpg</imageUrl>
+        <videoId>S1K7PIGi8Kw</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>2025 ActionKiller Disguised as Doctor, Wipes Out Cops Instantly! trending action horror film</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/34Ky-4dRBfI/0.jpg</imageUrl>
+        <videoId>34Ky-4dRBfI</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Geo-Disaster: Apocalypse in LA</title>
         <year>2025</year>
         <genre>Action</genre>
@@ -33034,6 +36668,197 @@
         </available_audio>
     </movie>
     <movie>
+        <title>2025 ActionSurvival Showdown: Special Forces vs Terror in the Jungle! trending movie action</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/yfC4ENoHrnc/0.jpg</imageUrl>
+        <videoId>yfC4ENoHrnc</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>2025 War ActionWinter Is Coming! Border Guards Battle Snow Invaders! movie trending action</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/YYIO6VCLYiY/0.jpg</imageUrl>
+        <videoId>YYIO6VCLYiY</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>2025 ActionKung Fu girl rises in one fightyoung master left speechless!</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/6wgiwY2oaY4/0.jpg</imageUrl>
+        <videoId>6wgiwY2oaY4</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Bangkok Storm</title>
+        <year>2023</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Underground boxer Lin Feng is hunted by the Bangkok triad when he refuses to fight in an illegal match. He escaped successfully but lost his memory. While Feng begins a new life, the triad finds him and hires a top boxer to beat him. As Feng suddenly regains his memory in the process, he vows to take down the triad.</description>
+        <imageUrl>https://img.youtube.com/vi/SzuX_dEOB1M/0.jpg</imageUrl>
+        <videoId>SzuX_dEOB1M</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Epic ActionStunning Woman Goes From Terrified to Taking Down Terrorists!</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/NYg0uKy0RfU/0.jpg</imageUrl>
+        <videoId>NYg0uKy0RfU</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Airline Disaster Full Length Movie</title>
         <year>2023</year>
         <genre>Action</genre>
@@ -33061,6 +36886,40 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>2025 Action HitDrug Lord Unleashes Fury! Explosive Highway Car Chase &amp; Gunfight!</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/87QfjmasYA0/0.jpg</imageUrl>
+        <videoId>87QfjmasYA0</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -33106,6 +36965,41 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Love in the WarWidowed, she raised two girls aloneuntil she found true love crossed three cities!</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/LCoIcksutfg/0.jpg</imageUrl>
+        <videoId>LCoIcksutfg</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Britains smallest detectives take on the summers biggest mystery</title>
         <year>2025</year>
         <genre>Action</genre>
@@ -33118,6 +37012,42 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Top Fighter Jet Secrets Stolen! National Security at Risk as a Spy War Erupts!</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/UIblgIMJf8E/0.jpg</imageUrl>
+        <videoId>UIblgIMJf8E</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>de</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
 </category>

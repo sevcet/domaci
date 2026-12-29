@@ -3130,6 +3130,35 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Multi-subBeating Heart</title>
+        <year>2024</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/lFZoc0Beigw/0.jpg</imageUrl>
+        <videoId>lFZoc0Beigw</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Boris Karloff - 1938 - Mr. Wong, Detective - A brilliant crime shattered by a single mistake</title>
         <year>2026</year>
         <genre>Crime</genre>
@@ -4452,6 +4481,37 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Crime King Breaks Out and Targets Kids Across SouthEast AsiaA Ordinary Dad Changes Everything Alone</title>
+        <year>2026</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/7WGtUqy9GrY/0.jpg</imageUrl>
+        <videoId>7WGtUqy9GrY</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Believe Me: The Abduction of Lisa McVey</title>
         <year>2018</year>
         <genre>Crime</genre>
@@ -4559,6 +4619,37 @@
             <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Retired crime king returns to the underworld, betrayed brothers ignite a bloody mafia war</title>
+        <year>2026</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/YOS4W2Ef0cU/0.jpg</imageUrl>
+        <videoId>YOS4W2Ef0cU</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
