@@ -254,6 +254,68 @@
         </available_audio>
     </movie>
     <movie>
+        <title>DUNE 2026: Sandworm</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/nyggw0xBIp0/0.jpg</imageUrl>
+        <videoId>nyggw0xBIp0</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fi</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>sk</sub>
+            <sub>sl</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>uk</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>ar</audio>
+            <audio>bn</audio>
+            <audio>de-DE</audio>
+            <audio>en-US</audio>
+            <audio>es-US</audio>
+            <audio>fr-FR</audio>
+            <audio>hi</audio>
+            <audio>id</audio>
+            <audio>it</audio>
+            <audio>iw</audio>
+            <audio>ja</audio>
+            <audio>ko</audio>
+            <audio>ml</audio>
+            <audio>nl-NL</audio>
+            <audio>pa</audio>
+            <audio>pl</audio>
+            <audio>pt-BR</audio>
+            <audio>ta</audio>
+            <audio>te</audio>
+            <audio>uk</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Action Movie</title>
         <year>2020</year>
         <genre>Action</genre>
@@ -332,6 +394,55 @@
             <sub>th</sub>
             <sub>tr</sub>
             <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Kamen Rider Drive: Type HIGH SPEED! The True Power! Type High Speed is Born!</title>
+        <year>2015</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Shinnosuke and Kiriko are following a trail of illegal knock-offs of the popular Televi-Kun magazine, the Tevile-kun. This investigation puts them against the "mastermind", Roidmude 027, who during battle manages to copy Drive's equipment, becoming Imitation Drive! Now facing the opponent who has all of his skills (not true) and is just as powerful (also not true), Shinnosuke doesn't know what to do, when Mr. Belt comes up with a novel idea - to upgrade all of Drive's equipment to much higher standards. And so, Kamen Rider Drive ascends into High Speed!</description>
+        <imageUrl>https://img.youtube.com/vi/R6ZJmF-Nvbg/0.jpg</imageUrl>
+        <videoId>R6ZJmF-Nvbg</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -3985,6 +4096,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Atlantis : The Invasion Begins</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/i0C0uYHD0Ek/0.jpg</imageUrl>
+        <videoId>i0C0uYHD0Ek</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Earthfall</title>
         <year>2015</year>
         <genre>Action</genre>
@@ -4077,144 +4237,6 @@
             <sub>hr</sub>
             <sub>hu</sub>
             <sub>pl</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Spirit: Stallion of the Cimarron</title>
-        <year>2002</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>Against impossible odds, Spirit, a young mustang, sets out across the majestic wilderness to regain his freedom and save his homeland. Along the way, he forms a friendship with a young Lakota brave, outwits a squadron of soldiers, and ultimately, finds love.</description>
-        <imageUrl>https://img.youtube.com/vi/i06T0VcvMrc/0.jpg</imageUrl>
-        <videoId>i06T0VcvMrc</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Elite Faction</title>
-        <year>2026</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/yzSzBM58lAY/0.jpg</imageUrl>
-        <videoId>yzSzBM58lAY</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Action Movie</title>
-        <year>2020</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>A writer attempts to write his own action film. Will he succeed or will he succumb to his own personal doubts about himself? Birdman meets Adaptation meets every action cliche on the planet!.</description>
-        <imageUrl>https://img.youtube.com/vi/9spm4CZTCqI/0.jpg</imageUrl>
-        <videoId>9spm4CZTCqI</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fi</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>

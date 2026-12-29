@@ -218,6 +218,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Hopper: An American Love Story</title>
+        <year>2022</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>Countless painters, photographers, filmmakers and musicians have been influenced by Hopper's art – but who was he, and how did a struggling illustrator create such a bounty of notable work? This documentary takes a deep look into his art, his life, and his relationships from his early career as an illustrator; his wife giving up her own promising art career to be his manager; his critical and commercial acclaim; and in his own words—the enigmatic personality behind the brush…</description>
+        <imageUrl>https://img.youtube.com/vi/4XXDw_PbLJE/0.jpg</imageUrl>
+        <videoId>4XXDw_PbLJE</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Brad Pitt: More Than a Pretty Face</title>
         <year>2022</year>
         <genre>Documentary</genre>
@@ -422,6 +439,55 @@
         <available_audio>
             <audio>default</audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Farewell the Last Man</title>
+        <year>1978</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>A Castiglioni Brothers mondo film about the practices and rites of several native African tribes.</description>
+        <imageUrl>https://img.youtube.com/vi/euWjkLrFqBQ/0.jpg</imageUrl>
+        <videoId>euWjkLrFqBQ</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -675,6 +741,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Death by Rescue: The Lethal Effects of Non-Assistance at Sea</title>
+        <year>2016</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>In April 2015, two shipwrecks in the central Mediterranean resulted in over a thousand deaths. The first, on 12 April, occurred when an overcrowded boat was approached by a large commercial vessel. Less than a week later, on 18 April 2015, a similar incident led to over eight hundred deaths after an overcrowded vessel collided with a cargo ship that had approached to rescue its passengers. Both incidents are in part the result of changing EU policies toward at-sea rescue, particularly the retreat of state rescue operations and a resulting onus on commercial vessels to fill the ‘rescue gap’.</description>
+        <imageUrl>https://img.youtube.com/vi/UB1FnH7-S4c/0.jpg</imageUrl>
+        <videoId>UB1FnH7-S4c</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Serial Killer's Apprentice</title>
         <year>2025</year>
         <genre>Documentary</genre>
@@ -858,6 +973,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Frozen Hell</title>
+        <year>2011</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>During the Continuation War, there were dozens of POW camps in Finland. About the third of 70,000 prisoners died during the first year of war. Most of the archives of the camps were destroyed and the majority of the war crimes were never revealed.</description>
+        <imageUrl>https://img.youtube.com/vi/gGd-f0q5uq8/0.jpg</imageUrl>
+        <videoId>gGd-f0q5uq8</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>World War II: The War at Sea</title>
         <year>2001</year>
         <genre>Documentary</genre>
@@ -929,6 +1060,55 @@
         <description>A profoundly personal voyage into the complexity, fragility and wonder of the human brain, after Lotje Sodderland miraculously survives a hemorrhagic stroke and finds herself starting again in an alien world, bereft of language and logic. This feature documentary takes us on a genre-twisting tale that is by turns excruciating and exquisite - from the devastating consequences of a first-time neurological experiment, through to the extraordinary revelations of her altered sensory perception.</description>
         <imageUrl>https://img.youtube.com/vi/Pe4gNVGgG1k/0.jpg</imageUrl>
         <videoId>Pe4gNVGgG1k</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Countdown to Disaster: The Eruption of White Island</title>
+        <year>2020</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>Experience the days, minutes, and seconds leading up to the 2019 White Island Eruption that killed 21 people through the eyes of survivors, rescue workers and the scientists who have been studying the volcano for years.</description>
+        <imageUrl>https://img.youtube.com/vi/Q1Lk_2KP4MI/0.jpg</imageUrl>
+        <videoId>Q1Lk_2KP4MI</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -1068,6 +1248,55 @@
             <audio>en</audio>
             <audio>es</audio>
             <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Wolf Man: From Ancient Curse to Modern Myth</title>
+        <year>2010</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>A documentary produced for Universal about their early Wolf Man film(s)</description>
+        <imageUrl>https://img.youtube.com/vi/ZNi3fE3ZbmQ/0.jpg</imageUrl>
+        <videoId>ZNi3fE3ZbmQ</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -1220,6 +1449,103 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Secret KGB JFK Assassination Files</title>
+        <year>1999</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>On Nov. 22, 1963 the world was shocked by the assassination of John F. Kennedy. The mystery surrounding this history-changing event has led to many unanswered questions.</description>
+        <imageUrl>https://img.youtube.com/vi/0nVqmwmfTdo/0.jpg</imageUrl>
+        <videoId>0nVqmwmfTdo</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Crash</title>
+        <year>2026</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>A teen slams her car into a building, killing her boyfriend and his friend. What seems like a tragic accident becomes a murder case.</description>
+        <imageUrl>https://img.youtube.com/vi/VGEUaVufP-s/0.jpg</imageUrl>
+        <videoId>VGEUaVufP-s</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Gold and Glory</title>
         <year>1953</year>
         <genre>Documentary</genre>
@@ -1330,6 +1656,104 @@
             <sub>hr</sub>
             <sub>hu</sub>
             <sub>pl</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Catastrophe: No Safe Place</title>
+        <year>1980</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>Catastrophe-No Safe Place is a 1980's documentary series presented by Charles Bronson and Jill Ireland presenting different catastrophic events around the world. But they dug into the events leading up to the event whether it was a bad location or engineering mistakes or unauthorized modifications made by the contractors who built the thing, to seismic or volcanic events.</description>
+        <imageUrl>https://img.youtube.com/vi/XSroLi63ryo/0.jpg</imageUrl>
+        <videoId>XSroLi63ryo</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Captain Scarlet Retrometabolised: Revenge of the Mysterons From Mars</title>
+        <year>2026</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>A brand new documentary exploring the edits, omissions and creative changes made when transforming the original episodes into movie form.</description>
+        <imageUrl>https://img.youtube.com/vi/rIszWHIB5C4/0.jpg</imageUrl>
+        <videoId>rIszWHIB5C4</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
@@ -1498,6 +1922,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>National Geographic: Journey to the Edge of the Universe</title>
+        <year>2008</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>In one single, epic camera move we journey from Earth's surface to the outermost reaches of the universe on a grand tour of the cosmos, to explore newborn stars, distant planets, black holes and beyond.</description>
+        <imageUrl>https://img.youtube.com/vi/wJ8xv9a6JMQ/0.jpg</imageUrl>
+        <videoId>wJ8xv9a6JMQ</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Black Patriots: Heroes of the Civil War</title>
         <year>2022</year>
         <genre>Documentary</genre>
@@ -1596,6 +2069,21 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Hopper: An American Love Story</title>
+        <year>2022</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>Countless painters, photographers, filmmakers and musicians have been influenced by Hopper's art – but who was he, and how did a struggling illustrator create such a bounty of notable work? This documentary takes a deep look into his art, his life, and his relationships from his early career as an illustrator; his wife giving up her own promising art career to be his manager; his critical and commercial acclaim; and in his own words—the enigmatic personality behind the brush…</description>
+        <imageUrl>https://img.youtube.com/vi/iDjNDHZWgrg/0.jpg</imageUrl>
+        <videoId>iDjNDHZWgrg</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -1925,6 +2413,69 @@
         </available_audio>
     </movie>
     <movie>
+        <title>How to Save a Dead Friend</title>
+        <year>2023</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>Marusya is 16 and, like many Russian teenagers, is determined to end her life. Then she meets her soulmate in another millennial, Kimi. They spend a decade filming the euphoria and anxiety, the happiness and misery of their youth, muzzled by a violent and autocratic regime in the midst of a “depressed Russia”. This film is a cry from the heart, a tribute to an entire silenced generation.</description>
+        <imageUrl>https://img.youtube.com/vi/FHTk6cWPlY4/0.jpg</imageUrl>
+        <videoId>FHTk6cWPlY4</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Joan Micklin Silver: Encounters with the New York Director</title>
+        <year>1983</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>This 1983 German documentary by Katja Raganelli features director Joan Micklin Silver; her husband, Ray Silver; and a handful of key collaborators discussing her film work, from her debut feature HESTER STREET through her romantic comedy HEAD OVER HEELS.</description>
+        <imageUrl>https://img.youtube.com/vi/jpbzvLID4TU/0.jpg</imageUrl>
+        <videoId>jpbzvLID4TU</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Hunting Hitler: The Final Chapter</title>
         <year>2020</year>
         <genre>Documentary</genre>
@@ -2188,6 +2739,23 @@
             <sub>hr</sub>
             <sub>hu</sub>
             <sub>pl</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Banksy Most Wanted</title>
+        <year>2020</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>Banksy is a household name, but behind this name hides a multitude of stories, artworks, stunts, political statements and identities, leading to one of the art world's biggest unanswered questions- who is Banksy?</description>
+        <imageUrl>https://img.youtube.com/vi/0-Db3VnIw5s/0.jpg</imageUrl>
+        <videoId>0-Db3VnIw5s</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -2626,6 +3194,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Seve: Artist, Fighter, Legend</title>
+        <year>2021</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>Seve Ballesteros was an artist, a golfing Picasso. He was a fighter; against back injury, rivals on the golf course, a disintegrating swing, and finally cancer.</description>
+        <imageUrl>https://img.youtube.com/vi/FYQikB50MoM/0.jpg</imageUrl>
+        <videoId>FYQikB50MoM</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Boris Karloff: The Man Behind the Monster</title>
         <year>2021</year>
         <genre>Documentary</genre>
@@ -2917,6 +3501,21 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Fatal Flood</title>
+        <year>2001</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>In the spring of 1927, after weeks of incessant rains, the Mississippi River went on a rampage from Cairo, Illinois to New Orleans, inundating hundreds of towns, killing as many as a thousand people and leaving a million homeless. In Greenville, Mississippi, efforts to contain the river pitted the majority black population against an aristocratic plantation family, the Percys, and the Percys against themselves. A dramatic story of greed, power and race during one of America's greatest natural disasters.</description>
+        <imageUrl>https://img.youtube.com/vi/1GKOzToe0U4/0.jpg</imageUrl>
+        <videoId>1GKOzToe0U4</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Alone at Sea</title>
         <year>2019</year>
         <genre>Documentary</genre>
@@ -2924,6 +3523,104 @@
         <description>A feature-length documentary tracing Eric Bellion's psychological journey during his race on the Vendée Globe 2016-2017, a yacht race around the globe, single-handed and without assistance. Eric Bellion filmed himself during the 99 days of his race. He has never sailed solo for more than 6 days. This is an unprecedented immersive document of a man facing himself, loneliness and natural elements.</description>
         <imageUrl>https://img.youtube.com/vi/kUc3kD-Rsr8/0.jpg</imageUrl>
         <videoId>kUc3kD-Rsr8</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>When the War Comes</title>
+        <year>2018</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>Hundreds of teenagers join the Slovak Recruits paramilitary group to get ready for the final clash of civilizations and to fight whoever invades their country.</description>
+        <imageUrl>https://img.youtube.com/vi/sP4H9vMW1Ow/0.jpg</imageUrl>
+        <videoId>sP4H9vMW1Ow</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Bra Wars – Hollywood’s Affair With The Bra</title>
+        <year>2014</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>The documentary is about the crossrelation of lingerie, pop and movies and will discuss lingerie, bras and sexy outfits as a symbol of female sexuality and how it is used, perceived and shown in the movies. It will be explored through modern and traditional lenses and will be discussed as an empowering, dis-powering and controlling tool for both sexes. Examples from Louise Brooks, Jayne Manfield, Marilyn Monroe, Marlene Dietrich, Madonna, Nicole Kidman and others will be shown in interviews with film directors, actresses, artists and film historians.</description>
+        <imageUrl>https://img.youtube.com/vi/qaSri3661dI/0.jpg</imageUrl>
+        <videoId>qaSri3661dI</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -3015,6 +3712,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>LIFE of a BILLIONAIRE'S SON</title>
+        <year>2018</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>Bobby Misner is man who's dad sold his company so Bobby left his Mom for his dad so he could become rich. Bobby isn't like other billionaires though. He is a special billionaire. See he has a passion. His passion is film making (he also isn't spoiled at all.)</description>
+        <imageUrl>https://img.youtube.com/vi/g7S1d83yrWo/0.jpg</imageUrl>
+        <videoId>g7S1d83yrWo</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Bullied</title>
         <year>2010</year>
         <genre>Documentary</genre>
@@ -3027,6 +3773,39 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>For the Love of the Music: The Club 47 Folk Revival</title>
+        <year>2012</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>For The Love of the Music : The Club 47 Folk Revival, is a documentary exploring the rich history of Club 47, the iconic Cambridge, Massachusetts folk music mecca from 1958-1968.</description>
+        <imageUrl>https://img.youtube.com/vi/2Yl2wE-AZ50/0.jpg</imageUrl>
+        <videoId>2Yl2wE-AZ50</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bn</sub>
+            <sub>cy</sub>
+            <sub>de</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -3226,6 +4005,56 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Out of the Woods Life and Death in Dirty Dave's Homeless Camp</title>
+        <year>Nedostupno</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>Dirty Dave grimsley is a pint size blend of Randall McMurphy and "One flew over the cuckoo's nest" and George clooney's, Ulysses Everett McGill in "oh brother where art thou" also known as 'dammit man" and "Tom Sawyer" because of his profane hucksterism, Dave is a hard drinking leprechaun with the gift of gab, a heart of gold and not a pot to piss in. He runs a homeless camp while waiting for local authorities in Volusia county, Florida to donate public land for tiger Bay village, a community of services for adults who fall through the cracks.</description>
+        <imageUrl>https://img.youtube.com/vi/-4-wGd72wG8/0.jpg</imageUrl>
+        <videoId>-4-wGd72wG8</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Red Horizon</title>
         <year>2021</year>
         <genre>Documentary</genre>
@@ -3318,6 +4147,72 @@
             <sub>hr</sub>
             <sub>hu</sub>
             <sub>pl</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Tabloids on Trial</title>
+        <year>2024</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>ITV News' Rebecca Barry meets high-profile celebrities including Prince Harry and Hugh Grant to hear about ongoing efforts to expose the illegal tactics of Britain's tabloid press.</description>
+        <imageUrl>https://img.youtube.com/vi/oeAC5w3owWc/0.jpg</imageUrl>
+        <videoId>oeAC5w3owWc</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Beautiful Mistake</title>
+        <year>2000</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>This documentary film follows a group of Welsh musicians interacting and playing in the studio. Combining shots of the city with the music of John Cale as performed by Welsh stars such as Catatonia, Big Leaves and Manic Street Preachers.</description>
+        <imageUrl>https://img.youtube.com/vi/11WrEhDmrIg/0.jpg</imageUrl>
+        <videoId>11WrEhDmrIg</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -3419,6 +4314,94 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>No Closet Space: The History of Gay Key West</title>
+        <year>2025</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>A heartfelt documentary that invites you to experience a time when the gay community transformed the island into a thriving, joyful sanctuary unlike anywhere else. More than just the clubs—The Copa, The Monster, Delmonico’s—or the guest houses like La Te Da and Atlantic Shores, this film celebrates the spirit of unity, resilience, and celebration that defined life in Gay Key West. Through rare interviews, humor, and nostalgia, revisit the unforgettable stories that shaped this magical era.</description>
+        <imageUrl>https://img.youtube.com/vi/OHrb3Ysn070/0.jpg</imageUrl>
+        <videoId>OHrb3Ysn070</videoId>
+        <available_subtitles>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>hi</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>BRATS</title>
+        <year>2024</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>In the 1980s, Andrew McCarthy was part of a young generation of actors who were set to take over Hollywood after a string of successful teen movies. However, when the New York magazine cover story in 1985 dubs them the Brat Pack, stars in the making suddenly find themselves losing control over the trajectory of their careers. Now, almost forty years later, McCarthy looks to reconnect with peers and co-stars so that together they can reflect on their respective legacies.</description>
+        <imageUrl>https://img.youtube.com/vi/B67rheSZiCs/0.jpg</imageUrl>
+        <videoId>B67rheSZiCs</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -3829,6 +4812,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Good Life</title>
+        <year>2010</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>The Beckmanns used to have more money than they could spend. Now it's all gone. The mother now supports her daughter off a small pension as they share a small apartment in wealthy Cascais, Portugal. The daughter, now in her mid-50s, never needed a job until now; she assures herself that she deserves more from life. Filmmaker Eva Mulvad observes their attempts at making ends meet, their hopes for the future, their malicious confrontations.</description>
+        <imageUrl>https://img.youtube.com/vi/-aymy5BSh2s/0.jpg</imageUrl>
+        <videoId>-aymy5BSh2s</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Weapon of Choice</title>
         <year>2018</year>
         <genre>Documentary</genre>
@@ -3846,6 +4846,55 @@
             <sub>en</sub>
             <sub>es</sub>
             <sub>fa</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Confessions of a Serial Killer</title>
+        <year>2019</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>Samuel Little claims to have killed up to 93 women in 40 years. This chilling documentary examines how such a prolific killer could be on the loose for so long.</description>
+        <imageUrl>https://img.youtube.com/vi/j5HG7m_rMAg/0.jpg</imageUrl>
+        <videoId>j5HG7m_rMAg</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
             <sub>fr</sub>
             <sub>hi</sub>
             <sub>hr</sub>
@@ -4025,6 +5074,34 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Beloved Child, or I Play at Being a Married Woman</title>
+        <year>1971</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>In this unfinished work, a young mother, her little girl, as well as a friend of the mother's, spend the summer in a villa. The mother shares her problems – womanhood, motherhood, being married -  with her friend, dresses up with the little girl, observes her body, and does a series of household tasks.</description>
+        <imageUrl>https://img.youtube.com/vi/-X-6gvh2nS8/0.jpg</imageUrl>
+        <videoId>-X-6gvh2nS8</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bn</sub>
+            <sub>de</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Secret Killers of Monterey Bay</title>
         <year>2002</year>
         <genre>Documentary</genre>
@@ -4068,6 +5145,55 @@
             <sub>hr</sub>
             <sub>hu</sub>
             <sub>pl</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Feast of the Seven Fishes: An Italian Tradition</title>
+        <year>2021</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>'Feast of the Seven Fishes: An Italian Tradition' shares the fascination, celebration and history of the Italian-American Christmas Eve tradition, the Feast of the Seven Fishes.</description>
+        <imageUrl>https://img.youtube.com/vi/9OWy8-ZRbKo/0.jpg</imageUrl>
+        <videoId>9OWy8-ZRbKo</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -4172,6 +5298,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Fake Blood</title>
+        <year>2017</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>Rob Grant and Mike Kovac receive a disturbing fan video inspired by their previous horror movie Mon Ami, motivating them to investigate the responsibility of filmmakers in portraying violence in movies. In their pursuit of the truth they are unwittingly introduced to the real world of violent criminals and their victims.</description>
+        <imageUrl>https://img.youtube.com/vi/Rb9N7mvIx1U/0.jpg</imageUrl>
+        <videoId>Rb9N7mvIx1U</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Searching for Home: Coming Back from War</title>
         <year>2015</year>
         <genre>Documentary</genre>
@@ -4184,6 +5326,21 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Manny Pacquiao: Unstoppable Force</title>
+        <year>2023</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>While the sport of boxing requires sacrifice, discipline, concentration, and determination for Manny Pacquiao, it was survival.</description>
+        <imageUrl>https://img.youtube.com/vi/5ciklx1SdqU/0.jpg</imageUrl>
+        <videoId>5ciklx1SdqU</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -4294,6 +5451,21 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Lost Beasts of the Ice Age</title>
+        <year>2019</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>This documentary series follows top scientists from around the world on their mission to unravel the mysteries of the ice age mega-beasts – including the woolly mammoth – in the wilderness of Siberia. These experts embark on a fascinating expedition to seek out the well-preserved remains of woolly mammoths, woolly rhino, wolves and cave lions that once roamed the region.</description>
+        <imageUrl>https://img.youtube.com/vi/GubSD1cQRKM/0.jpg</imageUrl>
+        <videoId>GubSD1cQRKM</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Price of Fame</title>
         <year>2017</year>
         <genre>Documentary</genre>
@@ -4340,6 +5512,55 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Young and the Wrestlers</title>
+        <year>2008</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>“The Young &amp;amp; The Wrestlers” is a Documentary following a group of Canberrans who share a common hobby: Professional Wrestling!  The feature length film will document a six month period as the members of the Pro Wrestling Alliance deal with their lives and each other in the lead up to the biggest show of the year ‘Clash in the Capital.’</description>
+        <imageUrl>https://img.youtube.com/vi/hcssqZGvqek/0.jpg</imageUrl>
+        <videoId>hcssqZGvqek</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -4407,6 +5628,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Eyes on the Prize: Hallowed Ground</title>
+        <year>2021</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>This documentary special honors Henry Hampton’s masterpiece Eyes on the Prize and conjures ancestral memories, activates the radical imagination and explores the profound journey for Black liberation through the voices of the movement.</description>
+        <imageUrl>https://img.youtube.com/vi/JGG01IH5BUg/0.jpg</imageUrl>
+        <videoId>JGG01IH5BUg</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A World on Fire</title>
         <year>Nedostupno</year>
         <genre>Documentary</genre>
@@ -4435,6 +5705,56 @@
             <sub>ja</sub>
             <sub>jv</sub>
             <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Urban Predator: Lion on the Loose</title>
+        <year>2016</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>Is a carnivorous African lion stalking the streets of Milwaukee? Game tracker and big cat advocate Rory Young travels from Africa in pursuit of answers, and the big cat itself.</description>
+        <imageUrl>https://img.youtube.com/vi/UExwhaBGVgI/0.jpg</imageUrl>
+        <videoId>UExwhaBGVgI</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>live_chat</sub>
             <sub>ml</sub>
             <sub>ms</sub>
             <sub>nl</sub>
@@ -4548,6 +5868,22 @@
             <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Offshore Incorporated : Tax Avoidance Schemes</title>
+        <year>2021</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/u8tJngcs2v0/0.jpg</imageUrl>
+        <videoId>u8tJngcs2v0</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -4686,6 +6022,104 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Mods, Rockers and Bank Holiday Mayhem</title>
+        <year>2014</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>What was it like to be a mod, or a rocker, in the 1960s? Men and women from both sides discuss what it meant to them in their youth, and what it means for them now.</description>
+        <imageUrl>https://img.youtube.com/vi/0wQS1fmNwNQ/0.jpg</imageUrl>
+        <videoId>0wQS1fmNwNQ</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>What I Want My Words to Do to You</title>
+        <year>2003</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>An inside look at a writing workshop led by playwright and activist Eve Ensler, consisting of 15 women, most of whom were convicted of murder. Through a series of exercises and discussions, the women delve into their pasts and explore the nature of their crimes and the extent of their own culpability. The film culminates in an emotionally charged prison performance of the women's writing by acclaimed actors Mary Alice, Glenn Close, Hazelle Goodman, Rosie Perez, and Marisa Tomei.</description>
+        <imageUrl>https://img.youtube.com/vi/Y6hKSXvovIg/0.jpg</imageUrl>
+        <videoId>Y6hKSXvovIg</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>We Stand Alone Together: The Men of Easy Company</title>
         <year>2001</year>
         <genre>Documentary</genre>
@@ -4732,6 +6166,70 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Unlikely Friends</title>
+        <year>2013</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>Narrated by acclaimed actor, Mike Farrell, Unlikely Friends documents victims of brutal crimes who through forgiveness unexpectedly become friends with the those who have harmed them the most.</description>
+        <imageUrl>https://img.youtube.com/vi/JYVoyOxoz_c/0.jpg</imageUrl>
+        <videoId>JYVoyOxoz_c</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Mayan apocalypse 2012</title>
+        <year>2011</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description />
+        <imageUrl>https://img.youtube.com/vi/wALsn1Vuawg/0.jpg</imageUrl>
+        <videoId>wALsn1Vuawg</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
 </category>

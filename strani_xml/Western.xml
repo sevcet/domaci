@@ -2400,6 +2400,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Bounty Hunting</title>
+        <year>2026</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/vsv8aBF9Ik8/0.jpg</imageUrl>
+        <videoId>vsv8aBF9Ik8</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Guns of April Morning They Trailed Him..Tailed Him..Tried to Nail Him.. NO WAY!!!</title>
         <year>2025</year>
         <genre>Western</genre>
@@ -3345,6 +3394,52 @@
             <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Wild Faith</title>
+        <year>2017</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>Emmett Murphy (Shane Hagedorn) is a Civil War veteran who returns to his Michigan home looking for peace. After his wife dies, he fulfills his promise to a dying soldier and brings his widow, Haddie (Lauren LaStrada) and her daughter to stay with him and his son. The townsfolk aren’t ready for this modern family and a nefarious plot to remove them is hatched. Facing bigotry and greatly outnumbered, Emmett struggles to find faith. But when the circus train comes to town, a mysterious turn of events provide Emmett and his family with the unexpected help they need to overcome.</description>
+        <imageUrl>https://img.youtube.com/vi/rB44f8dR-cE/0.jpg</imageUrl>
+        <videoId>rB44f8dR-cE</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
@@ -4743,6 +4838,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>An Adventure on the Mexican Border</title>
+        <year>1913</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description />
+        <imageUrl>https://img.youtube.com/vi/rW0wTAByh40/0.jpg</imageUrl>
+        <videoId>rW0wTAByh40</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Bald Knobber 2017 True. Tragic. Terrifying.</title>
         <year>2024</year>
         <genre>Western</genre>
@@ -5172,6 +5316,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Proud Rebel</title>
+        <year>1958</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>Searching for a doctor who can help him get his son to speak again--the boy hadn't uttered a word since he saw his mother die in the fire that burned down the family home--a Confederate veteran finds himself facing a 30-day jail sentence when he's unfairly accused of starting a brawl in a small town. A local woman pays his fine, providing that he works it off on her ranch. He soon finds himself involved in the woman's struggle to keep her ranch from a local landowner who wants it--and whose sons were responsible for the man being framed for the fight.</description>
+        <imageUrl>https://img.youtube.com/vi/MDUXhGEjTVU/0.jpg</imageUrl>
+        <videoId>MDUXhGEjTVU</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Tough Assignment A film noir western: bullets, betrayal, and stolen herds of beef!</title>
         <year>2025</year>
         <genre>Western</genre>
@@ -5268,6 +5429,21 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Rising Free</title>
+        <year>2019</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>Amidst the rugged Oregon territory, Rising Free is a visual masterpiece that showcases the harrowing journey of a young woman running from the throes of prejudice. Taken in by a gracious pioneer family, she learns to stand in newfound hope but is soon tested by unforeseen tragedies. In a vast and unforgiving wilderness, she must embrace this foreign hope within or surrender to shadows of darkness that loom over her.</description>
+        <imageUrl>https://img.youtube.com/vi/LDDu5_JBjsw/0.jpg</imageUrl>
+        <videoId>LDDu5_JBjsw</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -5632,6 +5808,31 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Death on the Oregon Trail</title>
+        <year>1998</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>If cholera doesn't claim the lives of his company, the threat of Indian violence just might. When a mysterious lone rider appears with rope burns on his neck, strange things begin to happen. Soon, a man is dead... and it's up to Captain Thorpe to uncover the truth! Intrigue, mystery and stunning action make this facinating western drama a must see!</description>
+        <imageUrl>https://img.youtube.com/vi/yHLRJ_NFQx0/0.jpg</imageUrl>
+        <videoId>yHLRJ_NFQx0</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bn</sub>
+            <sub>de</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -6062,6 +6263,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Kung Fu Brothers in the Wild West</title>
+        <year>1973</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>A Kung-Fu fighter and his brother run away from a very important fight in China and are trailed to the United States by his opponent, where he finds him and a gang of outlaws in a small western town.</description>
+        <imageUrl>https://img.youtube.com/vi/R0PAp5pF-xc/0.jpg</imageUrl>
+        <videoId>R0PAp5pF-xc</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Django vs. Sartana: The Final Duel</title>
         <year>2026</year>
         <genre>Western</genre>
@@ -6317,6 +6534,32 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Crazy Bunch</title>
+        <year>1974</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>Tricky Dicky is after a gold treasure with his companion. He tracks the treasure down in insane asylums, Ku Klux Klan rallies, and finally, the outlaw's hideout.</description>
+        <imageUrl>https://img.youtube.com/vi/HAuZJ1YawIU/0.jpg</imageUrl>
+        <videoId>HAuZJ1YawIU</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Lo dieron por muerto, ahora busca venganza</title>
         <year>2026</year>
         <genre>Western</genre>
@@ -6554,6 +6797,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Ned Blessing: the Story of a Shooter</title>
+        <year>2026</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/J34I8Hv63JE/0.jpg</imageUrl>
+        <videoId>J34I8Hv63JE</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Tombstone Rashomon All begin with death !</title>
         <year>2025</year>
         <genre>Western</genre>
@@ -6561,6 +6853,21 @@
         <description>Nema opisa.</description>
         <imageUrl>https://img.youtube.com/vi/GpXCFl_xARI/0.jpg</imageUrl>
         <videoId>GpXCFl_xARI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Unexpected Guest</title>
+        <year>1947</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>At the reading of his late cousin's will, California learns the estate will be divied among whoever remains of the seven relatives. With one already dead, another immediately murdered, and the Lawyer telling them the ranch is almost worthless, Hoppy investigates.</description>
+        <imageUrl>https://img.youtube.com/vi/U9aJUHOFv44/0.jpg</imageUrl>
+        <videoId>U9aJUHOFv44</videoId>
         <available_subtitles>
             <sub>en</sub>
         </available_subtitles>
