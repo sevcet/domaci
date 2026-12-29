@@ -1052,6 +1052,54 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Conspiracy of Fear</title>
+        <year>2017</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>In a dystopian future, a third world war unleashes an electromagnetic pulse that obliterates digital technology. Amid the chaos, a terrifying virus transforms people into "hybrids," hunted mercilessly by both the state and shadowy corporations. A fearless journalist dares to challenge a ruthless pharmaceutical giant intent on exploiting public fear to enforce a life-altering drug.</description>
+        <imageUrl>https://img.youtube.com/vi/nEwxPES1J4Q/0.jpg</imageUrl>
+        <videoId>nEwxPES1J4Q</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Cyber Rebellion</title>
         <year>2026</year>
         <genre>SciFi</genre>
@@ -2244,6 +2292,55 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Scavenger Zone</title>
+        <year>2026</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/6Uz_FqRcX-Q/0.jpg</imageUrl>
+        <videoId>6Uz_FqRcX-Q</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -3688,6 +3785,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Killer Deal</title>
+        <year>1999</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>In the distant future, the gap between rich and poor has become immeasurable. Wealthy enclosures like Parkland, home of medical pioneer Dr. Roland Parker, are home to few. With medical technology, Parkland's rich are able to buy their immortality through organs from the poor. When Detective Quinn is assigned to capture an escaped donor from his slum, he unknowingly becomes a donor for Parker. As his days alive diminish, Quinn races to expose a conspiracy fueled by the murder of innocent people.</description>
+        <imageUrl>https://img.youtube.com/vi/2AICSH1ZqbU/0.jpg</imageUrl>
+        <videoId>2AICSH1ZqbU</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Outerspace Secret</title>
         <year>2026</year>
         <genre>SciFi</genre>
@@ -4388,6 +4534,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Ground Beneath Our Feet</title>
+        <year>2024</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Emma Bryant feels swallowed by the growing darkness of today's culture. Forced to move in with her grandpa, she stumbles upon an old diary that transports her into a world far different from her own. There, Emma realizes something vital is missing in the 21st century. Determined to uncover it, she searches tirelessly—only to learn it cannot be acquired, but must be received.</description>
+        <imageUrl>https://img.youtube.com/vi/oBdirOQSxkA/0.jpg</imageUrl>
+        <videoId>oBdirOQSxkA</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Survivor - Full English Movie</title>
         <year>2026</year>
         <genre>SciFi</genre>
@@ -4400,6 +4595,54 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Dead Above Ground</title>
+        <year>2002</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Jeff Lucas is already an outcast, but when he makes a horror film instead of a documentary for his class project, the ridicule his classmates inflict upon him soon turns to outright abuse.</description>
+        <imageUrl>https://img.youtube.com/vi/tFzRElwNIAI/0.jpg</imageUrl>
+        <videoId>tFzRElwNIAI</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -4547,241 +4790,6 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>THE LORD OF THE RINGS 2026</title>
-        <year>2026</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/8bDw4MX7RAA/0.jpg</imageUrl>
-        <videoId>8bDw4MX7RAA</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>cs</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>es</sub>
-            <sub>fi</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>sk</sub>
-            <sub>sl</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Hybrid Uprising</title>
-        <year>2026</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/6lUQ37rceGw/0.jpg</imageUrl>
-        <videoId>6lUQ37rceGw</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>2026 Apocalyptic Sci-FiZombie Siege! Survivor Sniper Squad Strikes Back!</title>
-        <year>2026</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/kmk4YBuMcbU/0.jpg</imageUrl>
-        <videoId>kmk4YBuMcbU</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>cs</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>es</sub>
-            <sub>fi</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>km</sub>
-            <sub>ko</sub>
-            <sub>ms</sub>
-            <sub>my</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>The Predator</title>
-        <year>2018</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>When a young boy accidentally triggers the universe's most lethal hunters' return to Earth, only a ragtag crew of ex-soldiers and a disgruntled scientist can prevent the end of the human race.</description>
-        <imageUrl>https://img.youtube.com/vi/mGMRhIvVL6g/0.jpg</imageUrl>
-        <videoId>mGMRhIvVL6g</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Living with the Dead</title>
-        <year>2002</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>A man begins to have disturbing visions of dead people, among whom are his mother and victims of a local serial killer. All telling their story of how they died, and how their murderer is still out there. The detective investigating the murders looks to him for help in solving the case.</description>
-        <imageUrl>https://img.youtube.com/vi/nervadlP-9A/0.jpg</imageUrl>
-        <videoId>nervadlP-9A</videoId>
-        <available_subtitles>
-            <sub>zh</sub>
-            <sub>ko</sub>
-            <sub>en</sub>
-            <sub>nl</sub>
-            <sub>el</sub>
-            <sub>it</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>su</sub>
-            <sub>hi</sub>
-            <sub>fil</sub>
-            <sub>id</sub>
-            <sub>da</sub>
-            <sub>fa</sub>
-            <sub>de</sub>
-            <sub>fr</sub>
-            <sub>si</sub>
-            <sub>jv</sub>
-            <sub>vi</sub>
-            <sub>iw</sub>
-            <sub>no</sub>
-            <sub>bn</sub>
-            <sub>tr</sub>
-            <sub>ja</sub>
-            <sub>bg</sub>
-            <sub>ro</sub>
-            <sub>ar</sub>
-            <sub>ru</sub>
-            <sub>pt</sub>
-            <sub>ms</sub>
-            <sub>es</sub>
-            <sub>ml</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>pl</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
         </available_audio>
     </movie>
 </category>

@@ -5659,6 +5659,21 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Warpath</title>
+        <year>1951</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>John Vickers has spent eight years hunting for the three men who murdered the woman he loved. He finds one, Woodson, and kills him in a gunfight, but not before learning that the other two men have joined the U.S. Cavalry.</description>
+        <imageUrl>https://img.youtube.com/vi/mQxI3KFpg0o/0.jpg</imageUrl>
+        <videoId>mQxI3KFpg0o</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>NO GLORY IN BATTLE! All Quiet on the Western Front Oscar Winner</title>
         <year>2026</year>
         <genre>Western</genre>
@@ -5710,6 +5725,70 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Final Hour</title>
+        <year>1965</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>Two episodes of the TV series "The Virginian" edited together.</description>
+        <imageUrl>https://img.youtube.com/vi/LASHOxE7ADg/0.jpg</imageUrl>
+        <videoId>LASHOxE7ADg</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Baited Trap</title>
+        <year>1926</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>A young man heads West to track down the outlaw responsible for his father's murder. As he confronts danger in a frontier town, he becomes drawn to a local schoolteacher.</description>
+        <imageUrl>https://img.youtube.com/vi/5PcuF6WeF2k/0.jpg</imageUrl>
+        <videoId>5PcuF6WeF2k</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -5996,6 +6075,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Wolf Hunters</title>
+        <year>1926</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>A mounted policeman falls in love with a young woman who becomes the prime suspect in a murder. Torn between love and duty, he must carry out his orders while seeking the truth behind the crime.</description>
+        <imageUrl>https://img.youtube.com/vi/XyjzqTTE-S8/0.jpg</imageUrl>
+        <videoId>XyjzqTTE-S8</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A New Western Star Blazes His Way! Under Western Stars</title>
         <year>2026</year>
         <genre>Western</genre>
@@ -6042,6 +6170,55 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Vengeance Is a Dish Served Cold</title>
+        <year>1971</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>After witnessing the brutal murder of his entire family by Native Americans as a child, Jeremiah Bridger becomes a merciless Indian-killer and scalp hunter. After saving the life of a beautiful Native American girl named Tune, however, the lone and silent gunman slowly reconsiders his hatred. He starts to doubt his former persuasion, that it was really Indians, who killed his family, and soon has to find out that a greedy and unscrupulous landowner usually blames Native Americans for his own crimes.</description>
+        <imageUrl>https://img.youtube.com/vi/jB5h7atn_Zw/0.jpg</imageUrl>
+        <videoId>jB5h7atn_Zw</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -6804,6 +6981,55 @@
         <description>Nema opisa.</description>
         <imageUrl>https://img.youtube.com/vi/J34I8Hv63JE/0.jpg</imageUrl>
         <videoId>J34I8Hv63JE</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Unforgiven</title>
+        <year>1960</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>The neighbors of a frontier family turn on them when it is suspected that their beloved adopted daughter was stolen from the Kiowa tribe.</description>
+        <imageUrl>https://img.youtube.com/vi/FMj4srx_4XY/0.jpg</imageUrl>
+        <videoId>FMj4srx_4XY</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>

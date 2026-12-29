@@ -1,6 +1,34 @@
 <?xml version='1.0' encoding='utf-8'?>
 <category name="Crime">
     <movie>
+        <title>Your Mother Your Mother Your Mother</title>
+        <year>2026</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>Latif, a devoutly religious hitman, struggles to balance work, faith and fatherhood. When his wife dies, he embarks on a desperate journey across Houston to protect his children, confronting the forces closing in around him – and the beliefs threatening to unravel within.</description>
+        <imageUrl>https://img.youtube.com/vi/_WhaYblSCGE/0.jpg</imageUrl>
+        <videoId>_WhaYblSCGE</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bn</sub>
+            <sub>de</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Charlotte</title>
         <year>1974</year>
         <genre>Crime</genre>
@@ -169,6 +197,52 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Locked Away</title>
+        <year>2010</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>When a teenager gets pregnant, her mother feels the baby should be adopted. The girl seeks advice from her school counsellor, but this woman has her own agenda.</description>
+        <imageUrl>https://img.youtube.com/vi/cQOD0qrmGtQ/0.jpg</imageUrl>
+        <videoId>cQOD0qrmGtQ</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -487,6 +561,22 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Prescription: Murder</title>
+        <year>1968</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>In Columbo's first outing, a psychiatrist uses a patient he is having an affair with to help him kill his wife, but his perfect alibi may come apart at the hands of a seemingly befuddled LAPD lieutenant.</description>
+        <imageUrl>https://img.youtube.com/vi/Srsfv8F1xOA/0.jpg</imageUrl>
+        <videoId>Srsfv8F1xOA</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -929,6 +1019,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Thomas Crown Affair</title>
+        <year>1999</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>Bored billionaire executive Thomas Crown decides to plan a robbery and assigns a professional agent with the right information to the job. However, Crown is soon betrayed yet cannot blow his cover as he’s fallen in love.</description>
+        <imageUrl>https://img.youtube.com/vi/0O1eE1Lf5cU/0.jpg</imageUrl>
+        <videoId>0O1eE1Lf5cU</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Tied to Trouble 1993 - One man, three women, one long rope</title>
         <year>2025</year>
         <genre>Crime</genre>
@@ -1073,6 +1180,54 @@
             <sub>sv</sub>
             <sub>th</sub>
             <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Deadly Honeymoon</title>
+        <year>2010</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>Handsome silver spoon Texan Trevor Forrest can't always control his tendencies to flirt and gamble, even on honeymoon cruise to Tahiti with Lindsey Ross Forrest, which may compromise their business ambitions. The ship captain asks FBI agent Gwen Merced, on cruise, to investigate discretely when Trevor goes missing, probably fallen or pushed overboard as blood traces are found. It's unclear whether the Hungarian business trio Luka, Max and Ben are innocent flirtatious gamblers like Trevor or criminals, but others have hidden agendas too.</description>
+        <imageUrl>https://img.youtube.com/vi/MCyEMr8_m2c/0.jpg</imageUrl>
+        <videoId>MCyEMr8_m2c</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
             <sub>vi</sub>
             <sub>zh</sub>
         </available_subtitles>
@@ -1576,6 +1731,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Passion's Web</title>
+        <year>2007</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>Janet, a prison psychologist for potential parolees, finds herself drawn to Robert Moss, an inmate convicted of a bank robbery. After his release she and Moss begin a heated affair, but as he struggles to adjust to life "on the outside," someone is murdered. Will Janet turn in her dangerous lover before she becomes his next victim?</description>
+        <imageUrl>https://img.youtube.com/vi/xHbtUD8-wSY/0.jpg</imageUrl>
+        <videoId>xHbtUD8-wSY</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>CONSPIRACY OF SILENCE! Crime of Love in</title>
         <year>2026</year>
         <genre>Crime</genre>
@@ -1900,6 +2104,85 @@
         <description>The gory ax-murder of one suburban Texas housewife by another is nearly as shocking as the excuse offered by the bespectacled defendant's attorney: self-defense.</description>
         <imageUrl>https://img.youtube.com/vi/ciRZbwmdi5U/0.jpg</imageUrl>
         <videoId>ciRZbwmdi5U</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Killer</title>
+        <year>2023</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>After a fateful miss, an assassin battles his employers, and himself, on an international manhunt he insists isn't personal.</description>
+        <imageUrl>https://img.youtube.com/vi/oEi74KnIQKs/0.jpg</imageUrl>
+        <videoId>oEi74KnIQKs</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>nl</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Bad Intentions</title>
+        <year>2026</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>A story about a successful indie film power couple, Kiwan and Chloe Banks, find their empire threatened by lust, lies, and betrayal. An unlikely encounter spirals into scandal-forcing them to fight for both their legacy and each other.</description>
+        <imageUrl>https://img.youtube.com/vi/J7dTARTt_RU/0.jpg</imageUrl>
+        <videoId>J7dTARTt_RU</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -2700,6 +2983,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Her Deadly Rival</title>
+        <year>1995</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>A man's life and marriage fall apart when he is stalked and harassed by a mysterious secret admirer -- a woman he claims he has never met, in this fact-based variation on "Fatal Attraction."</description>
+        <imageUrl>https://img.youtube.com/vi/qdRRSreJcCs/0.jpg</imageUrl>
+        <videoId>qdRRSreJcCs</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Do Or Die</title>
         <year>2026</year>
         <genre>Crime</genre>
@@ -2746,6 +3078,58 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Trapped</title>
+        <year>2002</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>Held hostage in different cities after their daughter is kidnapped by a master extortionist, a desperate couple must find a way to outsmart a seemingly foolproof plot.</description>
+        <imageUrl>https://img.youtube.com/vi/IrTLwUxrtWQ/0.jpg</imageUrl>
+        <videoId>IrTLwUxrtWQ</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>
@@ -3092,6 +3476,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>City of Desire No.1 - The Road to Retribution</title>
+        <year>2023</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>The flavour of the popular King of Minami series , starring Riki Takeuchi, is back after 15 years. A new story of a man who judges evil not with violence but with the law in order to achieve retribution.  Six months after serving a nine-year prison sentence for murder, a man appears in Minami, Osaka . He is joined by like-minded lawyers Sugiyama and private detective Shimizu, who cut their way into a fraudulent medical trial at a university hospital. Eventually, the dark side of the hospital's management comes to light...</description>
+        <imageUrl>https://img.youtube.com/vi/8McP9kVyL8c/0.jpg</imageUrl>
+        <videoId>8McP9kVyL8c</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Ghost of My Father</title>
         <year>2020</year>
         <genre>Crime</genre>
@@ -3138,6 +3571,104 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Columbine Massacre: In the Killer's Mind</title>
+        <year>2007</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>The story of the mass school shooting perpetrated by Eric Harris and Dylan Klebold.</description>
+        <imageUrl>https://img.youtube.com/vi/a52LRqOsMCY/0.jpg</imageUrl>
+        <videoId>a52LRqOsMCY</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Final Bet</title>
+        <year>Nedostupno</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>A young man, framed for the murder of his wealthy wife, fights to prove his innocence, and becomes caught in a web of systemic corruption, romance and judicial intrigue.</description>
+        <imageUrl>https://img.youtube.com/vi/cS-pc_q1xh8/0.jpg</imageUrl>
+        <videoId>cS-pc_q1xh8</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -3355,6 +3886,104 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Siberian Education</title>
+        <year>2013</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>The story of a gang of children growing up in a community of banished criminals, in a forgotten corner of the former Soviet Union. This community rejects the world outside. The only law it obeys… is its own. Against this backdrop two best friends, Kolyma and Gagarin, gradually become fierce enemies as they find themselves on opposite sides of the strict code of honour of the ‘honest criminal’ brotherhood.</description>
+        <imageUrl>https://img.youtube.com/vi/yV6Me3-WH0Y/0.jpg</imageUrl>
+        <videoId>yV6Me3-WH0Y</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Für immer ein Mörder - Der Fall Ritter</title>
+        <year>2014</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>At the beginning of 2000, the young commissioner Yvonne Weber moved from Frankfurt am Main to Eisenach. Together with the local colleague Frank Wolf, she is to review an unresolved murder case from the GDR era. The investigation team encounters inconsistencies in the file and it becomes clear that there is no interest in truth-clarifying the Eisenach department and the prosecutor's office in Gotha.</description>
+        <imageUrl>https://img.youtube.com/vi/tEUteRXb9YA/0.jpg</imageUrl>
+        <videoId>tEUteRXb9YA</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Rescue Me</title>
         <year>2015</year>
         <genre>Crime</genre>
@@ -3397,6 +4026,34 @@
             <sub>th</sub>
             <sub>tr</sub>
             <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Family Secret</title>
+        <year>1951</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>When his son accidentally kills someone, a lawyer must defend the man wrongly charged with the murder.</description>
+        <imageUrl>https://img.youtube.com/vi/Ws8MIsbtHdg/0.jpg</imageUrl>
+        <videoId>Ws8MIsbtHdg</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bn</sub>
+            <sub>de</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
             <sub>zh</sub>
         </available_subtitles>
         <available_audio>
@@ -3831,6 +4488,55 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Whisper Kill</title>
+        <year>1988</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>Ambitious reporter, Liz Bartlett, secretly wishes that Jerry Caper, her business associate were dead. Yet her hidden desire soon becomes a reality when he is brutally murdered. Investigative reporter, Dan Walker is assigned to the murder case and becomes intrigued by the pretty reporter. they begin a passionate affair but Dan can't dispel his suspicion of Liz's guilt. When a second murder is commited, Dan probes deeper, looking for clues in Liz's past. But just as the pieces of the puzzle begin to fall into place, Dan follows a lead, bringing him face to face with the killer in a shocking ending, filled with suspense.</description>
+        <imageUrl>https://img.youtube.com/vi/uyJsok2cimM/0.jpg</imageUrl>
+        <videoId>uyJsok2cimM</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -4667,6 +5373,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Another Mother</title>
+        <year>2020</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>After accepting his proposal, hospitality queen Kristen Carter couldn’t be more excited to marry Ryan Munson, and to become a mother to his ten-year-old daughter, Lisa. But, when strange and deadly things start to happen around her, Kristen starts to worry whether she’ll ever see her wedding day at all…</description>
+        <imageUrl>https://img.youtube.com/vi/Tv9roxxxkRU/0.jpg</imageUrl>
+        <videoId>Tv9roxxxkRU</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>1946 film - Dick Tracy vs. Cueball - HE'S TERRIFIC! Your Favorite Crime Crusader!</title>
         <year>2026</year>
         <genre>Crime</genre>
@@ -4724,6 +5479,55 @@
         <description>A group of DEA agents go undercover as security for a city casino where they uncover ties between Colombian drug dealers and an underground narcotics operation by casino security.</description>
         <imageUrl>https://img.youtube.com/vi/vfthyyTvfRE/0.jpg</imageUrl>
         <videoId>vfthyyTvfRE</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Against All Odds</title>
+        <year>1984</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>Terry Brogan, a cynical former football star, is hired to find Jessie Wyler, the runaway mistress of ruthless LA nightclub owner Jake Wise. But trouble brews when he tracks down and falls in love with the beautiful Jessie on a Mexican island—and Jake dispatches his henchman to bring the lovers back.</description>
+        <imageUrl>https://img.youtube.com/vi/Fo0UW3752uU/0.jpg</imageUrl>
+        <videoId>Fo0UW3752uU</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -4928,6 +5732,55 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Horrible Obsessions</title>
+        <year>1972</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>Detective Kikuchi is sent to Okinawa to investigate why a girl jumped from a window after shooting heroin. There, he encounters the usual assortment of addicts, dealers, pimps and sleazy American GIs.</description>
+        <imageUrl>https://img.youtube.com/vi/lo21xx2XtUw/0.jpg</imageUrl>
+        <videoId>lo21xx2XtUw</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -5372,6 +6225,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>No Witnesses</title>
+        <year>2021</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>One brutal home invasion, five murders, two detectives and No Witnesses.</description>
+        <imageUrl>https://img.youtube.com/vi/WtlW8rydDHU/0.jpg</imageUrl>
+        <videoId>WtlW8rydDHU</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Roads of Fear</title>
         <year>2022</year>
         <genre>Crime</genre>
@@ -5415,6 +6317,21 @@
             <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Not Like The Other Girls</title>
+        <year>2023</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>Detective Maggie Sullivan comes face to face with her traumatic past when she must solve the case of the rape and murder of a young girl.</description>
+        <imageUrl>https://img.youtube.com/vi/bdnRr1EkOr8/0.jpg</imageUrl>
+        <videoId>bdnRr1EkOr8</videoId>
+        <available_subtitles>
+            <sub>en</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -5576,6 +6493,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Deadly Exchange</title>
+        <year>2017</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>Samantha and daughter Blake invite Chloe, a foreign exchange student from Britain, into their California home. The two girls become close friends but Samantha's uneasiness begins with the suspicious death of Blake's boyfriend. Samantha sets out to prove her daughter's innocence, discovering Chloe's ultimate plan is to "adopt" Samantha as her "mum".</description>
+        <imageUrl>https://img.youtube.com/vi/_IRABln3sBA/0.jpg</imageUrl>
+        <videoId>_IRABln3sBA</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Next Victim</title>
         <year>1975</year>
         <genre>Crime</genre>
@@ -5632,6 +6598,55 @@
         <description>On the night of his marriage, a young bourgeois man runs over a cyclist. He believes he is dead and hides the body. However, a mysterious character will later appear in his life.</description>
         <imageUrl>https://img.youtube.com/vi/AW-ggcIM3ss/0.jpg</imageUrl>
         <videoId>AW-ggcIM3ss</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Daksha: The Deadly Conspiracy</title>
+        <year>2025</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>A determined woman uncovers a deadly conspiracy while investigating corruption at the highest levels. As supernatural forces emerge and time runs out, her quest for justice becomes a dangerous game of survival.</description>
+        <imageUrl>https://img.youtube.com/vi/KV2JeKrftCA/0.jpg</imageUrl>
+        <videoId>KV2JeKrftCA</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -5885,6 +6900,72 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Horrible Obsessions</title>
+        <year>1972</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>Detective Kikuchi is sent to Okinawa to investigate why a girl jumped from a window after shooting heroin. There, he encounters the usual assortment of addicts, dealers, pimps and sleazy American GIs.</description>
+        <imageUrl>https://img.youtube.com/vi/i3Ctn1ZDZlQ/0.jpg</imageUrl>
+        <videoId>i3Ctn1ZDZlQ</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Paranoid Park</title>
+        <year>2007</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>A teenage skateboarder becomes suspected of being connected with a security guard who suffered a brutal death in a skate park called "Paranoid Park".</description>
+        <imageUrl>https://img.youtube.com/vi/OS0OJ6dv1sc/0.jpg</imageUrl>
+        <videoId>OS0OJ6dv1sc</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>He Did 10 Years for Someone Else's Crime Now He's Dying and Done Playing Nice</title>
         <year>2026</year>
         <genre>Crime</genre>
@@ -5979,6 +7060,55 @@
             <sub>hr</sub>
             <sub>hu</sub>
             <sub>pl</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Concrete-Encased High School Girl Murder Case: Broken Seventeen-Year-Olds</title>
+        <year>1995</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>Based on the infamous "Concrete-encased high school girl murder case" that took place from November 1988 to January 1989 in Japan. Junko Furuta, a female 17 year old high school student, was kidnapped and confined in a house by four other male high school students (all juvenile) in the Ayase district of Adachi-ku, Tokyo, where she was repeatedly raped, sexually humiliated and tortured in an extremely brutish manner for 41 days before she finally died after a particularly severe beating. The boys hid her body in a drum and filled it with concrete, but the body was nonetheless discovered a few months later.</description>
+        <imageUrl>https://img.youtube.com/vi/X52GgJeLDZo/0.jpg</imageUrl>
+        <videoId>X52GgJeLDZo</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -6098,6 +7228,21 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Enemy of the Smuggler</title>
+        <year>2026</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>Amar and his friend Dheena make a living doing odd jobs around Chennai port. Burdened by debt, Amar faces losing the house his late father built, where he lives with his mother. He and Dheena approach Lingam, a local smuggling boss, hoping to earn enough money to recover the property. Using stolen customs login details and forged clearance documents, the friends help Lingam move containers through the port. Then Lingam is entrusted with clearing a container carrying 3,000 kilograms of heroin through Mundra port in Gujarat, where a newly appointed customs officer, Murali Krishna, has tightened checks on smuggling.</description>
+        <imageUrl>https://img.youtube.com/vi/j0maPokD-Fw/0.jpg</imageUrl>
+        <videoId>j0maPokD-Fw</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Beck 47 - The Death Trap</title>
         <year>2022</year>
         <genre>Crime</genre>
@@ -6133,6 +7278,104 @@
         <videoId>lNZrEfMp0Jk</videoId>
         <available_subtitles>
             <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>School of Death</title>
+        <year>1975</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>Girls of a corrupt orphanage are being sold by the sadistic matrons to a badly disfigured doctor. His sinister motive is to use the girls as guinea pigs in his experimental brain surgeries.</description>
+        <imageUrl>https://img.youtube.com/vi/lJK1ldLPS2o/0.jpg</imageUrl>
+        <videoId>lJK1ldLPS2o</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Shalimar</title>
+        <year>1978</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>Kumar, a thief by profession poses as the son of Raja Bahadur Singh to accept an invitation to the island of Sir John Locksley. The guests include K.P.W. Iyengar aka Romeo, Dr. Dubari, Colonel Columbus, and Countess Sylvia Rasmussen. A stunned Kumar finds out that all of these invitees are master criminals. Kumar's guise does not fool anyone, nevertheless Sir John permits him to stay on. The reason why John has invited them is to find a successor to take his place as he is dying of cancer. He feels that one of his invitees can be trusted to take his place and for this he has arranged for them to steal a ruby (Shalimar) worth 135 crores of rupees. This gem is placed in a secure room within his palace, which is alarmed, and guarded. He challenges one of them to steal the Shalimar - but if anyone fails then they are killed by the security system. Pitted against such veterans, it looks like Kumar has got himself into a bind that he may not come out of alive.</description>
+        <imageUrl>https://img.youtube.com/vi/VjvALPvkp-A/0.jpg</imageUrl>
+        <videoId>VjvALPvkp-A</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
@@ -6215,6 +7458,70 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Murder in the Night Train</title>
+        <year>1990</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>The film is about lad who joined the underworld, after coming from Afghan war.</description>
+        <imageUrl>https://img.youtube.com/vi/tIOnWeqanKo/0.jpg</imageUrl>
+        <videoId>tIOnWeqanKo</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>823 Hostage Crisis</title>
+        <year>2026</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>Early one morning in a Southeast Asian tourist destination, dismissed police officer Paisa approaches a Japanese tour bus—but it drives away.Parked in front of him is another bus, carrying a group of Hong Kong tourists. Among them, Elaine chats with her boyfriend Wang Jinming, holding a souvenir she plans to bring back to her son.A brief delay keeps the bus from leaving on time.Moments later, Paisa—this time armed—steps onboard.Nothing will be the same again.</description>
+        <imageUrl>https://img.youtube.com/vi/ClS6-SqywM4/0.jpg</imageUrl>
+        <videoId>ClS6-SqywM4</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Anniversary Nightmare</title>
         <year>2019</year>
         <genre>Crime</genre>
@@ -6286,6 +7593,21 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>A Roommate to Die For</title>
+        <year>2023</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>After a nasty break-up, Faith needs a new roommate to supplement the rent and finds that something very strange is going on with the tenant who decides to move in.</description>
+        <imageUrl>https://img.youtube.com/vi/M4VEaVHV7x0/0.jpg</imageUrl>
+        <videoId>M4VEaVHV7x0</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
