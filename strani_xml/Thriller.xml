@@ -1692,6 +1692,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Champagne Murders</title>
+        <year>1967</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>A champagne tycoon's partner suspects his partner's gigolo husband of murders he's been framed for.</description>
+        <imageUrl>https://img.youtube.com/vi/4jUrHWIJeiQ/0.jpg</imageUrl>
+        <videoId>4jUrHWIJeiQ</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Fury of the Mercenaries</title>
         <year>2025</year>
         <genre>Thriller</genre>
@@ -18663,6 +18681,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>DEEP CUT</title>
+        <year>2024</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Two fast friends on a low-budget horror set become more than enemies over a bottle of wine and a game of wits.</description>
+        <imageUrl>https://img.youtube.com/vi/0aKnTiFDZP8/0.jpg</imageUrl>
+        <videoId>0aKnTiFDZP8</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Job - Thriller</title>
         <year>2026</year>
         <genre>Thriller</genre>
@@ -21325,6 +21361,22 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>A Man to Kill</title>
+        <year>1937</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Captain Benoit successfully completes a mission in Berlin, but when he returns to Paris he escapes attacks by German agents.</description>
+        <imageUrl>https://img.youtube.com/vi/n34MGNwdRmE/0.jpg</imageUrl>
+        <videoId>n34MGNwdRmE</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>

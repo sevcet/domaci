@@ -1041,6 +1041,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Lost Weekend: A Love Story</title>
+        <year>2023</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>May Pang lovingly recounts her life in rock &amp; roll and the whirlwind 18 months spent as friend, lover, and confidante to one of the towering figures of popular culture, John Lennon, in this funny, touching, and vibrant portrait of first love.</description>
+        <imageUrl>https://img.youtube.com/vi/eC0meRJpH2Y/0.jpg</imageUrl>
+        <videoId>eC0meRJpH2Y</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Unwanted Witness</title>
         <year>2008</year>
         <genre>Documentary</genre>
@@ -2652,6 +2670,25 @@
             <audio>es-419</audio>
             <audio>fr</audio>
             <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>One Crazy Night in Baseball</title>
+        <year>2019</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>Crazy sums up the final night of the baseball season, when the Tampa Bay Rays and St. Louis Cardinals overcame improbably long odds and huge September deficits to waltz into the post-season as wild cards.  As part of the Walk-Off Stories series, this film takes a deep look at September 28, 2011 – the dramatic final day of the 2011 Major League Baseball season with playoff berths on the line.</description>
+        <imageUrl>https://img.youtube.com/vi/rq5AhCn9IcU/0.jpg</imageUrl>
+        <videoId>rq5AhCn9IcU</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+            <sub>live_chat</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>

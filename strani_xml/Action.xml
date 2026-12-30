@@ -42786,6 +42786,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Love Hurts</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>A realtor is pulled back into the life he left behind after his former partner-in-crime resurfaces with an ominous message. With his crime-lord brother also on his trail, he must confront his past and the history he never fully buried.</description>
+        <imageUrl>https://img.youtube.com/vi/qh89jc-2KbY/0.jpg</imageUrl>
+        <videoId>qh89jc-2KbY</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Conan the Destroyer</title>
         <year>1984</year>
         <genre>Action</genre>

@@ -9717,6 +9717,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Murder House</title>
+        <year>2018</year>
+        <genre>Horror</genre>
+        <type>film</type>
+        <description>Every small town has a haunted house located within its borders. If not haunted by things unseen and unknown, then a place borne of violent tragedy. Some of these houses become legendary and enter the national conscience. The Amityville Horror in upstate New York comes to mind. Tonight is the five-year anniversary of the Cavanaugh family massacre, and for the first time in several years someone will dare to enter the belly of the beast in Edgewood, Maryland--the Murder House.</description>
+        <imageUrl>https://img.youtube.com/vi/aTpO2gtKOeA/0.jpg</imageUrl>
+        <videoId>aTpO2gtKOeA</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Age of the Living Dead</title>
         <year>2026</year>
         <genre>Horror</genre>

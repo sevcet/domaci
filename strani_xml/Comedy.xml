@@ -2713,6 +2713,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Revenge</title>
+        <year>2026</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>When a wife joins forces with her husband's ex-lover, their revenge turns into a messy but moving journey toward friendship and self-acceptance.</description>
+        <imageUrl>https://img.youtube.com/vi/aQo4qSLT3Is/0.jpg</imageUrl>
+        <videoId>aQo4qSLT3Is</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Ladies Man</title>
         <year>2000</year>
         <genre>Comedy</genre>
@@ -4528,6 +4544,24 @@
         <available_audio>
             <audio>default</audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Carnage</title>
+        <year>2011</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Two pairs of parents hold a cordial meeting after their sons are involved in a fight, though as their time together progresses, increasingly childish behavior throws the discussion into chaos.</description>
+        <imageUrl>https://img.youtube.com/vi/B1IzCE1vgU0/0.jpg</imageUrl>
+        <videoId>B1IzCE1vgU0</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>
@@ -6791,6 +6825,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Tombé du ciel</title>
+        <year>2026</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Ilyès leads a happy life in the suburbs of Roubaix. The only problem: the baccalaureate. After failing twice, this is his last chance to pass and finally make his parents proud. But a fire breaks out during the mock exam, and he’s accused of starting it… Expelled from his high school, he has to leave his neighborhood and attend the only school that will accept him: the Catholic boarding school of Saint-Albert-le-Grand, in Burgundy. Caught between a culture clash and a quest for redemption, Ilyès will have to overcome his own prejudices… and those of others.</description>
+        <imageUrl>https://img.youtube.com/vi/CXRANTt3S0A/0.jpg</imageUrl>
+        <videoId>CXRANTt3S0A</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A Reconciliation at the Donut Shop</title>
         <year>2025</year>
         <genre>Comedy</genre>
@@ -7017,6 +7069,24 @@
             <audio>en</audio>
             <audio>es</audio>
             <audio>es-419</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>For a Good Cause</title>
+        <year>1997</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>When 12-year-old Tonin's teacher announces that he is looking for volunteers to house one of several orphan African refugees for a month during their visit to Paris, the exuberent, well-meaning youth immediately offers his own abode. His classmates cheer and he feels happy until he broaches the subject with his parents. Daniel, the boy's father is delighted by his son's humanitarianism, but still says no. Not wanting to lose face at school, Tonin decides to take the visitor anyway and just keep him hidden for the next few weeks. This family-oriented French comedy follows his efforts to keep his new African guest, Moussa, a secret.</description>
+        <imageUrl>https://img.youtube.com/vi/CEOn4InKKAo/0.jpg</imageUrl>
+        <videoId>CEOn4InKKAo</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
             <audio>fr</audio>
         </available_audio>
     </movie>
