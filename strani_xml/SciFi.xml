@@ -3926,6 +3926,26 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Le Pouvoir du Génie</title>
+        <year>2024</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/i6ddHgxm-DI/0.jpg</imageUrl>
+        <videoId>i6ddHgxm-DI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>fr</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Sheep in the Box</title>
         <year>2026</year>
         <genre>SciFi</genre>
@@ -5108,6 +5128,22 @@
             <audio>ta</audio>
             <audio>te</audio>
             <audio>uk</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Doctor Strange in the Multiverse of Madness</title>
+        <year>2022</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Doctor Strange, with the help of mystical allies both old and new, traverses the mind-bending and dangerous alternate realities of the Multiverse to confront a mysterious new adversary.</description>
+        <imageUrl>https://img.youtube.com/vi/383_dxLivPI/0.jpg</imageUrl>
+        <videoId>383_dxLivPI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -6532,6 +6568,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Dimension Extra-Terrestre</title>
+        <year>2024</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/jPjkvLxBDl8/0.jpg</imageUrl>
+        <videoId>jPjkvLxBDl8</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Pour se frayer un chemin dans la jungle, il est bon de frapper avec un bâton pour écarter les dangers invisibles</title>
         <year>2013</year>
         <genre>SciFi</genre>
@@ -6840,6 +6894,27 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Parasite</title>
+        <year>1925</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Arthur Randall becomes prosperous after divorcing his wife, Laura, and she now attempts unsuccessfully to win him back. Randall's son becomes ill, and he engages Joan Laird and her mother to care for the boy. Society misunderstands, and Joan is branded as a parasite. Laura kidnaps the boy, Bertie, and Joan gives chase. Laura's car goes over a cliff, and she is killed. Bertie survives the crash, however, and he and Joan attempt to find their way to a refuge. They become lost in the hills, and Joan manages to keep Bertie from dying until rescue comes.</description>
+        <imageUrl>https://img.youtube.com/vi/7infLutH5-c/0.jpg</imageUrl>
+        <videoId>7infLutH5-c</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>fr</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -9460,6 +9535,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Cyber Boxer</title>
+        <year>2024</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/ilh1iC2gYZI/0.jpg</imageUrl>
+        <videoId>ilh1iC2gYZI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Crab Island Survival begins when the net is empty</title>
         <year>2025</year>
         <genre>SciFi</genre>
@@ -10556,6 +10649,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Sword and the Dragon</title>
+        <year>1963</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>American-dubbed, re-edited version of the 1956 Soviet fantasy film Ilya Muromets. Produced by Roger Corman, it's shorter by 10 minutes, the names of crew members and characters are changed.</description>
+        <imageUrl>https://img.youtube.com/vi/JaPFYjF18ek/0.jpg</imageUrl>
+        <videoId>JaPFYjF18ek</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>HARRY POTTER 2025: Fantasy</title>
         <year>2025</year>
         <genre>SciFi</genre>
@@ -10834,6 +10943,22 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Jetée en Pâture</title>
+        <year>2026</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/rFsCs8FWsqA/0.jpg</imageUrl>
+        <videoId>rFsCs8FWsqA</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>
@@ -11811,6 +11936,22 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>L'Armée de Satan</title>
+        <year>2026</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/1e2g_MIKMrI/0.jpg</imageUrl>
+        <videoId>1e2g_MIKMrI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>

@@ -14773,6 +14773,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Upon the Magic Roads</title>
+        <year>2021</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Romantic John the Fool and his friend Foal set out on a series of unpredictable adventures in different magical worlds. The two buddies will have to outsmart an evil tyrant king, catch the firebird, and find John’s true love.</description>
+        <imageUrl>https://img.youtube.com/vi/lYe-RUNFKoA/0.jpg</imageUrl>
+        <videoId>lYe-RUNFKoA</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Mirror of Death</title>
         <year>1988</year>
         <genre>Action</genre>
@@ -16710,6 +16726,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Sky Machines</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/Ke4hk-_4als/0.jpg</imageUrl>
+        <videoId>Ke4hk-_4als</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Substitute: Winner Takes it All</title>
         <year>2026</year>
         <genre>Action</genre>
@@ -18571,6 +18603,25 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Game Over, Man!</title>
+        <year>2018</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Three friends are on the verge of getting their video game financed when their benefactor is taken hostage by terrorists.</description>
+        <imageUrl>https://img.youtube.com/vi/05J6s22TGw4/0.jpg</imageUrl>
+        <videoId>05J6s22TGw4</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>THE MANDALORIAN 2026 Grogu</title>
         <year>2026</year>
         <genre>Action</genre>
@@ -18659,6 +18710,22 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Final Girl</title>
+        <year>2015</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Veronica, the new girl in town, is lured into the woods by a group of senior boys looking to make her a victim. But the boys don't know that Veronica's been trained to handle herself in surprisingly lethal ways.</description>
+        <imageUrl>https://img.youtube.com/vi/5pOpqnbpm-k/0.jpg</imageUrl>
+        <videoId>5pOpqnbpm-k</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -28303,6 +28370,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Blood Warriors</title>
+        <year>1993</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>An ex-Marine finds out a old buddy is leading a private army of mercenaries, and when he refuses to join, a deadly violent battle erupts between the two men!</description>
+        <imageUrl>https://img.youtube.com/vi/dKswOQK1obk/0.jpg</imageUrl>
+        <videoId>dKswOQK1obk</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Virt</title>
         <year>2022</year>
         <genre>Action</genre>
@@ -33924,6 +34007,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Underworld: Endless War</title>
+        <year>2011</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Follows Selene across 3 separate periods in history as she hunts a group of Lycan brothers.</description>
+        <imageUrl>https://img.youtube.com/vi/oEiFiFgXAik/0.jpg</imageUrl>
+        <videoId>oEiFiFgXAik</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>

@@ -724,6 +724,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Friendsgiving</title>
+        <year>2020</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Newly-divorced actress Molly, her recently-dumped lesbian best friend Abby and Molly’s mother Helen host a dysfunctional, comical and chaotic Thanksgiving dinner for their motley crew of close friends and strange acquaintances.</description>
+        <imageUrl>https://img.youtube.com/vi/1705klbDD8E/0.jpg</imageUrl>
+        <videoId>1705klbDD8E</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>High School Problems</title>
         <year>2024</year>
         <genre>Comedy</genre>
@@ -14763,6 +14781,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Imminent Danger!</title>
+        <year>2011</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Whoops! After an unintentional button pressing incident alerting Earth of its impending demise, Gail must find a way to reverse this misunderstanding and save the world!</description>
+        <imageUrl>https://img.youtube.com/vi/Ga4r_DTaxdw/0.jpg</imageUrl>
+        <videoId>Ga4r_DTaxdw</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>She Knows Too Much</title>
         <year>1989</year>
         <genre>Comedy</genre>
@@ -18386,6 +18421,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>La Comédie presque française : Les Feux de l'amour et du hasard</title>
+        <year>2017</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description />
+        <imageUrl>https://img.youtube.com/vi/gVkhX1TkX0c/0.jpg</imageUrl>
+        <videoId>gVkhX1TkX0c</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>

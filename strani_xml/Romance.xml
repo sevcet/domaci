@@ -2385,6 +2385,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Nos Nuits Incandescentes</title>
+        <year>2026</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/IE9iVhoP7Zk/0.jpg</imageUrl>
+        <videoId>IE9iVhoP7Zk</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Doro: 20 Years a Warrior Soul</title>
         <year>2006</year>
         <genre>Romance</genre>
@@ -5886,6 +5904,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Last Chance Harvey</title>
+        <year>2008</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>In London for his daughter's wedding, a struggling jingle-writer, Harvey Shine, misses his plane to New York, and thus loses his job. While drowning his sorrows in the airport pub, Harvey meets Kate, a British government worker stuck in an endless cycle of work, phone calls from her mother, and blind dates. A connection forms between the unhappy pair, who soon find themselves falling in love.</description>
+        <imageUrl>https://img.youtube.com/vi/igUrMbGIFzk/0.jpg</imageUrl>
+        <videoId>igUrMbGIFzk</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A Foreign Touch</title>
         <year>2026</year>
         <genre>Romance</genre>
@@ -8301,6 +8337,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>A Man and a Woman</title>
+        <year>1966</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>A man and a woman meet by accident on a Sunday evening at their childrens' boarding school. Slowly, they reveal themselves to each other, finding that they have something deeply in common.</description>
+        <imageUrl>https://img.youtube.com/vi/amNQQmdx6OY/0.jpg</imageUrl>
+        <videoId>amNQQmdx6OY</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>

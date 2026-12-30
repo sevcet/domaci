@@ -8876,6 +8876,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Beast Inside</title>
+        <year>2024</year>
+        <genre>Horror</genre>
+        <type>film</type>
+        <description>Anne inherits a family demon after her mother's death. Now inside Anne, it grows stronger. Desperate, she attempts self-exorcism in a motel room, fighting to save herself and her son from becoming the demon's next victim.</description>
+        <imageUrl>https://img.youtube.com/vi/weeGeE0UUwI/0.jpg</imageUrl>
+        <videoId>weeGeE0UUwI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Wrong Turn 3: Left for Dead</title>
         <year>2009</year>
         <genre>Horror</genre>

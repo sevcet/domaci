@@ -235,6 +235,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The King's War on Witches</title>
+        <year>2012</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>In the late 16th century Europe was in the grip of a ferocious witch hunt, where thousands were tortured and burnt at the stake. The church was fully behind this terrifying crusade against the imaginary enemies of Christianity. In France and Germany alone up to 40,000 people may have been killed as witches. But England and Scotland were almost untouched by witch persecutions until King James himself decided to launch his own, personal war on witchcraft.</description>
+        <imageUrl>https://img.youtube.com/vi/1gm80J823fA/0.jpg</imageUrl>
+        <videoId>1gm80J823fA</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Brad Pitt: More Than a Pretty Face</title>
         <year>2022</year>
         <genre>Documentary</genre>
@@ -942,6 +960,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Climat, que justice soit faite !</title>
+        <year>2026</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description />
+        <imageUrl>https://img.youtube.com/vi/UU27WIH4J1Y/0.jpg</imageUrl>
+        <videoId>UU27WIH4J1Y</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A Good Band Is Easy to Kill</title>
         <year>2005</year>
         <genre>Documentary</genre>
@@ -1403,6 +1437,22 @@
             <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Voyeur</title>
+        <year>2017</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>Legendary journalist Gay Talese unmasks a motel owner who spied on his guests for decades. But his bombshell story soon becomes a scandal of its own.</description>
+        <imageUrl>https://img.youtube.com/vi/uG4TQo4lMro/0.jpg</imageUrl>
+        <videoId>uG4TQo4lMro</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>

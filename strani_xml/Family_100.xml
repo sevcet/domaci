@@ -1522,6 +1522,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Little One and the Giant</title>
+        <year>2025</year>
+        <genre>Family</genre>
+        <type>film</type>
+        <description>This stop-motion animated short film draws us into a post-apocalyptic world through the eyes of a solitary hamster. Wandering through the ruins of once-thriving cities, he scavenges for objects, searches for water, and tries to care for the last surviving plants.  One day, he stumbles upon a pair of binoculars. Through them, he spots a strange house covered in flowers, standing in the middle of the urban desert. Intrigued, he sets off to explore and discovers the Giant, a plant-like creature trapped inside its own overgrown sanctuary. Terrified of the outside world, the Giant dares not cross the walls of its home.  Petit decides to help. Together, they embark on a journey that’s as simple as it is extraordinary: to make the Earth bloom again.</description>
+        <imageUrl>https://img.youtube.com/vi/i8qsl5NJ8O0/0.jpg</imageUrl>
+        <videoId>i8qsl5NJ8O0</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Smitten Kitten</title>
         <year>1952</year>
         <genre>Family</genre>
@@ -1760,6 +1776,22 @@
             <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Two Sisters</title>
+        <year>2021</year>
+        <genre>Family</genre>
+        <type>film</type>
+        <description>Rouge et Blanche, two happy twin sisters, live in an arid plain on the edge of a hostile forest they are afraid to approach. The danger comes from elsewhere.</description>
+        <imageUrl>https://img.youtube.com/vi/YoVKCRP9tY0/0.jpg</imageUrl>
+        <videoId>YoVKCRP9tY0</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -4536,103 +4568,6 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>A DIARY OF AN UNSTABLE MIND</title>
-        <year>2025</year>
-        <genre>Family</genre>
-        <type>film</type>
-        <description>In all of his existences, KOBE KOTORO embarks on an everlasting odyssey through the home of his mind. A transformative journey in hopes to find understanding, identity &amp; reflection. And if nothing else; the freedom to try again.</description>
-        <imageUrl>https://img.youtube.com/vi/y1QOXPeWuKk/0.jpg</imageUrl>
-        <videoId>y1QOXPeWuKk</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>An Old Flame</title>
-        <year>1930</year>
-        <genre>Family</genre>
-        <type>film</type>
-        <description>An Old Flame is a 1930 Krazy Kat short directed by Manny Gould and Ben Harrison.  Lost Cartoon</description>
-        <imageUrl>https://img.youtube.com/vi/XZnIdObM5T8/0.jpg</imageUrl>
-        <videoId>XZnIdObM5T8</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
         </available_audio>
     </movie>
 </category>

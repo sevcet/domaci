@@ -3002,6 +3002,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Jetée en Pâture</title>
+        <year>2026</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/rFsCs8FWsqA/0.jpg</imageUrl>
+        <videoId>rFsCs8FWsqA</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Feel the power... live the legend! It's the ultimate kick</title>
         <year>2026</year>
         <genre>SciFi</genre>
@@ -3941,6 +3957,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Sword and the Dragon</title>
+        <year>1963</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>American-dubbed, re-edited version of the 1956 Soviet fantasy film Ilya Muromets. Produced by Roger Corman, it's shorter by 10 minutes, the names of crew members and characters are changed.</description>
+        <imageUrl>https://img.youtube.com/vi/JaPFYjF18ek/0.jpg</imageUrl>
+        <videoId>JaPFYjF18ek</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>HALO 2026: Master Chief</title>
         <year>2026</year>
         <genre>SciFi</genre>
@@ -4599,6 +4631,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>L'Armée de Satan</title>
+        <year>2026</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/1e2g_MIKMrI/0.jpg</imageUrl>
+        <videoId>1e2g_MIKMrI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Planetarium</title>
         <year>2016</year>
         <genre>SciFi</genre>
@@ -4609,118 +4657,6 @@
         <available_subtitles>
             <sub>en</sub>
             <sub>fr</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>The Survivor - Full English Movie</title>
-        <year>2026</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/5FCuO3EBMYg/0.jpg</imageUrl>
-        <videoId>5FCuO3EBMYg</videoId>
-        <available_subtitles>
-            <sub>en</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Dead Above Ground</title>
-        <year>2002</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>Jeff Lucas is already an outcast, but when he makes a horror film instead of a documentary for his class project, the ridicule his classmates inflict upon him soon turns to outright abuse.</description>
-        <imageUrl>https://img.youtube.com/vi/tFzRElwNIAI/0.jpg</imageUrl>
-        <videoId>tFzRElwNIAI</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Cry of the Winged Serpent</title>
-        <year>2005</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>A Young Man is given an amulet that can call upon the power of a mythical winged serpent, which he uses to get revenge on the murderers of his family</description>
-        <imageUrl>https://img.youtube.com/vi/u7z2pBycrTc/0.jpg</imageUrl>
-        <videoId>u7z2pBycrTc</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>

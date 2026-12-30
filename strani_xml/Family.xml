@@ -678,6 +678,25 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Relative Worlds</title>
+        <year>2019</year>
+        <genre>Family</genre>
+        <type>film</type>
+        <description>Shin has shut his heart ever since his mother died when he was young. His childhood friend Kotori has been looking after him ever since. Now that they are in the third year of high school, and it seems like they can finally move forward, another Shin from another Japan has suddenly appeared in front of them.</description>
+        <imageUrl>https://img.youtube.com/vi/JnrxH__-fM4/0.jpg</imageUrl>
+        <videoId>JnrxH__-fM4</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Sing: Thriller</title>
         <year>2024</year>
         <genre>Family</genre>
@@ -1629,6 +1648,22 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Little One and the Giant</title>
+        <year>2025</year>
+        <genre>Family</genre>
+        <type>film</type>
+        <description>This stop-motion animated short film draws us into a post-apocalyptic world through the eyes of a solitary hamster. Wandering through the ruins of once-thriving cities, he scavenges for objects, searches for water, and tries to care for the last surviving plants.  One day, he stumbles upon a pair of binoculars. Through them, he spots a strange house covered in flowers, standing in the middle of the urban desert. Intrigued, he sets off to explore and discovers the Giant, a plant-like creature trapped inside its own overgrown sanctuary. Terrified of the outside world, the Giant dares not cross the walls of its home.  Petit decides to help. Together, they embark on a journey that’s as simple as it is extraordinary: to make the Earth bloom again.</description>
+        <imageUrl>https://img.youtube.com/vi/i8qsl5NJ8O0/0.jpg</imageUrl>
+        <videoId>i8qsl5NJ8O0</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>
@@ -6083,6 +6118,22 @@
             <audio>default</audio>
             <audio>en</audio>
             <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Two Sisters</title>
+        <year>2021</year>
+        <genre>Family</genre>
+        <type>film</type>
+        <description>Rouge et Blanche, two happy twin sisters, live in an arid plain on the edge of a hostile forest they are afraid to approach. The danger comes from elsewhere.</description>
+        <imageUrl>https://img.youtube.com/vi/YoVKCRP9tY0/0.jpg</imageUrl>
+        <videoId>YoVKCRP9tY0</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>

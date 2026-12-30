@@ -628,6 +628,25 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Concrete-Encased High School Girl Murder Case: Broken Seventeen-Year-Olds</title>
+        <year>1995</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>Based on the infamous "Concrete-encased high school girl murder case" that took place from November 1988 to January 1989 in Japan. Junko Furuta, a female 17 year old high school student, was kidnapped and confined in a house by four other male high school students (all juvenile) in the Ayase district of Adachi-ku, Tokyo, where she was repeatedly raped, sexually humiliated and tortured in an extremely brutish manner for 41 days before she finally died after a particularly severe beating. The boys hid her body in a drum and filled it with concrete, but the body was nonetheless discovered a few months later.</description>
+        <imageUrl>https://img.youtube.com/vi/2o7eQSiSOhI/0.jpg</imageUrl>
+        <videoId>2o7eQSiSOhI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>King Cobra</title>
         <year>2016</year>
         <genre>Crime</genre>
@@ -1136,6 +1155,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Lycanthropy</title>
+        <year>2006</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>A detective has to journey into the dark heart of his modern metropolis to investigate a routine murder, but finds the secret truth behind an ancient myth.</description>
+        <imageUrl>https://img.youtube.com/vi/nwsiSgRQAt8/0.jpg</imageUrl>
+        <videoId>nwsiSgRQAt8</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>
