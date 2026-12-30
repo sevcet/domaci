@@ -71,16 +71,6 @@
   </movie>
 
   <movie>
-    <title>Ljubav Navika Panika Sezona 2</title>
-    <year>Nedostupno</year>
-    <genre>Domaći film</genre>
-    <type>film</type>
-    <description>Nema opisa.</description>
-    <imageUrl>https://img.youtube.com/vi/z8C7tWr4JXw/0.jpg</imageUrl>
-    <videoId>z8C7tWr4JXw</videoId>
-  </movie>
-
-  <movie>
     <title>Branio sam Mladu Bosnu</title>
     <year>2014</year>
     <genre>Drama</genre>
@@ -261,26 +251,6 @@
   </movie>
 
   <movie>
-    <title>LJUBAV NAVIKA PANIKA - SEZONA 2</title>
-    <year>Nedostupno</year>
-    <genre>Domaći film</genre>
-    <type>film</type>
-    <description>Nema opisa.</description>
-    <imageUrl>https://img.youtube.com/vi/4ia42iEZ8BY/0.jpg</imageUrl>
-    <videoId>4ia42iEZ8BY</videoId>
-  </movie>
-
-  <movie>
-    <title>LJUBAV NAVIKA PANIKA - sezona 1</title>
-    <year>Nedostupno</year>
-    <genre>Domaći film</genre>
-    <type>film</type>
-    <description>Nema opisa.</description>
-    <imageUrl>https://img.youtube.com/vi/wza0PdladkQ/0.jpg</imageUrl>
-    <videoId>wza0PdladkQ</videoId>
-  </movie>
-
-  <movie>
     <title>Laf u srcu</title>
     <year>1981</year>
     <genre>Comedy</genre>
@@ -351,6 +321,16 @@
   </movie>
 
   <movie>
+    <title>Jorgovani</title>
+    <year>2024</year>
+    <genre>Romance, Comedy</genre>
+    <type>film</type>
+    <description>Katarina i Igor su glumci koji su zajedno i na platnu i van njega. Zaslepljeni bljeskovima i zaglušeni aplauzom, oni se, iako nerazdvojni, dugo nisu čuli ni videli, sve do dodele nagrada za najbolju seriju godine, na kojoj će se okupiti cela ekipa. Tu će se otkriti sve – i dobro, i loše i ružno filmske i TV industrije u Srbiji danas. Postat će jasno da su njihovi životi veća melodrama od one u kojoj su glumili.</description>
+    <imageUrl>https://img.youtube.com/vi/u0kxEgkITnE/0.jpg</imageUrl>
+    <videoId>u0kxEgkITnE</videoId>
+  </movie>
+
+  <movie>
     <title>Medeni mesec</title>
     <year>2009</year>
     <genre>Drama</genre>
@@ -371,16 +351,6 @@
   </movie>
 
   <movie>
-    <title>Jorgovani</title>
-    <year>2024</year>
-    <genre>Romance, Comedy</genre>
-    <type>film</type>
-    <description>Katarina i Igor su glumci koji su zajedno i na platnu i van njega. Zaslepljeni bljeskovima i zaglušeni aplauzom, oni se, iako nerazdvojni, dugo nisu čuli ni videli, sve do dodele nagrada za najbolju seriju godine, na kojoj će se okupiti cela ekipa. Tu će se otkriti sve – i dobro, i loše i ružno filmske i TV industrije u Srbiji danas. Postat će jasno da su njihovi životi veća melodrama od one u kojoj su glumili.</description>
-    <imageUrl>https://img.youtube.com/vi/u0kxEgkITnE/0.jpg</imageUrl>
-    <videoId>u0kxEgkITnE</videoId>
-  </movie>
-
-  <movie>
     <title>Motel Nana</title>
     <year>2011</year>
     <genre>Drama</genre>
@@ -391,16 +361,6 @@
   </movie>
 
   <movie>
-    <title>Mi nismo andjeli 3</title>
-    <year>Nedostupno</year>
-    <genre>Domaći film</genre>
-    <type>film</type>
-    <description>Nema opisa.</description>
-    <imageUrl>https://img.youtube.com/vi/3W9Xlc2GHPU/0.jpg</imageUrl>
-    <videoId>3W9Xlc2GHPU</videoId>
-  </movie>
-
-  <movie>
     <title>Kad svane dan</title>
     <year>2012</year>
     <genre>Drama</genre>
@@ -408,6 +368,16 @@
     <description>Priča o penzionisanom profesoru muzike, Miši Brankovu, koji pod neobičnim okolnostima otkriva svoje pravo poreklo. Na mestu gde je nekada stajao nacistički koncentracioni logor za Jevreje tokom Drugog svetskog rata, pronađena je metalna kutija puna dokumenata. Zakopao ga je logoraš Isak Vajs 1941. Profesor saznaje da su ga njegovi pravi roditelji, Vajsovi, predali prijateljima Brankovim neposredno pre odvođenja u logor. Unutar kutije nalazi se nedovršena partitura pod nazivom „Kad svane dan“, koju je komponovao zatvorenik Isak Vajs. Tragajući za istinom o sebi i svom poreklu, Miša otkriva malo poznatu istinu o logoru Judenlager Semlin, jednom od najgorih nacističkih stratišta u srcu savremenog Beograda. Istovremeno, profesorova opsesija je da dovrši kompoziciju, koju je započeo njegov otac, i da je izvede na mestu nekadašnjeg logora... što mu, posle mnogo peripetija, konačno i uspeva.</description>
     <imageUrl>https://img.youtube.com/vi/VSUT3sXDydQ/0.jpg</imageUrl>
     <videoId>VSUT3sXDydQ</videoId>
+  </movie>
+
+  <movie>
+    <title>Mi nismo andjeli 3</title>
+    <year>Nedostupno</year>
+    <genre>Domaći film</genre>
+    <type>film</type>
+    <description>Nema opisa.</description>
+    <imageUrl>https://img.youtube.com/vi/3W9Xlc2GHPU/0.jpg</imageUrl>
+    <videoId>3W9Xlc2GHPU</videoId>
   </movie>
 
   <movie>
@@ -541,6 +511,16 @@
   </movie>
 
   <movie>
+    <title>Nigde</title>
+    <year>2017</year>
+    <genre>Drama</genre>
+    <type>film</type>
+    <description>Nema opisa.</description>
+    <imageUrl>https://img.youtube.com/vi/FXYgnvVpkWY/0.jpg</imageUrl>
+    <videoId>FXYgnvVpkWY</videoId>
+  </movie>
+
+  <movie>
     <title>Rekvijem</title>
     <year>1970</year>
     <genre>Drama, War</genre>
@@ -588,16 +568,6 @@
     <description>Nema opisa.</description>
     <imageUrl>https://img.youtube.com/vi/BDCHDeFx4vM/0.jpg</imageUrl>
     <videoId>BDCHDeFx4vM</videoId>
-  </movie>
-
-  <movie>
-    <title>Nigde</title>
-    <year>2017</year>
-    <genre>Drama</genre>
-    <type>film</type>
-    <description>Nema opisa.</description>
-    <imageUrl>https://img.youtube.com/vi/FXYgnvVpkWY/0.jpg</imageUrl>
-    <videoId>FXYgnvVpkWY</videoId>
   </movie>
 
   <movie>
@@ -691,16 +661,6 @@
   </movie>
 
   <movie>
-    <title>Peti leptir</title>
-    <year>2014</year>
-    <genre>Family, Fantasy, Adventure, Drama</genre>
-    <type>film</type>
-    <description>Aleksa, trinaestogodišnjak bez roditelja, zajedno sa svojim prijateljima iz Doma za nezbrinutu decu biva upleten u misterioznu igru sa onostranim, iza koje stoji zli mag, advokat Jovica Vuk. Lukavi starac koristi vidovitog dečaka da dopre do Zlodolaca, pripadnika tajnog reda srednjovekovnih ratnika kadrih da vidaju smrtonosne rane i tako menjaju tok istorije. Očajnički želeći da se domogne njihove tajne besmrtnosti, Jovica Vuk sa hordom svojih jezivih poslušnika kreće na mistične vitezove. Tu, na drevnim vrletima planine Tare, dogodiće se nešto što niko nije očekivao...</description>
-    <imageUrl>https://img.youtube.com/vi/33n2t1yNMVk/0.jpg</imageUrl>
-    <videoId>33n2t1yNMVk</videoId>
-  </movie>
-
-  <movie>
     <title>Pljačka Trećeg rajha</title>
     <year>2004</year>
     <genre>Crime, Comedy, War</genre>
@@ -708,6 +668,16 @@
     <description>Nema opisa.</description>
     <imageUrl>https://img.youtube.com/vi/yboRNnXZi6I/0.jpg</imageUrl>
     <videoId>yboRNnXZi6I</videoId>
+  </movie>
+
+  <movie>
+    <title>Peti leptir</title>
+    <year>2014</year>
+    <genre>Family, Fantasy, Adventure, Drama</genre>
+    <type>film</type>
+    <description>Aleksa, trinaestogodišnjak bez roditelja, zajedno sa svojim prijateljima iz Doma za nezbrinutu decu biva upleten u misterioznu igru sa onostranim, iza koje stoji zli mag, advokat Jovica Vuk. Lukavi starac koristi vidovitog dečaka da dopre do Zlodolaca, pripadnika tajnog reda srednjovekovnih ratnika kadrih da vidaju smrtonosne rane i tako menjaju tok istorije. Očajnički želeći da se domogne njihove tajne besmrtnosti, Jovica Vuk sa hordom svojih jezivih poslušnika kreće na mistične vitezove. Tu, na drevnim vrletima planine Tare, dogodiće se nešto što niko nije očekivao...</description>
+    <imageUrl>https://img.youtube.com/vi/33n2t1yNMVk/0.jpg</imageUrl>
+    <videoId>33n2t1yNMVk</videoId>
   </movie>
 
   <movie>
@@ -721,16 +691,6 @@
   </movie>
 
   <movie>
-    <title>Lokalni vampir</title>
-    <year>2011</year>
-    <genre>Comedy</genre>
-    <type>film</type>
-    <description>Majka lažno prijavljuje sinovljevu smrt kako bi ga spasila od kockarskih dugova, a sin se krije i noću izlazi kao vampir u nameri da se osveti protivnicima, udvaračima svoje „udovice” i svoje majke… Pojava vampira privlači turiste i biznismene, menjajući tako uspavanu atmosferu malog mesta na obali jezera.</description>
-    <imageUrl>https://img.youtube.com/vi/tMk9dBHV8zs/0.jpg</imageUrl>
-    <videoId>tMk9dBHV8zs</videoId>
-  </movie>
-
-  <movie>
     <title>Šta radiš večeras?</title>
     <year>1988</year>
     <genre>Drama</genre>
@@ -738,6 +698,16 @@
     <description>Nema opisa.</description>
     <imageUrl>https://img.youtube.com/vi/2JPXoQjJyXs/0.jpg</imageUrl>
     <videoId>2JPXoQjJyXs</videoId>
+  </movie>
+
+  <movie>
+    <title>Lokalni vampir</title>
+    <year>2011</year>
+    <genre>Comedy</genre>
+    <type>film</type>
+    <description>Majka lažno prijavljuje sinovljevu smrt kako bi ga spasila od kockarskih dugova, a sin se krije i noću izlazi kao vampir u nameri da se osveti protivnicima, udvaračima svoje „udovice” i svoje majke… Pojava vampira privlači turiste i biznismene, menjajući tako uspavanu atmosferu malog mesta na obali jezera.</description>
+    <imageUrl>https://img.youtube.com/vi/tMk9dBHV8zs/0.jpg</imageUrl>
+    <videoId>tMk9dBHV8zs</videoId>
   </movie>
 
   <movie>
@@ -841,16 +811,6 @@
   </movie>
 
   <movie>
-    <title>Pukovnikovica</title>
-    <year>1972</year>
-    <genre>History, Drama, War</genre>
-    <type>film</type>
-    <description>Pred kraj Prvog svetskog rata, austrougarskom pukovniku desetkovanog puka smeštenog na napuštenom salašu, koji uzaludno pokušava da uspostavi vezu sa pretpostavljenima, stiže neočekivana vest da mu u posetu dolazi supruga. Umesto toliko željenog sastanka sa mužem, pukovnikovica se susreće sa neslućenim prizorima raspadanja i propasti Austrougarske monarhije, čiji duh i stanje kao da sažimaju u sebi dvojica njenih pratilaca, vojnika njenog muža.</description>
-    <imageUrl>https://img.youtube.com/vi/g2W3zp8L6Tk/0.jpg</imageUrl>
-    <videoId>g2W3zp8L6Tk</videoId>
-  </movie>
-
-  <movie>
     <title>Tango argentino</title>
     <year>1969</year>
     <genre>Documentary</genre>
@@ -858,6 +818,16 @@
     <description>Nema opisa.</description>
     <imageUrl>https://img.youtube.com/vi/S0o7bAmffj8/0.jpg</imageUrl>
     <videoId>S0o7bAmffj8</videoId>
+  </movie>
+
+  <movie>
+    <title>Pukovnikovica</title>
+    <year>1972</year>
+    <genre>History, Drama, War</genre>
+    <type>film</type>
+    <description>Pred kraj Prvog svetskog rata, austrougarskom pukovniku desetkovanog puka smeštenog na napuštenom salašu, koji uzaludno pokušava da uspostavi vezu sa pretpostavljenima, stiže neočekivana vest da mu u posetu dolazi supruga. Umesto toliko željenog sastanka sa mužem, pukovnikovica se susreće sa neslućenim prizorima raspadanja i propasti Austrougarske monarhije, čiji duh i stanje kao da sažimaju u sebi dvojica njenih pratilaca, vojnika njenog muža.</description>
+    <imageUrl>https://img.youtube.com/vi/g2W3zp8L6Tk/0.jpg</imageUrl>
+    <videoId>g2W3zp8L6Tk</videoId>
   </movie>
 
   <movie>
@@ -901,13 +871,13 @@
   </movie>
 
   <movie>
-    <title>Tuđa Amerika</title>
-    <year>1995</year>
-    <genre>Drama</genre>
+    <title>Usekovanje</title>
+    <year>2023</year>
+    <genre>Drama, Comedy</genre>
     <type>film</type>
-    <description>Nema opisa.</description>
-    <imageUrl>https://img.youtube.com/vi/M2mtjPZ9ZuA/0.jpg</imageUrl>
-    <videoId>M2mtjPZ9ZuA</videoId>
+    <description>„Usekovanje“ predstavlja portret jedne porodice, i njene crne ovce i najmlađeg člana: Jovana. Sve ih pratimo u jednom danu, u jednom stanu, za vreme slave Usekovanje glave Svetog Jovana Krstitelja, gde roditelji kriju od Jovana i gostiju da se razvode. Postepenim zahuktavanjem, kroz slavsku atmosferu i alkohol, kao i pojavu nenajavljenog gosta, dolazi do otkrivanja tih, ali i drugih porodičnih tajni i sukoba.</description>
+    <imageUrl>https://img.youtube.com/vi/ASSkYul7VDY/0.jpg</imageUrl>
+    <videoId>ASSkYul7VDY</videoId>
   </movie>
 
   <movie>
@@ -931,6 +901,16 @@
   </movie>
 
   <movie>
+    <title>Tuđa Amerika</title>
+    <year>1995</year>
+    <genre>Drama</genre>
+    <type>film</type>
+    <description>Nema opisa.</description>
+    <imageUrl>https://img.youtube.com/vi/M2mtjPZ9ZuA/0.jpg</imageUrl>
+    <videoId>M2mtjPZ9ZuA</videoId>
+  </movie>
+
+  <movie>
     <title>Nebesa pod Triglavom</title>
     <year>2024</year>
     <genre>Drama</genre>
@@ -938,16 +918,6 @@
     <description>Nema opisa.</description>
     <imageUrl>https://img.youtube.com/vi/Xh6rUP-Lhkc/0.jpg</imageUrl>
     <videoId>Xh6rUP-Lhkc</videoId>
-  </movie>
-
-  <movie>
-    <title>Usekovanje</title>
-    <year>2023</year>
-    <genre>Drama, Comedy</genre>
-    <type>film</type>
-    <description>„Usekovanje“ predstavlja portret jedne porodice, i njene crne ovce i najmlađeg člana: Jovana. Sve ih pratimo u jednom danu, u jednom stanu, za vreme slave Usekovanje glave Svetog Jovana Krstitelja, gde roditelji kriju od Jovana i gostiju da se razvode. Postepenim zahuktavanjem, kroz slavsku atmosferu i alkohol, kao i pojavu nenajavljenog gosta, dolazi do otkrivanja tih, ali i drugih porodičnih tajni i sukoba.</description>
-    <imageUrl>https://img.youtube.com/vi/ASSkYul7VDY/0.jpg</imageUrl>
-    <videoId>ASSkYul7VDY</videoId>
   </movie>
 
   <movie>
@@ -981,6 +951,16 @@
   </movie>
 
   <movie>
+    <title>Ime: Dobrica, prezime: nepoznato</title>
+    <year>2016</year>
+    <genre>Comedy</genre>
+    <type>film</type>
+    <description>Nema opisa.</description>
+    <imageUrl>https://img.youtube.com/vi/6OSKsVDUymA/0.jpg</imageUrl>
+    <videoId>6OSKsVDUymA</videoId>
+  </movie>
+
+  <movie>
     <title>Dnevnik mašinovođe</title>
     <year>2016</year>
     <genre>Comedy, Drama</genre>
@@ -1008,16 +988,6 @@
     <description>Nema opisa.</description>
     <imageUrl>https://img.youtube.com/vi/nFNtcDeALJ8/0.jpg</imageUrl>
     <videoId>nFNtcDeALJ8</videoId>
-  </movie>
-
-  <movie>
-    <title>Ime: Dobrica, prezime: nepoznato</title>
-    <year>2016</year>
-    <genre>Comedy</genre>
-    <type>film</type>
-    <description>Nema opisa.</description>
-    <imageUrl>https://img.youtube.com/vi/6OSKsVDUymA/0.jpg</imageUrl>
-    <videoId>6OSKsVDUymA</videoId>
   </movie>
 
   <movie>
@@ -1121,16 +1091,6 @@
   </movie>
 
   <movie>
-    <title>Tren</title>
-    <year>2017</year>
-    <genre>Nepoznato</genre>
-    <type>film</type>
-    <description>Nema opisa.</description>
-    <imageUrl>https://img.youtube.com/vi/X-oOEd6yhEc/0.jpg</imageUrl>
-    <videoId>X-oOEd6yhEc</videoId>
-  </movie>
-
-  <movie>
     <title>Špadijer-jedan život</title>
     <year>1986</year>
     <genre>Drama</genre>
@@ -1138,6 +1098,16 @@
     <description>Nema opisa.</description>
     <imageUrl>https://img.youtube.com/vi/hDurcOQtHVI/0.jpg</imageUrl>
     <videoId>hDurcOQtHVI</videoId>
+  </movie>
+
+  <movie>
+    <title>Tren</title>
+    <year>2017</year>
+    <genre>Nepoznato</genre>
+    <type>film</type>
+    <description>Nema opisa.</description>
+    <imageUrl>https://img.youtube.com/vi/X-oOEd6yhEc/0.jpg</imageUrl>
+    <videoId>X-oOEd6yhEc</videoId>
   </movie>
 
   <movie>
@@ -1191,16 +1161,6 @@
   </movie>
 
   <movie>
-    <title>Nije lako sa muskarcima</title>
-    <year>Nedostupno</year>
-    <genre>Domaći film</genre>
-    <type>film</type>
-    <description>Nema opisa.</description>
-    <imageUrl>https://img.youtube.com/vi/BS9wnjpmgGg/0.jpg</imageUrl>
-    <videoId>BS9wnjpmgGg</videoId>
-  </movie>
-
-  <movie>
     <title>Buđenje iz mrtvih</title>
     <year>2005</year>
     <genre>Drama</genre>
@@ -1208,6 +1168,16 @@
     <description>Priča filma događa se na samom početku bombardovanja, krajem marta 1999. godine, u Beogradu i u malom gradu u unutrašnjosti Srbije. Četrdesetogodišnji Miki, neostvareni pisac, razočarani docent na Katedri za umetnost, obeshrabreni demokrata i otpušteni kolumnista tiražnih dnevnih novina, izlazi iz svog groba i ulazi u vlastiti život. Obilazi svoju malu porodicu u Beogradu, starog i na smrt bolesnog oca u malom gradu u kome je rođen, prijatelje, kao i ljubav iz mladosti i kroz kontakte i priču sa njima oslobađa njih njihovih, a sebe svojih iluzija.  Ono što nije uspio godinama 'za života', pokušava obaviti 'za smrti' u samo 48 sati, a da na neki način 'post mortem' spasi obraz vlastite sredine i plemena... Prema rečima reditelja Buđenje iz mrtvih može biti i autobiografski film, ali ne samo jednog čoveka, već svih nas, jer obrađuje propuštene godine, uprljane sudbine, ne samo pojedinaca, već i naroda u celini.</description>
     <imageUrl>https://img.youtube.com/vi/2lqLID01juk/0.jpg</imageUrl>
     <videoId>2lqLID01juk</videoId>
+  </movie>
+
+  <movie>
+    <title>Nije lako sa muskarcima</title>
+    <year>Nedostupno</year>
+    <genre>Domaći film</genre>
+    <type>film</type>
+    <description>Nema opisa.</description>
+    <imageUrl>https://img.youtube.com/vi/BS9wnjpmgGg/0.jpg</imageUrl>
+    <videoId>BS9wnjpmgGg</videoId>
   </movie>
 
   <movie>
@@ -1241,16 +1211,6 @@
   </movie>
 
   <movie>
-    <title>Stela</title>
-    <year>1990</year>
-    <genre>Drama, Romance</genre>
-    <type>film</type>
-    <description>Nema opisa.</description>
-    <imageUrl>https://img.youtube.com/vi/L6qtHCp5f2U/0.jpg</imageUrl>
-    <videoId>L6qtHCp5f2U</videoId>
-  </movie>
-
-  <movie>
     <title>Sekula i njegove žene</title>
     <year>1986</year>
     <genre>Comedy</genre>
@@ -1261,13 +1221,23 @@
   </movie>
 
   <movie>
-    <title>Sokol ga nije volio</title>
-    <year>1988</year>
-    <genre>Drama, War</genre>
+    <title>Stela</title>
+    <year>1990</year>
+    <genre>Drama, Romance</genre>
     <type>film</type>
-    <description>U vrieme Drugog svetskog rata tvrdokorni slavonski seoski gazda Šima skriva svog sina Benoša na tavanu, kako bi izbegao njegov odlazak u vojsku bilo koje od zaraćenih strana. Za Benoša je to velika trauma jer ostaje odvojen od voljene devojke folksdojčerke, no Šima je neumoljiv. Kako vreme odmiče, a rat se bliži završnoj kulminaciji, Benoša je sve teže sakriti</description>
-    <imageUrl>https://img.youtube.com/vi/LkxuJsPEzLE/0.jpg</imageUrl>
-    <videoId>LkxuJsPEzLE</videoId>
+    <description>Nema opisa.</description>
+    <imageUrl>https://img.youtube.com/vi/L6qtHCp5f2U/0.jpg</imageUrl>
+    <videoId>L6qtHCp5f2U</videoId>
+  </movie>
+
+  <movie>
+    <title>Neprijatelj</title>
+    <year>1965</year>
+    <genre>Drama</genre>
+    <type>film</type>
+    <description>Grafički radnik Slobodan Antić ima dvojnika koji mahinacijama i nepoštenjem uspeva da postane ono što Antić ne može. U pokušaju da se obračuna sa svojim dvojnikom, Antić doživljava poraz.</description>
+    <imageUrl>https://img.youtube.com/vi/oR9EF3MGL_U/0.jpg</imageUrl>
+    <videoId>oR9EF3MGL_U</videoId>
   </movie>
 
   <movie>
@@ -1278,6 +1248,16 @@
     <description>Nema opisa.</description>
     <imageUrl>https://img.youtube.com/vi/yGoCP3cNWEs/0.jpg</imageUrl>
     <videoId>yGoCP3cNWEs</videoId>
+  </movie>
+
+  <movie>
+    <title>Sokol ga nije volio</title>
+    <year>1988</year>
+    <genre>Drama, War</genre>
+    <type>film</type>
+    <description>U vrieme Drugog svetskog rata tvrdokorni slavonski seoski gazda Šima skriva svog sina Benoša na tavanu, kako bi izbegao njegov odlazak u vojsku bilo koje od zaraćenih strana. Za Benoša je to velika trauma jer ostaje odvojen od voljene devojke folksdojčerke, no Šima je neumoljiv. Kako vreme odmiče, a rat se bliži završnoj kulminaciji, Benoša je sve teže sakriti</description>
+    <imageUrl>https://img.youtube.com/vi/LkxuJsPEzLE/0.jpg</imageUrl>
+    <videoId>LkxuJsPEzLE</videoId>
   </movie>
 
   <movie>
@@ -1308,16 +1288,6 @@
     <description>Nema opisa.</description>
     <imageUrl>https://img.youtube.com/vi/i781tiprGEI/0.jpg</imageUrl>
     <videoId>i781tiprGEI</videoId>
-  </movie>
-
-  <movie>
-    <title>Neprijatelj</title>
-    <year>1965</year>
-    <genre>Drama</genre>
-    <type>film</type>
-    <description>Grafički radnik Slobodan Antić ima dvojnika koji mahinacijama i nepoštenjem uspeva da postane ono što Antić ne može. U pokušaju da se obračuna sa svojim dvojnikom, Antić doživljava poraz.</description>
-    <imageUrl>https://img.youtube.com/vi/oR9EF3MGL_U/0.jpg</imageUrl>
-    <videoId>oR9EF3MGL_U</videoId>
   </movie>
 
   <movie>
@@ -1461,6 +1431,16 @@
   </movie>
 
   <movie>
+    <title>Kraljevski voz</title>
+    <year>1981</year>
+    <genre>War</genre>
+    <type>film</type>
+    <description>Kraljevski voz je jugoslovenski film iz 1981. godine. Režirao ga je Aleksandar Đorđević, a scenario je pisao Mihajlo Sekulić.  Avgusta ratne 1941. godine, mašinovođa sa torbom u kojoj su dokumenta Vrhovnog štaba kreće vozom za Kraljevo, a Nemci i policija preduzimaju sve da bi ga uhvatili. U vagonu u kojem se krije, mašinovođa otkriva odbeglu Jevrejku. Stanica u Kraljevu je blokirana, a u vozu je najbolji nemački agent. Ne uspostavivši kontakt, na peronu se obračunava sa agentom i za njim nastaje potera. Uspeva da se sakrije i jedan od radnika ga dovodi u vezu sa drugovima kojima preda torbu. Pri pokušaju da se priključi odredu partizana, on gine a manevarka sa Jevrejkom odlazi u slobodu.  Voz je nazvan kraljevski po odredištu - putovao je za Kraljevo.</description>
+    <imageUrl>https://img.youtube.com/vi/UbxMALwupPI/0.jpg</imageUrl>
+    <videoId>UbxMALwupPI</videoId>
+  </movie>
+
+  <movie>
     <title>Crna Marija</title>
     <year>1986</year>
     <genre>Drama</genre>
@@ -1511,16 +1491,6 @@
   </movie>
 
   <movie>
-    <title>Kraljevski voz</title>
-    <year>1981</year>
-    <genre>War</genre>
-    <type>film</type>
-    <description>Kraljevski voz je jugoslovenski film iz 1981. godine. Režirao ga je Aleksandar Đorđević, a scenario je pisao Mihajlo Sekulić.  Avgusta ratne 1941. godine, mašinovođa sa torbom u kojoj su dokumenta Vrhovnog štaba kreće vozom za Kraljevo, a Nemci i policija preduzimaju sve da bi ga uhvatili. U vagonu u kojem se krije, mašinovođa otkriva odbeglu Jevrejku. Stanica u Kraljevu je blokirana, a u vozu je najbolji nemački agent. Ne uspostavivši kontakt, na peronu se obračunava sa agentom i za njim nastaje potera. Uspeva da se sakrije i jedan od radnika ga dovodi u vezu sa drugovima kojima preda torbu. Pri pokušaju da se priključi odredu partizana, on gine a manevarka sa Jevrejkom odlazi u slobodu.  Voz je nazvan kraljevski po odredištu - putovao je za Kraljevo.</description>
-    <imageUrl>https://img.youtube.com/vi/UbxMALwupPI/0.jpg</imageUrl>
-    <videoId>UbxMALwupPI</videoId>
-  </movie>
-
-  <movie>
     <title>Halo taksi</title>
     <year>1983</year>
     <genre>Crime, Thriller</genre>
@@ -1561,16 +1531,6 @@
   </movie>
 
   <movie>
-    <title>Od zlata jabuka</title>
-    <year>1986</year>
-    <genre>Drama</genre>
-    <type>film</type>
-    <description>Nema opisa.</description>
-    <imageUrl>https://img.youtube.com/vi/4oCLP7bPBws/0.jpg</imageUrl>
-    <videoId>4oCLP7bPBws</videoId>
-  </movie>
-
-  <movie>
     <title>Maršal</title>
     <year>1999</year>
     <genre>Comedy, Drama, Mystery, Fantasy</genre>
@@ -1578,6 +1538,16 @@
     <description>Stipan je policajac koji dolazi na malo Jadransko ostrvo na Hrvatskom primorju da bi istražio prijavljene čudne fenomene koji su zaplašili celokupno stanovništvo. Na početku, niko ne želi da sarađuje sa njim, ali on konačno nalazi da je ostrvo navodno poseo duh Josipa Broza Tita. Za Luku, gradonačelnika, ovo je prilika da celo ostrvo pretvori u temtski zabavni park posvećen Titu. Titovi ratni veterani, sa druge strane, ne veruju u duhove; za njih, prilika je zaista Tito, koji se vratio da ih vodi u novu revoluciju koja će obnoviti komunizam.</description>
     <imageUrl>https://img.youtube.com/vi/2SlQNL9s0TM/0.jpg</imageUrl>
     <videoId>2SlQNL9s0TM</videoId>
+  </movie>
+
+  <movie>
+    <title>Od zlata jabuka</title>
+    <year>1986</year>
+    <genre>Drama</genre>
+    <type>film</type>
+    <description>Nema opisa.</description>
+    <imageUrl>https://img.youtube.com/vi/4oCLP7bPBws/0.jpg</imageUrl>
+    <videoId>4oCLP7bPBws</videoId>
   </movie>
 
   <movie>
@@ -1761,6 +1731,16 @@
   </movie>
 
   <movie>
+    <title>Hitna pomoć</title>
+    <year>1990</year>
+    <genre>Action, Thriller, Comedy</genre>
+    <type>film</type>
+    <description>Nema opisa.</description>
+    <imageUrl>https://img.youtube.com/vi/ld6e2cduoC8/0.jpg</imageUrl>
+    <videoId>ld6e2cduoC8</videoId>
+  </movie>
+
+  <movie>
     <title>Amanet</title>
     <year>2022</year>
     <genre>Drama</genre>
@@ -1861,16 +1841,6 @@
   </movie>
 
   <movie>
-    <title>204</title>
-    <year>2010</year>
-    <genre>Drama</genre>
-    <type>film</type>
-    <description>Nema opisa.</description>
-    <imageUrl>https://img.youtube.com/vi/QDVoImHtvxE/0.jpg</imageUrl>
-    <videoId>QDVoImHtvxE</videoId>
-  </movie>
-
-  <movie>
     <title>Da nije ljubavi, ne bi svita bilo</title>
     <year>2004</year>
     <genre>Drama</genre>
@@ -1881,13 +1851,13 @@
   </movie>
 
   <movie>
-    <title>Hitna pomoć</title>
-    <year>1990</year>
-    <genre>Action, Thriller, Comedy</genre>
+    <title>204</title>
+    <year>2010</year>
+    <genre>Drama</genre>
     <type>film</type>
     <description>Nema opisa.</description>
-    <imageUrl>https://img.youtube.com/vi/ld6e2cduoC8/0.jpg</imageUrl>
-    <videoId>ld6e2cduoC8</videoId>
+    <imageUrl>https://img.youtube.com/vi/QDVoImHtvxE/0.jpg</imageUrl>
+    <videoId>QDVoImHtvxE</videoId>
   </movie>
 
   <movie>
@@ -1898,6 +1868,16 @@
     <description>Film u režiji Ljubiše Samardžića prati disfunkcionalne stanare oronulog novobeogradskog nebodera. Radnja istražuje temu suživota i raspada bivše Jugoslavije kroz prizmu porodice u mešanom braku i sukobe u zgradi, nudeći snažnu poruku o nadi i očuvanju ljudskosti.</description>
     <imageUrl>https://img.youtube.com/vi/Vu6V7ed9F6w/0.jpg</imageUrl>
     <videoId>Vu6V7ed9F6w</videoId>
+  </movie>
+
+  <movie>
+    <title>Trideset konja</title>
+    <year>1988</year>
+    <genre>TV Movie, Drama</genre>
+    <type>film</type>
+    <description>Nema opisa.</description>
+    <imageUrl>https://img.youtube.com/vi/D7TAoWLkkPI/0.jpg</imageUrl>
+    <videoId>D7TAoWLkkPI</videoId>
   </movie>
 
   <movie>
@@ -1918,16 +1898,6 @@
     <description>U Savamali živi osamnaestogodišnji mladić, u ozloglašenom kraju Beograda. U uzburkanom ambijentu Savamale sukobljavaju se različite strasti, a naslućuje se da su krvavi štrajkovi uvod u glavnu borbu. Mladić pokušava da izađe iz sirotinjskog života u bolje društvo. Zaljubljuje se i crta stripove, a Savamala mu nudi bedu svakodnevice, svet kriminalaca, kockara, anarhista, pevaljki, propalih pesnika.</description>
     <imageUrl>https://img.youtube.com/vi/MI97rPp4p0o/0.jpg</imageUrl>
     <videoId>MI97rPp4p0o</videoId>
-  </movie>
-
-  <movie>
-    <title>Trideset konja</title>
-    <year>1988</year>
-    <genre>TV Movie, Drama</genre>
-    <type>film</type>
-    <description>Nema opisa.</description>
-    <imageUrl>https://img.youtube.com/vi/D7TAoWLkkPI/0.jpg</imageUrl>
-    <videoId>D7TAoWLkkPI</videoId>
   </movie>
 
   <movie>
@@ -2051,16 +2021,6 @@
   </movie>
 
   <movie>
-    <title>Isprani CELA filmovi</title>
-    <year>1993</year>
-    <genre>Domaći film</genre>
-    <type>film</type>
-    <description>Nema opisa.</description>
-    <imageUrl>https://img.youtube.com/vi/_pHg5ZEGPv0/0.jpg</imageUrl>
-    <videoId>_pHg5ZEGPv0</videoId>
-  </movie>
-
-  <movie>
     <title>Burqa City</title>
     <year>2019</year>
     <genre>Comedy</genre>
@@ -2068,6 +2028,16 @@
     <description>Nema opisa.</description>
     <imageUrl>https://img.youtube.com/vi/nxGNuQTjSL4/0.jpg</imageUrl>
     <videoId>nxGNuQTjSL4</videoId>
+  </movie>
+
+  <movie>
+    <title>Isprani CELA filmovi</title>
+    <year>1993</year>
+    <genre>Domaći film</genre>
+    <type>film</type>
+    <description>Nema opisa.</description>
+    <imageUrl>https://img.youtube.com/vi/_pHg5ZEGPv0/0.jpg</imageUrl>
+    <videoId>_pHg5ZEGPv0</videoId>
   </movie>
 
   <movie>
@@ -2331,16 +2301,6 @@
   </movie>
 
   <movie>
-    <title>Metastaze</title>
-    <year>2009</year>
-    <genre>Crime, Drama, Comedy</genre>
-    <type>film</type>
-    <description>Film „Metastaze“ oslikava živote mlade generacije koja je odrastala tokom građanskog rata u bivšoj Jugoslaviji i narednih posleratnih godina. Istražuje njihove napore da se prilagode novim pravilima nemilosrdnog kapitalizma. Priča prati četiri prijatelja, a počinje kad se jedan od njih, bivši narkoman, vrati kući nakon tri godine provedene u centru za rehabilitaciju. Život u oronulom kriminalnom komšiluku sa starim prijateljima ponovo ga vraća na put propasti.</description>
-    <imageUrl>https://img.youtube.com/vi/jymdpuNA4yE/0.jpg</imageUrl>
-    <videoId>jymdpuNA4yE</videoId>
-  </movie>
-
-  <movie>
     <title>Mahovina na asfaltu</title>
     <year>1983</year>
     <genre>Family</genre>
@@ -2348,6 +2308,16 @@
     <description>Dečak - pesnik, učenik - pešak, živi naizgled u romantičnoj sredini planinskog sela. Drugovi su mu mali pas, beli zec, sneg i krošnje drveća, točak vodenice.  U tom ambijentu nastaju i njegovi prvi stihovi. Iznenada, sve se menja. Potrebno je tom malom čoveku mnogo snage kako bi pobedio nesporazume sa novom sredinom, sa ritmom velikog rada u koji je prešao da živi. Ipak prave vrednosti se uvek iskažu, pa tako i dečak nalazi svoje mesto pod suncem. A i roditelji ponešto nauče od dece...</description>
     <imageUrl>https://img.youtube.com/vi/K6qLHDIPkUg/0.jpg</imageUrl>
     <videoId>K6qLHDIPkUg</videoId>
+  </movie>
+
+  <movie>
+    <title>Metastaze</title>
+    <year>2009</year>
+    <genre>Crime, Drama, Comedy</genre>
+    <type>film</type>
+    <description>Film „Metastaze“ oslikava živote mlade generacije koja je odrastala tokom građanskog rata u bivšoj Jugoslaviji i narednih posleratnih godina. Istražuje njihove napore da se prilagode novim pravilima nemilosrdnog kapitalizma. Priča prati četiri prijatelja, a počinje kad se jedan od njih, bivši narkoman, vrati kući nakon tri godine provedene u centru za rehabilitaciju. Život u oronulom kriminalnom komšiluku sa starim prijateljima ponovo ga vraća na put propasti.</description>
+    <imageUrl>https://img.youtube.com/vi/jymdpuNA4yE/0.jpg</imageUrl>
+    <videoId>jymdpuNA4yE</videoId>
   </movie>
 
   <movie>
@@ -2371,16 +2341,6 @@
   </movie>
 
   <movie>
-    <title>Nataša</title>
-    <year>2001</year>
-    <genre>Drama</genre>
-    <type>film</type>
-    <description>Nataša, sedamnaestogodišnja devojka je glavni lik ovog filma. Glavna junakinja Nataša je svojeglava, izuzetno hrabra i inteligentno planira svaki naredni korak. Radnja filma dešava se 2000. godine, u poznatom periodu kada su se odvijali neprijatni i neminovni događaji. Njen otac, policijski inspektor, je ubijen u nerazjašnjenom atentatu. U korumpiranom sistemu, godinu dana kasnije, Nataša, po svaku cenu spremna da sazna istinu, kreće u bezglavu dečju osvetu, gonjena svojim emotivnim haosom u vrtlogu vremena u kojem se sve vrednosti ruše. Polako njena dečja igrarija prerasta u okrutan i avanturistički život. Ne znajući na koju stranu da se opredeli, u dilemi između ljubavi prema Marku, oženjenom prodavcu iz knjižare, i neplanirane zaštite koju joj nudi Markov drug Kiza, okoreli kriminalac, ona sve više tone.</description>
-    <imageUrl>https://img.youtube.com/vi/M10eeWoXEN4/0.jpg</imageUrl>
-    <videoId>M10eeWoXEN4</videoId>
-  </movie>
-
-  <movie>
     <title>MASMEDIOLOGIJA NA BALKANU Масмедиологија на Балкану # #gledajodkuce #ceo #</title>
     <year>Nedostupno</year>
     <genre>Domaći film</genre>
@@ -2388,6 +2348,16 @@
     <description>Nema opisa.</description>
     <imageUrl>https://img.youtube.com/vi/fREywZMljUk/0.jpg</imageUrl>
     <videoId>fREywZMljUk</videoId>
+  </movie>
+
+  <movie>
+    <title>Nataša</title>
+    <year>2001</year>
+    <genre>Drama</genre>
+    <type>film</type>
+    <description>Nataša, sedamnaestogodišnja devojka je glavni lik ovog filma. Glavna junakinja Nataša je svojeglava, izuzetno hrabra i inteligentno planira svaki naredni korak. Radnja filma dešava se 2000. godine, u poznatom periodu kada su se odvijali neprijatni i neminovni događaji. Njen otac, policijski inspektor, je ubijen u nerazjašnjenom atentatu. U korumpiranom sistemu, godinu dana kasnije, Nataša, po svaku cenu spremna da sazna istinu, kreće u bezglavu dečju osvetu, gonjena svojim emotivnim haosom u vrtlogu vremena u kojem se sve vrednosti ruše. Polako njena dečja igrarija prerasta u okrutan i avanturistički život. Ne znajući na koju stranu da se opredeli, u dilemi između ljubavi prema Marku, oženjenom prodavcu iz knjižare, i neplanirane zaštite koju joj nudi Markov drug Kiza, okoreli kriminalac, ona sve više tone.</description>
+    <imageUrl>https://img.youtube.com/vi/M10eeWoXEN4/0.jpg</imageUrl>
+    <videoId>M10eeWoXEN4</videoId>
   </movie>
 
   <movie>
@@ -2411,16 +2381,6 @@
   </movie>
 
   <movie>
-    <title>Pismo iz 1920.</title>
-    <year>1995</year>
-    <genre>TV Movie, Drama</genre>
-    <type>film</type>
-    <description>Nema opisa.</description>
-    <imageUrl>https://img.youtube.com/vi/cjzPtvcqgck/0.jpg</imageUrl>
-    <videoId>cjzPtvcqgck</videoId>
-  </movie>
-
-  <movie>
     <title>Radovan III predstava CELA</title>
     <year>Nedostupno</year>
     <genre>Domaći film</genre>
@@ -2428,6 +2388,16 @@
     <description>Nema opisa.</description>
     <imageUrl>https://img.youtube.com/vi/doVZOBrmfVY/0.jpg</imageUrl>
     <videoId>doVZOBrmfVY</videoId>
+  </movie>
+
+  <movie>
+    <title>Pismo iz 1920.</title>
+    <year>1995</year>
+    <genre>TV Movie, Drama</genre>
+    <type>film</type>
+    <description>Nema opisa.</description>
+    <imageUrl>https://img.youtube.com/vi/cjzPtvcqgck/0.jpg</imageUrl>
+    <videoId>cjzPtvcqgck</videoId>
   </movie>
 
   <movie>
@@ -2501,16 +2471,6 @@
   </movie>
 
   <movie>
-    <title>Zikina dinastija 6 Sta se zgodi kad se ljubav rodi ceo</title>
-    <year>Nedostupno</year>
-    <genre>Domaći film</genre>
-    <type>film</type>
-    <description>Nema opisa.</description>
-    <imageUrl>https://img.youtube.com/vi/LqPPUC56oUs/0.jpg</imageUrl>
-    <videoId>LqPPUC56oUs</videoId>
-  </movie>
-
-  <movie>
     <title>Subotom uveče</title>
     <year>1957</year>
     <genre>Drama, Romance</genre>
@@ -2518,6 +2478,16 @@
     <description>Nema opisa.</description>
     <imageUrl>https://img.youtube.com/vi/F9WmnICwrpQ/0.jpg</imageUrl>
     <videoId>F9WmnICwrpQ</videoId>
+  </movie>
+
+  <movie>
+    <title>Zikina dinastija 6 Sta se zgodi kad se ljubav rodi ceo</title>
+    <year>Nedostupno</year>
+    <genre>Domaći film</genre>
+    <type>film</type>
+    <description>Nema opisa.</description>
+    <imageUrl>https://img.youtube.com/vi/LqPPUC56oUs/0.jpg</imageUrl>
+    <videoId>LqPPUC56oUs</videoId>
   </movie>
 
   <movie>
@@ -2551,16 +2521,6 @@
   </movie>
 
   <movie>
-    <title>Nije lako s muškarcima</title>
-    <year>1985</year>
-    <genre>Comedy, Romance</genre>
-    <type>film</type>
-    <description>Radnja prati Gordanu (glumi je Milena Dravić), razvedenu majku koja sama odgaja četiri ćerke. Umesto mirnog odmora, njen planirani letnji raspored pretvara se u pravu avanturu i urnebesne porodične peripetije kada na more povede i svog bivšeg muža i udvarače njenih ćerki.</description>
-    <imageUrl>https://img.youtube.com/vi/tti_ErSUDNY/0.jpg</imageUrl>
-    <videoId>tti_ErSUDNY</videoId>
-  </movie>
-
-  <movie>
     <title>Vučari Gornje i Donje Polače</title>
     <year>1978</year>
     <genre>Drama, TV Movie</genre>
@@ -2571,6 +2531,16 @@
   </movie>
 
   <movie>
+    <title>Nije lako s muškarcima</title>
+    <year>1985</year>
+    <genre>Comedy, Romance</genre>
+    <type>film</type>
+    <description>Radnja prati Gordanu (glumi je Milena Dravić), razvedenu majku koja sama odgaja četiri ćerke. Umesto mirnog odmora, njen planirani letnji raspored pretvara se u pravu avanturu i urnebesne porodične peripetije kada na more povede i svog bivšeg muža i udvarače njenih ćerki.</description>
+    <imageUrl>https://img.youtube.com/vi/tti_ErSUDNY/0.jpg</imageUrl>
+    <videoId>tti_ErSUDNY</videoId>
+  </movie>
+
+  <movie>
     <title>Jesen Samuraja</title>
     <year>2016</year>
     <genre>Action, Comedy, Drama</genre>
@@ -2578,6 +2548,16 @@
     <description>Glavni junak, Vladica (Petar Strugar) je profesionalni karatista, šarmantni bonvivan koji je nekada bio veliki talenat, ali nije napravio veliku karijeru zbog prevelike sklonosti ka provodu i noćnom životu. Po okončanju karijere vraća se u rodni grad i zaljubljuje se u Snežanu (Hristina Popović) i vezuje za nju i njenog malog sina Vukašina. Vladica želi da se brine o njima, ali shvata da ne ume da radi ništa osim karatea. Njegova potraga za poslom koji bi mu omogućio da brine o porodici koju je upravo počeo da stvara, dovodi ga u niz urnebesnih komičnih situacija.</description>
     <imageUrl>https://img.youtube.com/vi/FOCwAPCHCfE/0.jpg</imageUrl>
     <videoId>FOCwAPCHCfE</videoId>
+  </movie>
+
+  <movie>
+    <title>Lajanje na zvezde</title>
+    <year>1998</year>
+    <genre>Comedy, Romance</genre>
+    <type>film</type>
+    <description>Radnja filma „Lajanje na zvezde“ odvija se u malom gradu u provinciji 1963. godine. Junaci ove duhovite priče su yčenici i nastavnici jedne provincijske gimnazije i odeljenje IV-2. Njihove dogodovštine su prepoznatljive i bliske svakom ko ima predstavu o srednjoškolskom životu, a opet su veoma lične. Glavni junak Mihailo Knežević se duhom, inteligencijom i znanjem uzdiže iznad ostalih đaka, a često i profesora. Njemu školsko znanje nije problem, njegov problem je devojka iz razreda Danica koju uporno pokušava da osvoji. Glavni suparnik mu je brat, stariji momak koji već zna da pravi pare. Tu je i njegov najbolji drug učenik koji se razmeće snagom i koga profesor fiskulture fanatično trenira za bokserskog šampiona, sve dok se sa meča u prestonici ne vrati modar i podvijenog repa. Jedan od učenika je obavezno „zlatno dete“ za profesore, a ulizica za drugove. Najviše je onih koji oskudno znanje pokušavaju da nadoknade nizom trikova i dosetki.</description>
+    <imageUrl>https://img.youtube.com/vi/gYPqpCcAgzM/0.jpg</imageUrl>
+    <videoId>gYPqpCcAgzM</videoId>
   </movie>
 
   <movie>
@@ -2611,16 +2591,6 @@
   </movie>
 
   <movie>
-    <title>Lajanje na zvezde</title>
-    <year>1998</year>
-    <genre>Comedy, Romance</genre>
-    <type>film</type>
-    <description>Radnja filma „Lajanje na zvezde“ odvija se u malom gradu u provinciji 1963. godine. Junaci ove duhovite priče su yčenici i nastavnici jedne provincijske gimnazije i odeljenje IV-2. Njihove dogodovštine su prepoznatljive i bliske svakom ko ima predstavu o srednjoškolskom životu, a opet su veoma lične. Glavni junak Mihailo Knežević se duhom, inteligencijom i znanjem uzdiže iznad ostalih đaka, a često i profesora. Njemu školsko znanje nije problem, njegov problem je devojka iz razreda Danica koju uporno pokušava da osvoji. Glavni suparnik mu je brat, stariji momak koji već zna da pravi pare. Tu je i njegov najbolji drug učenik koji se razmeće snagom i koga profesor fiskulture fanatično trenira za bokserskog šampiona, sve dok se sa meča u prestonici ne vrati modar i podvijenog repa. Jedan od učenika je obavezno „zlatno dete“ za profesore, a ulizica za drugove. Najviše je onih koji oskudno znanje pokušavaju da nadoknade nizom trikova i dosetki.</description>
-    <imageUrl>https://img.youtube.com/vi/gYPqpCcAgzM/0.jpg</imageUrl>
-    <videoId>gYPqpCcAgzM</videoId>
-  </movie>
-
-  <movie>
     <title>Čovek u praznoj sobi</title>
     <year>1994</year>
     <genre>TV Movie, Drama</genre>
@@ -2631,16 +2601,6 @@
   </movie>
 
   <movie>
-    <title>Halimin put</title>
-    <year>2012</year>
-    <genre>Drama</genre>
-    <type>film</type>
-    <description>Nema opisa.</description>
-    <imageUrl>https://img.youtube.com/vi/NCToypGMSIU/0.jpg</imageUrl>
-    <videoId>NCToypGMSIU</videoId>
-  </movie>
-
-  <movie>
     <title>Ringeraja ceo</title>
     <year>Nedostupno</year>
     <genre>Domaći film</genre>
@@ -2648,6 +2608,16 @@
     <description>Nema opisa.</description>
     <imageUrl>https://img.youtube.com/vi/lA2d1AJH9HM/0.jpg</imageUrl>
     <videoId>lA2d1AJH9HM</videoId>
+  </movie>
+
+  <movie>
+    <title>Halimin put</title>
+    <year>2012</year>
+    <genre>Drama</genre>
+    <type>film</type>
+    <description>Nema opisa.</description>
+    <imageUrl>https://img.youtube.com/vi/NCToypGMSIU/0.jpg</imageUrl>
+    <videoId>NCToypGMSIU</videoId>
   </movie>
 
   <movie>
@@ -2688,6 +2658,16 @@
     <description>Nema opisa.</description>
     <imageUrl>https://img.youtube.com/vi/YAMPuc5VOms/0.jpg</imageUrl>
     <videoId>YAMPuc5VOms</videoId>
+  </movie>
+
+  <movie>
+    <title>Parada</title>
+    <year>1962</year>
+    <genre>Documentary</genre>
+    <type>film</type>
+    <description>Nema opisa.</description>
+    <imageUrl>https://img.youtube.com/vi/jreK6cPtpmk/0.jpg</imageUrl>
+    <videoId>jreK6cPtpmk</videoId>
   </movie>
 
   <movie>
@@ -2738,16 +2718,6 @@
     <description>Radnja filma „Lajanje na zvezde“ odvija se u malom gradu u provinciji 1963. godine. Junaci ove duhovite priče su yčenici i nastavnici jedne provincijske gimnazije i odeljenje IV-2. Njihove dogodovštine su prepoznatljive i bliske svakom ko ima predstavu o srednjoškolskom životu, a opet su veoma lične. Glavni junak Mihailo Knežević se duhom, inteligencijom i znanjem uzdiže iznad ostalih đaka, a često i profesora. Njemu školsko znanje nije problem, njegov problem je devojka iz razreda Danica koju uporno pokušava da osvoji. Glavni suparnik mu je brat, stariji momak koji već zna da pravi pare. Tu je i njegov najbolji drug učenik koji se razmeće snagom i koga profesor fiskulture fanatično trenira za bokserskog šampiona, sve dok se sa meča u prestonici ne vrati modar i podvijenog repa. Jedan od učenika je obavezno „zlatno dete“ za profesore, a ulizica za drugove. Najviše je onih koji oskudno znanje pokušavaju da nadoknade nizom trikova i dosetki.</description>
     <imageUrl>https://img.youtube.com/vi/JJXYG6U58zs/0.jpg</imageUrl>
     <videoId>JJXYG6U58zs</videoId>
-  </movie>
-
-  <movie>
-    <title>Parada</title>
-    <year>1962</year>
-    <genre>Documentary</genre>
-    <type>film</type>
-    <description>Nema opisa.</description>
-    <imageUrl>https://img.youtube.com/vi/jreK6cPtpmk/0.jpg</imageUrl>
-    <videoId>jreK6cPtpmk</videoId>
   </movie>
 
   <movie>

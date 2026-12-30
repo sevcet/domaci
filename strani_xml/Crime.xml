@@ -499,22 +499,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>King Cobra</title>
-        <year>2016</year>
-        <genre>Crime</genre>
-        <type>film</type>
-        <description>It’s 2006, YouTube is in its infancy, and internet porn is still behind a paywall. Taking the stage name Brent Corrigan, a fresh-faced, wannabe adult video performer is molded into a star by Stephen, a closeted gay porn mogul who runs the skin flick empire Cobra Video from his seemingly ordinary suburban home.</description>
-        <imageUrl>https://img.youtube.com/vi/o_MJkyraofA/0.jpg</imageUrl>
-        <videoId>o_MJkyraofA</videoId>
-        <available_subtitles>
-            <sub>en</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>Ricochet</title>
         <year>1991</year>
         <genre>Crime</genre>
@@ -560,6 +544,22 @@
             <sub>zh</sub>
         </available_subtitles>
         <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>King Cobra</title>
+        <year>2016</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>It’s 2006, YouTube is in its infancy, and internet porn is still behind a paywall. Taking the stage name Brent Corrigan, a fresh-faced, wannabe adult video performer is molded into a star by Stephen, a closeted gay porn mogul who runs the skin flick empire Cobra Video from his seemingly ordinary suburban home.</description>
+        <imageUrl>https://img.youtube.com/vi/o_MJkyraofA/0.jpg</imageUrl>
+        <videoId>o_MJkyraofA</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
             <audio>en</audio>
         </available_audio>
     </movie>
@@ -745,6 +745,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Officer Down</title>
+        <year>2013</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>When a cop's crooked past comes back to get him, can he do the right thing, or will he succumb to the threats of his dangerous connections?</description>
+        <imageUrl>https://img.youtube.com/vi/_jSaAaK89qY/0.jpg</imageUrl>
+        <videoId>_jSaAaK89qY</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>In Cold Blood</title>
         <year>1967</year>
         <genre>Crime</genre>
@@ -843,23 +892,24 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Officer Down</title>
-        <year>2013</year>
+        <title>You Should Have Killed Me</title>
+        <year>2023</year>
         <genre>Crime</genre>
         <type>film</type>
-        <description>When a cop's crooked past comes back to get him, can he do the right thing, or will he succumb to the threats of his dangerous connections?</description>
-        <imageUrl>https://img.youtube.com/vi/_jSaAaK89qY/0.jpg</imageUrl>
-        <videoId>_jSaAaK89qY</videoId>
+        <description>You Should Have Killed Me is a story of revenge, sacrifice, and ultimately justice - Or so we hope.</description>
+        <imageUrl>https://img.youtube.com/vi/R8frzEO18Fc/0.jpg</imageUrl>
+        <videoId>R8frzEO18Fc</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
-            <sub>bn</sub>
+            <sub>cs</sub>
             <sub>da</sub>
             <sub>de</sub>
             <sub>el</sub>
             <sub>en</sub>
             <sub>es</sub>
             <sub>fa</sub>
+            <sub>fi</sub>
             <sub>fil</sub>
             <sub>fr</sub>
             <sub>hi</sub>
@@ -869,21 +919,22 @@
             <sub>it</sub>
             <sub>iw</sub>
             <sub>ja</sub>
-            <sub>jv</sub>
             <sub>ko</sub>
-            <sub>ml</sub>
             <sub>ms</sub>
             <sub>nl</sub>
-            <sub>no</sub>
             <sub>pl</sub>
             <sub>pt</sub>
             <sub>ro</sub>
             <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
+            <sub>sr</sub>
             <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>ta</sub>
+            <sub>te</sub>
             <sub>th</sub>
             <sub>tr</sub>
+            <sub>uk</sub>
+            <sub>ur</sub>
             <sub>vi</sub>
             <sub>zh</sub>
         </available_subtitles>
@@ -935,57 +986,6 @@
         <available_audio>
             <audio>en</audio>
             <audio>fr</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>You Should Have Killed Me</title>
-        <year>2023</year>
-        <genre>Crime</genre>
-        <type>film</type>
-        <description>You Should Have Killed Me is a story of revenge, sacrifice, and ultimately justice - Or so we hope.</description>
-        <imageUrl>https://img.youtube.com/vi/R8frzEO18Fc/0.jpg</imageUrl>
-        <videoId>R8frzEO18Fc</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>cs</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fi</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>sr</sub>
-            <sub>sv</sub>
-            <sub>sw</sub>
-            <sub>ta</sub>
-            <sub>te</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>uk</sub>
-            <sub>ur</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -1373,6 +1373,56 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Bruce Lee Against Supermen</title>
+        <year>1975</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>"The Green Hornet" (a red spandex and cape wearing duo) is called in to assist in rescuing a kidnapped scientist.</description>
+        <imageUrl>https://img.youtube.com/vi/aSzaPzmNUG8/0.jpg</imageUrl>
+        <videoId>aSzaPzmNUG8</videoId>
+        <available_subtitles>
+            <sub>zh</sub>
+            <sub>ko</sub>
+            <sub>en</sub>
+            <sub>nl</sub>
+            <sub>el</sub>
+            <sub>it</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>cs</sub>
+            <sub>hi</sub>
+            <sub>sw</sub>
+            <sub>fil</sub>
+            <sub>id</sub>
+            <sub>da</sub>
+            <sub>fa</sub>
+            <sub>sr</sub>
+            <sub>fi</sub>
+            <sub>fr</sub>
+            <sub>de</sub>
+            <sub>te</sub>
+            <sub>vi</sub>
+            <sub>iw</sub>
+            <sub>no</sub>
+            <sub>tr</sub>
+            <sub>ja</sub>
+            <sub>bg</sub>
+            <sub>ro</sub>
+            <sub>ar</sub>
+            <sub>ru</sub>
+            <sub>pt</sub>
+            <sub>ms</sub>
+            <sub>es</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>pl</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>fr</audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Be Good Or Be Gone Losing it all to survive</title>
         <year>2024</year>
         <genre>Crime</genre>
@@ -1420,56 +1470,6 @@
             <sub>zh</sub>
         </available_subtitles>
         <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Bruce Lee Against Supermen</title>
-        <year>1975</year>
-        <genre>Crime</genre>
-        <type>film</type>
-        <description>"The Green Hornet" (a red spandex and cape wearing duo) is called in to assist in rescuing a kidnapped scientist.</description>
-        <imageUrl>https://img.youtube.com/vi/aSzaPzmNUG8/0.jpg</imageUrl>
-        <videoId>aSzaPzmNUG8</videoId>
-        <available_subtitles>
-            <sub>zh</sub>
-            <sub>ko</sub>
-            <sub>en</sub>
-            <sub>nl</sub>
-            <sub>el</sub>
-            <sub>it</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>cs</sub>
-            <sub>hi</sub>
-            <sub>sw</sub>
-            <sub>fil</sub>
-            <sub>id</sub>
-            <sub>da</sub>
-            <sub>fa</sub>
-            <sub>sr</sub>
-            <sub>fi</sub>
-            <sub>fr</sub>
-            <sub>de</sub>
-            <sub>te</sub>
-            <sub>vi</sub>
-            <sub>iw</sub>
-            <sub>no</sub>
-            <sub>tr</sub>
-            <sub>ja</sub>
-            <sub>bg</sub>
-            <sub>ro</sub>
-            <sub>ar</sub>
-            <sub>ru</sub>
-            <sub>pt</sub>
-            <sub>ms</sub>
-            <sub>es</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>pl</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>fr</audio>
             <audio>en</audio>
         </available_audio>
     </movie>
@@ -2476,6 +2476,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Man Bait</title>
+        <year>1952</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>A married bookstore owner is blackmailed after he makes a pass at his new sexy blonde clerk.</description>
+        <imageUrl>https://img.youtube.com/vi/TbPwWARdYJw/0.jpg</imageUrl>
+        <videoId>TbPwWARdYJw</videoId>
+        <available_subtitles>
+            <sub>zh</sub>
+            <sub>ko</sub>
+            <sub>en</sub>
+            <sub>nl</sub>
+            <sub>el</sub>
+            <sub>it</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>su</sub>
+            <sub>hi</sub>
+            <sub>fil</sub>
+            <sub>id</sub>
+            <sub>da</sub>
+            <sub>fa</sub>
+            <sub>de</sub>
+            <sub>fr</sub>
+            <sub>si</sub>
+            <sub>jv</sub>
+            <sub>vi</sub>
+            <sub>iw</sub>
+            <sub>no</sub>
+            <sub>bn</sub>
+            <sub>tr</sub>
+            <sub>ja</sub>
+            <sub>bg</sub>
+            <sub>ro</sub>
+            <sub>ar</sub>
+            <sub>ru</sub>
+            <sub>pt</sub>
+            <sub>ms</sub>
+            <sub>es</sub>
+            <sub>ml</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>pl</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>David Janssen - Every fortune hides a crime - The Swiss Conspiracy</title>
         <year>2025</year>
         <genre>Crime</genre>
@@ -3235,22 +3284,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Rx Murder</title>
-        <year>1958</year>
-        <genre>Crime</genre>
-        <type>film</type>
-        <description>An American doctor, Jethro Jones, comes into a quiet British seaside community and becomes entangled in a murder mystery when the town gossips inform him that all of the three wives of the town doctor, Doctor Dysert (or Doctor Deadcert as they call him) have had mysterious deaths. And now Doctor Dysert is treating his own secretary, Kitty, who he wants to make her his next wife, as she has inexplicably fallen ill.</description>
-        <imageUrl>https://img.youtube.com/vi/IZdtzqbFzgI/0.jpg</imageUrl>
-        <videoId>IZdtzqbFzgI</videoId>
-        <available_subtitles>
-            <sub>en</sub>
-            <sub>es</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>THE FATAL HOUR Full Classic Crime Film Directed by William Nigh</title>
         <year>2026</year>
         <genre>Crime</genre>
@@ -3300,101 +3333,19 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Man Bait</title>
-        <year>1952</year>
+        <title>Rx Murder</title>
+        <year>1958</year>
         <genre>Crime</genre>
         <type>film</type>
-        <description>A married bookstore owner is blackmailed after he makes a pass at his new sexy blonde clerk.</description>
-        <imageUrl>https://img.youtube.com/vi/TbPwWARdYJw/0.jpg</imageUrl>
-        <videoId>TbPwWARdYJw</videoId>
+        <description>An American doctor, Jethro Jones, comes into a quiet British seaside community and becomes entangled in a murder mystery when the town gossips inform him that all of the three wives of the town doctor, Doctor Dysert (or Doctor Deadcert as they call him) have had mysterious deaths. And now Doctor Dysert is treating his own secretary, Kitty, who he wants to make her his next wife, as she has inexplicably fallen ill.</description>
+        <imageUrl>https://img.youtube.com/vi/IZdtzqbFzgI/0.jpg</imageUrl>
+        <videoId>IZdtzqbFzgI</videoId>
         <available_subtitles>
-            <sub>zh</sub>
-            <sub>ko</sub>
             <sub>en</sub>
-            <sub>nl</sub>
-            <sub>el</sub>
-            <sub>it</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>su</sub>
-            <sub>hi</sub>
-            <sub>fil</sub>
-            <sub>id</sub>
-            <sub>da</sub>
-            <sub>fa</sub>
-            <sub>de</sub>
-            <sub>fr</sub>
-            <sub>si</sub>
-            <sub>jv</sub>
-            <sub>vi</sub>
-            <sub>iw</sub>
-            <sub>no</sub>
-            <sub>bn</sub>
-            <sub>tr</sub>
-            <sub>ja</sub>
-            <sub>bg</sub>
-            <sub>ro</sub>
-            <sub>ar</sub>
-            <sub>ru</sub>
-            <sub>pt</sub>
-            <sub>ms</sub>
             <sub>es</sub>
-            <sub>ml</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>pl</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>I Know Where Lizzie Is</title>
-        <year>2016</year>
-        <genre>Crime</genre>
-        <type>film</type>
-        <description>When 15-year-old Lizzie is kidnapped, her friendly but divorced parents Judith and Martin are devastated. The police can't find the girl but Tracy Spencer comes forward claiming she's a psychic and knows where Lizzie is. Judith is elated, but it soon becomes clear that Tracy has an agenda of her own.</description>
-        <imageUrl>https://img.youtube.com/vi/nnlcc25KC98/0.jpg</imageUrl>
-        <videoId>nnlcc25KC98</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -3446,6 +3397,55 @@
             <audio>de</audio>
             <audio>en</audio>
             <audio>it</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>I Know Where Lizzie Is</title>
+        <year>2016</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>When 15-year-old Lizzie is kidnapped, her friendly but divorced parents Judith and Martin are devastated. The police can't find the girl but Tracy Spencer comes forward claiming she's a psychic and knows where Lizzie is. Judith is elated, but it soon becomes clear that Tracy has an agenda of her own.</description>
+        <imageUrl>https://img.youtube.com/vi/nnlcc25KC98/0.jpg</imageUrl>
+        <videoId>nnlcc25KC98</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -4113,6 +4113,59 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Charlie Chan's Secret</title>
+        <year>1936</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>Allen Colby, heir to a huge fortune, is presumed drowned after an ocean liner sinks off the coast of Honolulu. Mysteriously, Colby reappears at his mansion only to be murdered soon after. When his body is discovered during a seance, everyone in attendance becomes a suspect, and it's up to Chan to find the murderer before he or she strikes again.</description>
+        <imageUrl>https://img.youtube.com/vi/GISCWdqOFwI/0.jpg</imageUrl>
+        <videoId>GISCWdqOFwI</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pa</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>ta</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>ur</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Last Hitman</title>
         <year>2004</year>
         <genre>Crime</genre>
@@ -4162,17 +4215,16 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Charlie Chan's Secret</title>
-        <year>1936</year>
+        <title>Boris Karloff - 1938 - Mr. Wong, Detective - A brilliant crime shattered by a single mistake</title>
+        <year>2026</year>
         <genre>Crime</genre>
         <type>film</type>
-        <description>Allen Colby, heir to a huge fortune, is presumed drowned after an ocean liner sinks off the coast of Honolulu. Mysteriously, Colby reappears at his mansion only to be murdered soon after. When his body is discovered during a seance, everyone in attendance becomes a suspect, and it's up to Chan to find the murderer before he or she strikes again.</description>
-        <imageUrl>https://img.youtube.com/vi/GISCWdqOFwI/0.jpg</imageUrl>
-        <videoId>GISCWdqOFwI</videoId>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/BGZC_00-AKY/0.jpg</imageUrl>
+        <videoId>BGZC_00-AKY</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
-            <sub>bn</sub>
             <sub>cs</sub>
             <sub>da</sub>
             <sub>de</sub>
@@ -4191,10 +4243,10 @@
             <sub>iw</sub>
             <sub>ja</sub>
             <sub>ko</sub>
+            <sub>live_chat</sub>
             <sub>ms</sub>
             <sub>nl</sub>
             <sub>no</sub>
-            <sub>pa</sub>
             <sub>pl</sub>
             <sub>pt</sub>
             <sub>ro</sub>
@@ -4202,11 +4254,9 @@
             <sub>sr</sub>
             <sub>sv</sub>
             <sub>sw</sub>
-            <sub>ta</sub>
             <sub>te</sub>
             <sub>th</sub>
             <sub>tr</sub>
-            <sub>ur</sub>
             <sub>vi</sub>
             <sub>zh</sub>
         </available_subtitles>
@@ -4293,24 +4343,23 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Boris Karloff - 1938 - Mr. Wong, Detective - A brilliant crime shattered by a single mistake</title>
-        <year>2026</year>
+        <title>Stand Off</title>
+        <year>2012</year>
         <genre>Crime</genre>
         <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/BGZC_00-AKY/0.jpg</imageUrl>
-        <videoId>BGZC_00-AKY</videoId>
+        <description>A group of elite female bank robbers are thrown into a Mexican stand off when they discover that someone on their team might be a snitch for the cops...</description>
+        <imageUrl>https://img.youtube.com/vi/jYHjC6FjuIQ/0.jpg</imageUrl>
+        <videoId>jYHjC6FjuIQ</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
-            <sub>cs</sub>
+            <sub>bn</sub>
             <sub>da</sub>
             <sub>de</sub>
             <sub>el</sub>
             <sub>en</sub>
             <sub>es</sub>
             <sub>fa</sub>
-            <sub>fi</sub>
             <sub>fil</sub>
             <sub>fr</sub>
             <sub>hi</sub>
@@ -4320,8 +4369,9 @@
             <sub>it</sub>
             <sub>iw</sub>
             <sub>ja</sub>
+            <sub>jv</sub>
             <sub>ko</sub>
-            <sub>live_chat</sub>
+            <sub>ml</sub>
             <sub>ms</sub>
             <sub>nl</sub>
             <sub>no</sub>
@@ -4329,17 +4379,16 @@
             <sub>pt</sub>
             <sub>ro</sub>
             <sub>ru</sub>
-            <sub>sr</sub>
+            <sub>si</sub>
+            <sub>su</sub>
             <sub>sv</sub>
-            <sub>sw</sub>
-            <sub>te</sub>
             <sub>th</sub>
             <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
         </available_subtitles>
         <available_audio>
-            <audio>en</audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -4442,55 +4491,6 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Stand Off</title>
-        <year>2012</year>
-        <genre>Crime</genre>
-        <type>film</type>
-        <description>A group of elite female bank robbers are thrown into a Mexican stand off when they discover that someone on their team might be a snitch for the cops...</description>
-        <imageUrl>https://img.youtube.com/vi/jYHjC6FjuIQ/0.jpg</imageUrl>
-        <videoId>jYHjC6FjuIQ</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -4608,6 +4608,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>A Night Driver Takes On The Mob! The Gang's All Here Crime Noir</title>
+        <year>2026</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/3NsF2M8mlI4/0.jpg</imageUrl>
+        <videoId>3NsF2M8mlI4</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Law Enforcer</title>
         <year>1986</year>
         <genre>Crime</genre>
@@ -4672,13 +4721,13 @@
         </available_audio>
     </movie>
     <movie>
-        <title>A Night Driver Takes On The Mob! The Gang's All Here Crime Noir</title>
+        <title>The master of crime cleans up the dirty game of murder!</title>
         <year>2026</year>
         <genre>Crime</genre>
         <type>film</type>
         <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/3NsF2M8mlI4/0.jpg</imageUrl>
-        <videoId>3NsF2M8mlI4</videoId>
+        <imageUrl>https://img.youtube.com/vi/GuKadNF4rbc/0.jpg</imageUrl>
+        <videoId>GuKadNF4rbc</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -4717,7 +4766,7 @@
             <sub>zh</sub>
         </available_subtitles>
         <available_audio>
-            <audio>en</audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -4813,55 +4862,6 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>The master of crime cleans up the dirty game of murder!</title>
-        <year>2026</year>
-        <genre>Crime</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/GuKadNF4rbc/0.jpg</imageUrl>
-        <videoId>GuKadNF4rbc</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>cs</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fi</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>sr</sub>
-            <sub>sv</sub>
-            <sub>sw</sub>
-            <sub>te</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -5278,13 +5278,63 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Born to Kill</title>
-        <year>1947</year>
+        <title>1946 film - Dick Tracy vs. Cueball - HE'S TERRIFIC! Your Favorite Crime Crusader!</title>
+        <year>2026</year>
         <genre>Crime</genre>
         <type>film</type>
-        <description>A calculating divorcée risks her chances at wealth and security with a man she doesn't love by getting involved with a hotheaded murderer.</description>
-        <imageUrl>https://img.youtube.com/vi/kjAoQDyh0JA/0.jpg</imageUrl>
-        <videoId>kjAoQDyh0JA</videoId>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/iE_OLS5nkkk/0.jpg</imageUrl>
+        <videoId>iE_OLS5nkkk</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>live_chat</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Shadows in the Storm</title>
+        <year>1988</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>A daydreaming businessman named Thelonius Pitt takes a vacation in the Redwood Forests of California. The morning after he arrives, he meets a beautiful, mysterious woman named Melanie. She happens to look just like the woman he keeps seeing in his dreams. Thelonius and Melanie meet each other on the shore of a nearby river late at night. Melanie's husband finds them, and attacks Thelonius. Melanie pulls out a pistol and fires 3 shots, knocking her husband's body into the icy river below. The nightmare has begun...</description>
+        <imageUrl>https://img.youtube.com/vi/UOkDyVNxSxA/0.jpg</imageUrl>
+        <videoId>UOkDyVNxSxA</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -5327,13 +5377,13 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Shadows in the Storm</title>
-        <year>1988</year>
+        <title>Born to Kill</title>
+        <year>1947</year>
         <genre>Crime</genre>
         <type>film</type>
-        <description>A daydreaming businessman named Thelonius Pitt takes a vacation in the Redwood Forests of California. The morning after he arrives, he meets a beautiful, mysterious woman named Melanie. She happens to look just like the woman he keeps seeing in his dreams. Thelonius and Melanie meet each other on the shore of a nearby river late at night. Melanie's husband finds them, and attacks Thelonius. Melanie pulls out a pistol and fires 3 shots, knocking her husband's body into the icy river below. The nightmare has begun...</description>
-        <imageUrl>https://img.youtube.com/vi/UOkDyVNxSxA/0.jpg</imageUrl>
-        <videoId>UOkDyVNxSxA</videoId>
+        <description>A calculating divorcée risks her chances at wealth and security with a man she doesn't love by getting involved with a hotheaded murderer.</description>
+        <imageUrl>https://img.youtube.com/vi/kjAoQDyh0JA/0.jpg</imageUrl>
+        <videoId>kjAoQDyh0JA</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -5471,56 +5521,6 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>1946 film - Dick Tracy vs. Cueball - HE'S TERRIFIC! Your Favorite Crime Crusader!</title>
-        <year>2026</year>
-        <genre>Crime</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/iE_OLS5nkkk/0.jpg</imageUrl>
-        <videoId>iE_OLS5nkkk</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>cs</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fi</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>live_chat</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>sr</sub>
-            <sub>sv</sub>
-            <sub>sw</sub>
-            <sub>te</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -6213,21 +6213,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Believe Me: The Abduction of Lisa McVey</title>
-        <year>2018</year>
-        <genre>Crime</genre>
-        <type>film</type>
-        <description>On the night she plans on taking her own life, 17-year-old 'Lisa McVey' is kidnapped and finds herself fighting to stay alive and is raped. She manages to talk her attacker into releasing her, but when she returns home, no one believes her story except for one detective, who suspects she was abducted by a serial killer. Based on horrifying true events.</description>
-        <imageUrl>https://img.youtube.com/vi/Ap98wm5IFTY/0.jpg</imageUrl>
-        <videoId>Ap98wm5IFTY</videoId>
-        <available_subtitles>
-            <sub>en</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>Ma Barker's Killer Brood</title>
         <year>1960</year>
         <genre>Crime</genre>
@@ -6274,6 +6259,21 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Believe Me: The Abduction of Lisa McVey</title>
+        <year>2018</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>On the night she plans on taking her own life, 17-year-old 'Lisa McVey' is kidnapped and finds herself fighting to stay alive and is raped. She manages to talk her attacker into releasing her, but when she returns home, no one believes her story except for one detective, who suspects she was abducted by a serial killer. Based on horrifying true events.</description>
+        <imageUrl>https://img.youtube.com/vi/Ap98wm5IFTY/0.jpg</imageUrl>
+        <videoId>Ap98wm5IFTY</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>

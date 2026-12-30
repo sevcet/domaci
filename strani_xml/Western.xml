@@ -201,6 +201,59 @@
         </available_audio>
     </movie>
     <movie>
+        <title>She's Hunting The FIVE SAVAGE MEN Who Left Her For Dead</title>
+        <year>2026</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/ySzCz26KQy8/0.jpg</imageUrl>
+        <videoId>ySzCz26KQy8</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>ta</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>uk</sub>
+            <sub>ur</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Last Manhunt</title>
         <year>2022</year>
         <genre>Western</genre>
@@ -359,59 +412,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>She's Hunting The FIVE SAVAGE MEN Who Left Her For Dead</title>
-        <year>2026</year>
-        <genre>Western</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/ySzCz26KQy8/0.jpg</imageUrl>
-        <videoId>ySzCz26KQy8</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>cs</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fi</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>sr</sub>
-            <sub>sv</sub>
-            <sub>sw</sub>
-            <sub>ta</sub>
-            <sub>te</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>uk</sub>
-            <sub>ur</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-            <audio>es</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>A Dead Cowboy Is Not A Cowboy</title>
         <year>2024</year>
         <genre>Western</genre>
@@ -462,6 +462,62 @@
             <audio>en</audio>
             <audio>es</audio>
             <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>WESTERN - Comancheros The only film directed by the legend MARLON BRANDO</title>
+        <year>2026</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/Ywsh5bDmtKo/0.jpg</imageUrl>
+        <videoId>Ywsh5bDmtKo</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>ta</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>uk</sub>
+            <sub>ur</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>fr</audio>
+            <audio>it</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -571,62 +627,6 @@
             <audio>en</audio>
             <audio>es</audio>
             <audio>fr</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>WESTERN - Comancheros The only film directed by the legend MARLON BRANDO</title>
-        <year>2026</year>
-        <genre>Western</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/Ywsh5bDmtKo/0.jpg</imageUrl>
-        <videoId>Ywsh5bDmtKo</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>cs</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fi</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>sr</sub>
-            <sub>sv</sub>
-            <sub>sw</sub>
-            <sub>ta</sub>
-            <sub>te</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>uk</sub>
-            <sub>ur</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>de</audio>
-            <audio>en</audio>
-            <audio>es</audio>
-            <audio>fr</audio>
-            <audio>it</audio>
-            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -1056,6 +1056,62 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Priest's Vengeance Lee Van Cleef &amp; Jack Palance</title>
+        <year>2026</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/z3AdDZuIiLA/0.jpg</imageUrl>
+        <videoId>z3AdDZuIiLA</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>kn</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pa</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>ta</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>ur</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Les Compagnons de la Mort</title>
         <year>2024</year>
         <genre>Western</genre>
@@ -1287,62 +1343,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>The Priest's Vengeance Lee Van Cleef &amp; Jack Palance</title>
-        <year>2026</year>
-        <genre>Western</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/z3AdDZuIiLA/0.jpg</imageUrl>
-        <videoId>z3AdDZuIiLA</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>cs</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fi</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>kn</sub>
-            <sub>ko</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pa</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>sr</sub>
-            <sub>sv</sub>
-            <sub>sw</sub>
-            <sub>ta</sub>
-            <sub>te</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>ur</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-            <audio>es</audio>
-            <audio>fr</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>Western A land ruled by fear, a town waiting for vengeance</title>
         <year>2025</year>
         <genre>Western</genre>
@@ -1391,56 +1391,6 @@
             <audio>en</audio>
             <audio>es</audio>
             <audio>it</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Gringo's Savage Revenge Western</title>
-        <year>2025</year>
-        <genre>Western</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/gY1dQRUkQbs/0.jpg</imageUrl>
-        <videoId>gY1dQRUkQbs</videoId>
-        <available_subtitles>
-            <sub>zh</sub>
-            <sub>ko</sub>
-            <sub>en</sub>
-            <sub>nl</sub>
-            <sub>el</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>cs</sub>
-            <sub>hi</sub>
-            <sub>sw</sub>
-            <sub>fil</sub>
-            <sub>id</sub>
-            <sub>da</sub>
-            <sub>fa</sub>
-            <sub>sr</sub>
-            <sub>fi</sub>
-            <sub>fr</sub>
-            <sub>de</sub>
-            <sub>te</sub>
-            <sub>vi</sub>
-            <sub>iw</sub>
-            <sub>no</sub>
-            <sub>tr</sub>
-            <sub>ja</sub>
-            <sub>bg</sub>
-            <sub>ro</sub>
-            <sub>ar</sub>
-            <sub>ru</sub>
-            <sub>pt</sub>
-            <sub>ms</sub>
-            <sub>es</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>pl</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>pt</audio>
-            <audio>en</audio>
-            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -1516,6 +1466,56 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Gringo's Savage Revenge Western</title>
+        <year>2025</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/gY1dQRUkQbs/0.jpg</imageUrl>
+        <videoId>gY1dQRUkQbs</videoId>
+        <available_subtitles>
+            <sub>zh</sub>
+            <sub>ko</sub>
+            <sub>en</sub>
+            <sub>nl</sub>
+            <sub>el</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>cs</sub>
+            <sub>hi</sub>
+            <sub>sw</sub>
+            <sub>fil</sub>
+            <sub>id</sub>
+            <sub>da</sub>
+            <sub>fa</sub>
+            <sub>sr</sub>
+            <sub>fi</sub>
+            <sub>fr</sub>
+            <sub>de</sub>
+            <sub>te</sub>
+            <sub>vi</sub>
+            <sub>iw</sub>
+            <sub>no</sub>
+            <sub>tr</sub>
+            <sub>ja</sub>
+            <sub>bg</sub>
+            <sub>ro</sub>
+            <sub>ar</sub>
+            <sub>ru</sub>
+            <sub>pt</sub>
+            <sub>ms</sub>
+            <sub>es</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>pl</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>pt</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>C'est ton scalp, amigo ! Film complet en français</title>
         <year>2024</year>
         <genre>Western</genre>
@@ -1565,6 +1565,59 @@
         <available_audio>
             <audio>en</audio>
             <audio>fr</audio>
+            <audio>it</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Le serpent à lunettes - Western spaghetti en français</title>
+        <year>2025</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/CjhVr6d3H-M/0.jpg</imageUrl>
+        <videoId>CjhVr6d3H-M</videoId>
+        <available_subtitles>
+            <sub>zh</sub>
+            <sub>ko</sub>
+            <sub>en</sub>
+            <sub>nl</sub>
+            <sub>el</sub>
+            <sub>it</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>cs</sub>
+            <sub>hi</sub>
+            <sub>sw</sub>
+            <sub>fil</sub>
+            <sub>id</sub>
+            <sub>da</sub>
+            <sub>fa</sub>
+            <sub>sr</sub>
+            <sub>fi</sub>
+            <sub>fr</sub>
+            <sub>de</sub>
+            <sub>te</sub>
+            <sub>vi</sub>
+            <sub>iw</sub>
+            <sub>no</sub>
+            <sub>tr</sub>
+            <sub>ja</sub>
+            <sub>bg</sub>
+            <sub>ro</sub>
+            <sub>ar</sub>
+            <sub>ru</sub>
+            <sub>pt</sub>
+            <sub>ms</sub>
+            <sub>es</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>pl</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>fr</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
+            <audio>es</audio>
             <audio>it</audio>
         </available_audio>
     </movie>
@@ -1689,59 +1742,6 @@
             <audio>default</audio>
             <audio>en</audio>
             <audio>fr</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Le serpent à lunettes - Western spaghetti en français</title>
-        <year>2025</year>
-        <genre>Western</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/CjhVr6d3H-M/0.jpg</imageUrl>
-        <videoId>CjhVr6d3H-M</videoId>
-        <available_subtitles>
-            <sub>zh</sub>
-            <sub>ko</sub>
-            <sub>en</sub>
-            <sub>nl</sub>
-            <sub>el</sub>
-            <sub>it</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>cs</sub>
-            <sub>hi</sub>
-            <sub>sw</sub>
-            <sub>fil</sub>
-            <sub>id</sub>
-            <sub>da</sub>
-            <sub>fa</sub>
-            <sub>sr</sub>
-            <sub>fi</sub>
-            <sub>fr</sub>
-            <sub>de</sub>
-            <sub>te</sub>
-            <sub>vi</sub>
-            <sub>iw</sub>
-            <sub>no</sub>
-            <sub>tr</sub>
-            <sub>ja</sub>
-            <sub>bg</sub>
-            <sub>ro</sub>
-            <sub>ar</sub>
-            <sub>ru</sub>
-            <sub>pt</sub>
-            <sub>ms</sub>
-            <sub>es</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>pl</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>fr</audio>
-            <audio>en</audio>
-            <audio>pt</audio>
-            <audio>es</audio>
-            <audio>it</audio>
         </available_audio>
     </movie>
     <movie>
@@ -1872,6 +1872,25 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Bud Spencer Is Back! It Can Be Done Amigo</title>
+        <year>2026</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/KpxZoZPh4hI/0.jpg</imageUrl>
+        <videoId>KpxZoZPh4hI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>fr</audio>
+            <audio>it</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Je ne tai jamais dit qui jétais ? - Western spaghetti - Et Sabata les tua tous</title>
         <year>2025</year>
         <genre>Western</genre>
@@ -1922,25 +1941,6 @@
             <audio>en</audio>
             <audio>it</audio>
             <audio>fr-FR</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Bud Spencer Is Back! It Can Be Done Amigo</title>
-        <year>2026</year>
-        <genre>Western</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/KpxZoZPh4hI/0.jpg</imageUrl>
-        <videoId>KpxZoZPh4hI</videoId>
-        <available_subtitles>
-            <sub>en</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-            <audio>es</audio>
-            <audio>fr</audio>
-            <audio>it</audio>
-            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -2041,57 +2041,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Django - The Dead List in Your Luggage Western film</title>
-        <year>2025</year>
-        <genre>Western</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/0u5bGEsii-4/0.jpg</imageUrl>
-        <videoId>0u5bGEsii-4</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>cs</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fi</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>sr</sub>
-            <sub>sv</sub>
-            <sub>sw</sub>
-            <sub>te</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-            <audio>es</audio>
-            <audio>fr</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>1964 - Old Shatterhand et Winnetou: l'alliance mythique qui a forgé la légende du Western !</title>
         <year>2026</year>
         <genre>Western</genre>
@@ -2147,55 +2096,54 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Charity and the Strange Smell of Money</title>
-        <year>1973</year>
+        <title>Django - The Dead List in Your Luggage Western film</title>
+        <year>2025</year>
         <genre>Western</genre>
         <type>film</type>
-        <description>Charity is in charge of delivering the railroad payroll, but some locals and a Mexican gang have their own plans for the money.</description>
-        <imageUrl>https://img.youtube.com/vi/dnAL3Aj_mdY/0.jpg</imageUrl>
-        <videoId>dnAL3Aj_mdY</videoId>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/0u5bGEsii-4/0.jpg</imageUrl>
+        <videoId>0u5bGEsii-4</videoId>
         <available_subtitles>
-            <sub>ta</sub>
-            <sub>zh</sub>
-            <sub>ko</sub>
-            <sub>en</sub>
-            <sub>nl</sub>
-            <sub>el</sub>
-            <sub>uk</sub>
-            <sub>it</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>cs</sub>
-            <sub>hi</sub>
-            <sub>sw</sub>
-            <sub>fil</sub>
-            <sub>ur</sub>
-            <sub>id</sub>
-            <sub>da</sub>
-            <sub>fa</sub>
-            <sub>sr</sub>
-            <sub>fi</sub>
-            <sub>fr</sub>
-            <sub>de</sub>
-            <sub>te</sub>
-            <sub>vi</sub>
-            <sub>iw</sub>
-            <sub>tr</sub>
-            <sub>ja</sub>
-            <sub>bg</sub>
-            <sub>ro</sub>
             <sub>ar</sub>
-            <sub>ru</sub>
-            <sub>pt</sub>
-            <sub>ms</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
             <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
             <sub>hr</sub>
             <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
             <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
             <audio>es</audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>
@@ -2250,55 +2198,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Vultures of the Border</title>
-        <year>2026</year>
-        <genre>Western</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/ii6wdT5eYFI/0.jpg</imageUrl>
-        <videoId>ii6wdT5eYFI</videoId>
-        <available_subtitles>
-            <sub>zh</sub>
-            <sub>ko</sub>
-            <sub>en</sub>
-            <sub>nl</sub>
-            <sub>el</sub>
-            <sub>it</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>su</sub>
-            <sub>hi</sub>
-            <sub>fil</sub>
-            <sub>id</sub>
-            <sub>da</sub>
-            <sub>fa</sub>
-            <sub>de</sub>
-            <sub>fr</sub>
-            <sub>si</sub>
-            <sub>jv</sub>
-            <sub>vi</sub>
-            <sub>iw</sub>
-            <sub>no</sub>
-            <sub>bn</sub>
-            <sub>tr</sub>
-            <sub>ja</sub>
-            <sub>bg</sub>
-            <sub>ro</sub>
-            <sub>ar</sub>
-            <sub>ru</sub>
-            <sub>pt</sub>
-            <sub>ms</sub>
-            <sub>es</sub>
-            <sub>ml</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>pl</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>1971 Western - Here's Django... Pay or Die! Hes balancing the books, one round at a time.</title>
         <year>2026</year>
         <genre>Western</genre>
@@ -2346,6 +2245,107 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Charity and the Strange Smell of Money</title>
+        <year>1973</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>Charity is in charge of delivering the railroad payroll, but some locals and a Mexican gang have their own plans for the money.</description>
+        <imageUrl>https://img.youtube.com/vi/dnAL3Aj_mdY/0.jpg</imageUrl>
+        <videoId>dnAL3Aj_mdY</videoId>
+        <available_subtitles>
+            <sub>ta</sub>
+            <sub>zh</sub>
+            <sub>ko</sub>
+            <sub>en</sub>
+            <sub>nl</sub>
+            <sub>el</sub>
+            <sub>uk</sub>
+            <sub>it</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>cs</sub>
+            <sub>hi</sub>
+            <sub>sw</sub>
+            <sub>fil</sub>
+            <sub>ur</sub>
+            <sub>id</sub>
+            <sub>da</sub>
+            <sub>fa</sub>
+            <sub>sr</sub>
+            <sub>fi</sub>
+            <sub>fr</sub>
+            <sub>de</sub>
+            <sub>te</sub>
+            <sub>vi</sub>
+            <sub>iw</sub>
+            <sub>tr</sub>
+            <sub>ja</sub>
+            <sub>bg</sub>
+            <sub>ro</sub>
+            <sub>ar</sub>
+            <sub>ru</sub>
+            <sub>pt</sub>
+            <sub>ms</sub>
+            <sub>es</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>pl</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Vultures of the Border</title>
+        <year>2026</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/ii6wdT5eYFI/0.jpg</imageUrl>
+        <videoId>ii6wdT5eYFI</videoId>
+        <available_subtitles>
+            <sub>zh</sub>
+            <sub>ko</sub>
+            <sub>en</sub>
+            <sub>nl</sub>
+            <sub>el</sub>
+            <sub>it</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>su</sub>
+            <sub>hi</sub>
+            <sub>fil</sub>
+            <sub>id</sub>
+            <sub>da</sub>
+            <sub>fa</sub>
+            <sub>de</sub>
+            <sub>fr</sub>
+            <sub>si</sub>
+            <sub>jv</sub>
+            <sub>vi</sub>
+            <sub>iw</sub>
+            <sub>no</sub>
+            <sub>bn</sub>
+            <sub>tr</sub>
+            <sub>ja</sub>
+            <sub>bg</sub>
+            <sub>ro</sub>
+            <sub>ar</sub>
+            <sub>ru</sub>
+            <sub>pt</sub>
+            <sub>ms</sub>
+            <sub>es</sub>
+            <sub>ml</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>pl</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -2397,6 +2397,60 @@
             <audio>en</audio>
             <audio>fr</audio>
             <audio>it</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>1967 - Betrayed by Bandits for a Fortune in Gold FULL WESTERN</title>
+        <year>2026</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/NyejIqcqgbw/0.jpg</imageUrl>
+        <videoId>NyejIqcqgbw</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>it</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -2600,60 +2654,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>1967 - Betrayed by Bandits for a Fortune in Gold FULL WESTERN</title>
-        <year>2026</year>
-        <genre>Western</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/NyejIqcqgbw/0.jpg</imageUrl>
-        <videoId>NyejIqcqgbw</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>cs</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fi</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>sr</sub>
-            <sub>sv</sub>
-            <sub>sw</sub>
-            <sub>te</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>de</audio>
-            <audio>default</audio>
-            <audio>en</audio>
-            <audio>es</audio>
-            <audio>it</audio>
-            <audio>pt</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>Jane Russell: The Outlaw's Most Dangerous Woman! Western Movie</title>
         <year>2026</year>
         <genre>Western</genre>
@@ -2817,6 +2817,60 @@
         </available_audio>
     </movie>
     <movie>
+        <title>MANHUNT WITH NO ESCAPE! The Shooting</title>
+        <year>2026</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/h8TY7n0oAT0/0.jpg</imageUrl>
+        <videoId>h8TY7n0oAT0</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>ta</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>uk</sub>
+            <sub>ur</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>fr</audio>
+            <audio>it</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Wanted by the Law, Sent by the Lord The Gun and the Pulpit Classic 70s Western</title>
         <year>2026</year>
         <genre>Western</genre>
@@ -2871,60 +2925,6 @@
             <audio>iw</audio>
             <audio>pl</audio>
             <audio>uk</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>MANHUNT WITH NO ESCAPE! The Shooting</title>
-        <year>2026</year>
-        <genre>Western</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/h8TY7n0oAT0/0.jpg</imageUrl>
-        <videoId>h8TY7n0oAT0</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fi</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>sr</sub>
-            <sub>sv</sub>
-            <sub>sw</sub>
-            <sub>ta</sub>
-            <sub>te</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>uk</sub>
-            <sub>ur</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>de</audio>
-            <audio>en</audio>
-            <audio>es</audio>
-            <audio>fr</audio>
-            <audio>it</audio>
         </available_audio>
     </movie>
     <movie>
@@ -3298,6 +3298,57 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Charles Southwood Has No Mercy for His Enemies</title>
+        <year>2026</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/NFEoKKqLauw/0.jpg</imageUrl>
+        <videoId>NFEoKKqLauw</videoId>
+        <available_subtitles>
+            <sub>zh</sub>
+            <sub>ko</sub>
+            <sub>en</sub>
+            <sub>nl</sub>
+            <sub>el</sub>
+            <sub>it</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>cs</sub>
+            <sub>hi</sub>
+            <sub>sw</sub>
+            <sub>fil</sub>
+            <sub>id</sub>
+            <sub>da</sub>
+            <sub>fa</sub>
+            <sub>sr</sub>
+            <sub>fi</sub>
+            <sub>fr</sub>
+            <sub>de</sub>
+            <sub>te</sub>
+            <sub>vi</sub>
+            <sub>iw</sub>
+            <sub>no</sub>
+            <sub>tr</sub>
+            <sub>ja</sub>
+            <sub>bg</sub>
+            <sub>ro</sub>
+            <sub>ar</sub>
+            <sub>ru</sub>
+            <sub>pt</sub>
+            <sub>ms</sub>
+            <sub>es</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>pl</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>it</audio>
+            <audio>en</audio>
+            <audio>pl</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>THEY PAID TO WATCH TWO LEGENDS KILL EACH OTHER! A Gunfight</title>
         <year>2026</year>
         <genre>Western</genre>
@@ -3598,6 +3649,54 @@
         </available_audio>
     </movie>
     <movie>
+        <title>NO WATER, NO MERCY IN DEATH VALLEY! Hell's Heroes Early Talkie Western</title>
+        <year>2026</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/9hARSB9TRtA/0.jpg</imageUrl>
+        <videoId>9hARSB9TRtA</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>nl</sub>
+            <sub>pa</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>ta</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>ur</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Perry King</title>
         <year>2024</year>
         <genre>Western</genre>
@@ -3697,54 +3796,6 @@
         </available_subtitles>
         <available_audio>
             <audio>de</audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>NO WATER, NO MERCY IN DEATH VALLEY! Hell's Heroes Early Talkie Western</title>
-        <year>2026</year>
-        <genre>Western</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/9hARSB9TRtA/0.jpg</imageUrl>
-        <videoId>9hARSB9TRtA</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>cs</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>nl</sub>
-            <sub>pa</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>sr</sub>
-            <sub>sv</sub>
-            <sub>ta</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>ur</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
             <audio>en</audio>
         </available_audio>
     </movie>
@@ -3930,6 +3981,59 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Gary Cooper CONCEALS His Outlaw Past For A Fortune! The Texan Western</title>
+        <year>2026</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/XDGO_UnGSDU/0.jpg</imageUrl>
+        <videoId>XDGO_UnGSDU</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pa</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>ta</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>ur</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Captain Apache</title>
         <year>1971</year>
         <genre>Western</genre>
@@ -4039,59 +4143,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Gary Cooper CONCEALS His Outlaw Past For A Fortune! The Texan Western</title>
-        <year>2026</year>
-        <genre>Western</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/XDGO_UnGSDU/0.jpg</imageUrl>
-        <videoId>XDGO_UnGSDU</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>cs</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fi</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pa</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>sr</sub>
-            <sub>sv</sub>
-            <sub>sw</sub>
-            <sub>ta</sub>
-            <sub>te</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>ur</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>Django and Sartana Are Coming... It's the End</title>
         <year>1970</year>
         <genre>Western</genre>
@@ -4144,6 +4195,57 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Take what you can. Kill at will</title>
+        <year>2026</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/MHkR-dVvFko/0.jpg</imageUrl>
+        <videoId>MHkR-dVvFko</videoId>
+        <available_subtitles>
+            <sub>ta</sub>
+            <sub>zh</sub>
+            <sub>ko</sub>
+            <sub>en</sub>
+            <sub>nl</sub>
+            <sub>el</sub>
+            <sub>uk</sub>
+            <sub>it</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>cs</sub>
+            <sub>hi</sub>
+            <sub>sw</sub>
+            <sub>fil</sub>
+            <sub>ur</sub>
+            <sub>id</sub>
+            <sub>da</sub>
+            <sub>fa</sub>
+            <sub>sr</sub>
+            <sub>fi</sub>
+            <sub>fr</sub>
+            <sub>de</sub>
+            <sub>te</sub>
+            <sub>vi</sub>
+            <sub>iw</sub>
+            <sub>tr</sub>
+            <sub>ja</sub>
+            <sub>bg</sub>
+            <sub>ro</sub>
+            <sub>ar</sub>
+            <sub>ru</sub>
+            <sub>pt</sub>
+            <sub>ms</sub>
+            <sub>es</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>pl</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>AMBUSHED AT THE ALTAR! Who Shoots First</title>
         <year>2026</year>
         <genre>Western</genre>
@@ -4193,51 +4295,54 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Take what you can. Kill at will</title>
+        <title>AN OUTLAW AT WAR WITH A CORRUPT SHERIFF! Billy the Kid</title>
         <year>2026</year>
         <genre>Western</genre>
         <type>film</type>
         <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/MHkR-dVvFko/0.jpg</imageUrl>
-        <videoId>MHkR-dVvFko</videoId>
+        <imageUrl>https://img.youtube.com/vi/k5mEVhSeJEg/0.jpg</imageUrl>
+        <videoId>k5mEVhSeJEg</videoId>
         <available_subtitles>
-            <sub>ta</sub>
-            <sub>zh</sub>
-            <sub>ko</sub>
-            <sub>en</sub>
-            <sub>nl</sub>
-            <sub>el</sub>
-            <sub>uk</sub>
-            <sub>it</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>cs</sub>
-            <sub>hi</sub>
-            <sub>sw</sub>
-            <sub>fil</sub>
-            <sub>ur</sub>
-            <sub>id</sub>
-            <sub>da</sub>
-            <sub>fa</sub>
-            <sub>sr</sub>
-            <sub>fi</sub>
-            <sub>fr</sub>
-            <sub>de</sub>
-            <sub>te</sub>
-            <sub>vi</sub>
-            <sub>iw</sub>
-            <sub>tr</sub>
-            <sub>ja</sub>
-            <sub>bg</sub>
-            <sub>ro</sub>
             <sub>ar</sub>
-            <sub>ru</sub>
-            <sub>pt</sub>
-            <sub>ms</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
             <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
             <sub>hr</sub>
             <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>kn</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
             <sub>pl</sub>
+            <sub>ps</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>ta</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>ur</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
@@ -4401,16 +4506,17 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Frontier - Law ends where the Frontier begins</title>
+        <title>THE BRUTAL REALITY OF TRENCH WARFARE! All Quiet on the Western Front</title>
         <year>2026</year>
         <genre>Western</genre>
         <type>film</type>
         <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/Vv0ooT6Huy0/0.jpg</imageUrl>
-        <videoId>Vv0ooT6Huy0</videoId>
+        <imageUrl>https://img.youtube.com/vi/Flb7EDcrVZg/0.jpg</imageUrl>
+        <videoId>Flb7EDcrVZg</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
+            <sub>bn</sub>
             <sub>cs</sub>
             <sub>da</sub>
             <sub>de</sub>
@@ -4428,10 +4534,12 @@
             <sub>it</sub>
             <sub>iw</sub>
             <sub>ja</sub>
+            <sub>kn</sub>
             <sub>ko</sub>
             <sub>ms</sub>
             <sub>nl</sub>
             <sub>no</sub>
+            <sub>pa</sub>
             <sub>pl</sub>
             <sub>pt</sub>
             <sub>ro</sub>
@@ -4439,9 +4547,11 @@
             <sub>sr</sub>
             <sub>sv</sub>
             <sub>sw</sub>
+            <sub>ta</sub>
             <sub>te</sub>
             <sub>th</sub>
             <sub>tr</sub>
+            <sub>ur</sub>
             <sub>vi</sub>
             <sub>zh</sub>
         </available_subtitles>
@@ -4503,17 +4613,16 @@
         </available_audio>
     </movie>
     <movie>
-        <title>AN OUTLAW AT WAR WITH A CORRUPT SHERIFF! Billy the Kid</title>
+        <title>Frontier - Law ends where the Frontier begins</title>
         <year>2026</year>
         <genre>Western</genre>
         <type>film</type>
         <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/k5mEVhSeJEg/0.jpg</imageUrl>
-        <videoId>k5mEVhSeJEg</videoId>
+        <imageUrl>https://img.youtube.com/vi/Vv0ooT6Huy0/0.jpg</imageUrl>
+        <videoId>Vv0ooT6Huy0</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
-            <sub>bn</sub>
             <sub>cs</sub>
             <sub>da</sub>
             <sub>de</sub>
@@ -4531,24 +4640,20 @@
             <sub>it</sub>
             <sub>iw</sub>
             <sub>ja</sub>
-            <sub>kn</sub>
             <sub>ko</sub>
             <sub>ms</sub>
             <sub>nl</sub>
             <sub>no</sub>
             <sub>pl</sub>
-            <sub>ps</sub>
             <sub>pt</sub>
             <sub>ro</sub>
             <sub>ru</sub>
             <sub>sr</sub>
             <sub>sv</sub>
             <sub>sw</sub>
-            <sub>ta</sub>
             <sub>te</sub>
             <sub>th</sub>
             <sub>tr</sub>
-            <sub>ur</sub>
             <sub>vi</sub>
             <sub>zh</sub>
         </available_subtitles>
@@ -4710,82 +4815,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Kentucky Rifle His Wits, Weapons and Women, Turned Defeat Into Victory! Classic Western</title>
-        <year>2026</year>
-        <genre>Western</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/46hDQT8W0rI/0.jpg</imageUrl>
-        <videoId>46hDQT8W0rI</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>de</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fr</sub>
-            <sub>it</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>THE BRUTAL REALITY OF TRENCH WARFARE! All Quiet on the Western Front</title>
-        <year>2026</year>
-        <genre>Western</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/Flb7EDcrVZg/0.jpg</imageUrl>
-        <videoId>Flb7EDcrVZg</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>cs</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fi</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>kn</sub>
-            <sub>ko</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pa</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>sr</sub>
-            <sub>sv</sub>
-            <sub>sw</sub>
-            <sub>ta</sub>
-            <sub>te</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>ur</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>HE WANTED HIS MONEY... THEY BROUGHT A CANNON! The Violent Ones of Texas Western</title>
         <year>2026</year>
         <genre>Western</genre>
@@ -4838,6 +4867,28 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Kentucky Rifle His Wits, Weapons and Women, Turned Defeat Into Victory! Classic Western</title>
+        <year>2026</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/46hDQT8W0rI/0.jpg</imageUrl>
+        <videoId>46hDQT8W0rI</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>it</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>An Adventure on the Mexican Border</title>
         <year>1913</year>
         <genre>Western</genre>
@@ -4887,21 +4938,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Bald Knobber 2017 True. Tragic. Terrifying.</title>
-        <year>2024</year>
-        <genre>Western</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/_Mna8gtbvFs/0.jpg</imageUrl>
-        <videoId>_Mna8gtbvFs</videoId>
-        <available_subtitles>
-            <sub>en</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>REVENGE FOR A FALLEN BROTHER! The Five Adventures</title>
         <year>2026</year>
         <genre>Western</genre>
@@ -4945,6 +4981,21 @@
             <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Bald Knobber 2017 True. Tragic. Terrifying.</title>
+        <year>2024</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/_Mna8gtbvFs/0.jpg</imageUrl>
+        <videoId>_Mna8gtbvFs</videoId>
+        <available_subtitles>
+            <sub>en</sub>
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
@@ -5003,6 +5054,57 @@
         </available_audio>
     </movie>
     <movie>
+        <title>HUNTED BY AN OUTLAW! Garringo</title>
+        <year>2026</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/Hnd_2FZgb_s/0.jpg</imageUrl>
+        <videoId>Hnd_2FZgb_s</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Spaghetti Western - Shango's Last Battle 1970</title>
         <year>2025</year>
         <genre>Western</genre>
@@ -5055,57 +5157,6 @@
             <audio>en</audio>
             <audio>it</audio>
             <audio>pt</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>HUNTED BY AN OUTLAW! Garringo</title>
-        <year>2026</year>
-        <genre>Western</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/Hnd_2FZgb_s/0.jpg</imageUrl>
-        <videoId>Hnd_2FZgb_s</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>cs</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fi</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>sr</sub>
-            <sub>sv</sub>
-            <sub>sw</sub>
-            <sub>te</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-            <audio>es</audio>
-            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>
@@ -5334,23 +5385,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>The Proud Rebel</title>
-        <year>1958</year>
-        <genre>Western</genre>
-        <type>film</type>
-        <description>Searching for a doctor who can help him get his son to speak again--the boy hadn't uttered a word since he saw his mother die in the fire that burned down the family home--a Confederate veteran finds himself facing a 30-day jail sentence when he's unfairly accused of starting a brawl in a small town. A local woman pays his fine, providing that he works it off on her ranch. He soon finds himself involved in the woman's struggle to keep her ranch from a local landowner who wants it--and whose sons were responsible for the man being framed for the fight.</description>
-        <imageUrl>https://img.youtube.com/vi/MDUXhGEjTVU/0.jpg</imageUrl>
-        <videoId>MDUXhGEjTVU</videoId>
-        <available_subtitles>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fr</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>Tough Assignment A film noir western: bullets, betrayal, and stolen herds of beef!</title>
         <year>2025</year>
         <genre>Western</genre>
@@ -5398,6 +5432,23 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Proud Rebel</title>
+        <year>1958</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>Searching for a doctor who can help him get his son to speak again--the boy hadn't uttered a word since he saw his mother die in the fire that burned down the family home--a Confederate veteran finds himself facing a 30-day jail sentence when he's unfairly accused of starting a brawl in a small town. A local woman pays his fine, providing that he works it off on her ranch. He soon finds himself involved in the woman's struggle to keep her ranch from a local landowner who wants it--and whose sons were responsible for the man being framed for the fight.</description>
+        <imageUrl>https://img.youtube.com/vi/MDUXhGEjTVU/0.jpg</imageUrl>
+        <videoId>MDUXhGEjTVU</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -5810,54 +5861,52 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Charles Southwood Has No Mercy for His Enemies</title>
+        <title>A New Western Star Blazes His Way! Under Western Stars</title>
         <year>2026</year>
         <genre>Western</genre>
         <type>film</type>
         <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/NFEoKKqLauw/0.jpg</imageUrl>
-        <videoId>NFEoKKqLauw</videoId>
+        <imageUrl>https://img.youtube.com/vi/Gy99r2yuMCU/0.jpg</imageUrl>
+        <videoId>Gy99r2yuMCU</videoId>
         <available_subtitles>
-            <sub>zh</sub>
-            <sub>ko</sub>
-            <sub>en</sub>
-            <sub>nl</sub>
-            <sub>el</sub>
-            <sub>it</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>cs</sub>
-            <sub>hi</sub>
-            <sub>sw</sub>
-            <sub>fil</sub>
-            <sub>id</sub>
-            <sub>da</sub>
-            <sub>fa</sub>
-            <sub>sr</sub>
-            <sub>fi</sub>
-            <sub>fr</sub>
-            <sub>de</sub>
-            <sub>te</sub>
-            <sub>vi</sub>
-            <sub>iw</sub>
-            <sub>no</sub>
-            <sub>tr</sub>
-            <sub>ja</sub>
-            <sub>bg</sub>
-            <sub>ro</sub>
             <sub>ar</sub>
-            <sub>ru</sub>
-            <sub>pt</sub>
-            <sub>ms</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
             <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
             <sub>hr</sub>
             <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
             <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
         </available_subtitles>
         <available_audio>
-            <audio>it</audio>
             <audio>en</audio>
-            <audio>pl</audio>
         </available_audio>
     </movie>
     <movie>
@@ -5905,31 +5954,6 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Death on the Oregon Trail</title>
-        <year>1998</year>
-        <genre>Western</genre>
-        <type>film</type>
-        <description>If cholera doesn't claim the lives of his company, the threat of Indian violence just might. When a mysterious lone rider appears with rope burns on his neck, strange things begin to happen. Soon, a man is dead... and it's up to Captain Thorpe to uncover the truth! Intrigue, mystery and stunning action make this facinating western drama a must see!</description>
-        <imageUrl>https://img.youtube.com/vi/yHLRJ_NFQx0/0.jpg</imageUrl>
-        <videoId>yHLRJ_NFQx0</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bn</sub>
-            <sub>de</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fr</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>ja</sub>
-            <sub>pt</sub>
-            <sub>ru</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -5987,6 +6011,31 @@
             <audio>en</audio>
             <audio>es</audio>
             <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Death on the Oregon Trail</title>
+        <year>1998</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>If cholera doesn't claim the lives of his company, the threat of Indian violence just might. When a mysterious lone rider appears with rope burns on his neck, strange things begin to happen. Soon, a man is dead... and it's up to Captain Thorpe to uncover the truth! Intrigue, mystery and stunning action make this facinating western drama a must see!</description>
+        <imageUrl>https://img.youtube.com/vi/yHLRJ_NFQx0/0.jpg</imageUrl>
+        <videoId>yHLRJ_NFQx0</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bn</sub>
+            <sub>de</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -6139,55 +6188,6 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>A New Western Star Blazes His Way! Under Western Stars</title>
-        <year>2026</year>
-        <genre>Western</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/Gy99r2yuMCU/0.jpg</imageUrl>
-        <videoId>Gy99r2yuMCU</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>cs</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fi</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>sr</sub>
-            <sub>sv</sub>
-            <sub>sw</sub>
-            <sub>te</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -6474,6 +6474,57 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Shoot Twice Western with Antonio Sabato and Klaus Kinski</title>
+        <year>2025</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/Bx0VVCWtwMQ/0.jpg</imageUrl>
+        <videoId>Bx0VVCWtwMQ</videoId>
+        <available_subtitles>
+            <sub>zh</sub>
+            <sub>ko</sub>
+            <sub>en</sub>
+            <sub>nl</sub>
+            <sub>el</sub>
+            <sub>it</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>cs</sub>
+            <sub>hi</sub>
+            <sub>sw</sub>
+            <sub>fil</sub>
+            <sub>id</sub>
+            <sub>da</sub>
+            <sub>fa</sub>
+            <sub>sr</sub>
+            <sub>fi</sub>
+            <sub>fr</sub>
+            <sub>de</sub>
+            <sub>te</sub>
+            <sub>vi</sub>
+            <sub>iw</sub>
+            <sub>no</sub>
+            <sub>tr</sub>
+            <sub>ja</sub>
+            <sub>bg</sub>
+            <sub>ro</sub>
+            <sub>ar</sub>
+            <sub>ru</sub>
+            <sub>pt</sub>
+            <sub>ms</sub>
+            <sub>es</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>pl</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>it</audio>
+            <audio>en</audio>
+            <audio>pl</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Django vs. Sartana: The Final Duel</title>
         <year>2026</year>
         <genre>Western</genre>
@@ -6522,57 +6573,6 @@
             <audio>de</audio>
             <audio>en</audio>
             <audio>it</audio>
-            <audio>pl</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Shoot Twice Western with Antonio Sabato and Klaus Kinski</title>
-        <year>2025</year>
-        <genre>Western</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/Bx0VVCWtwMQ/0.jpg</imageUrl>
-        <videoId>Bx0VVCWtwMQ</videoId>
-        <available_subtitles>
-            <sub>zh</sub>
-            <sub>ko</sub>
-            <sub>en</sub>
-            <sub>nl</sub>
-            <sub>el</sub>
-            <sub>it</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>cs</sub>
-            <sub>hi</sub>
-            <sub>sw</sub>
-            <sub>fil</sub>
-            <sub>id</sub>
-            <sub>da</sub>
-            <sub>fa</sub>
-            <sub>sr</sub>
-            <sub>fi</sub>
-            <sub>fr</sub>
-            <sub>de</sub>
-            <sub>te</sub>
-            <sub>vi</sub>
-            <sub>iw</sub>
-            <sub>no</sub>
-            <sub>tr</sub>
-            <sub>ja</sub>
-            <sub>bg</sub>
-            <sub>ro</sub>
-            <sub>ar</sub>
-            <sub>ru</sub>
-            <sub>pt</sub>
-            <sub>ms</sub>
-            <sub>es</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>pl</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>it</audio>
-            <audio>en</audio>
             <audio>pl</audio>
         </available_audio>
     </movie>
@@ -6729,32 +6729,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>The Crazy Bunch</title>
-        <year>1974</year>
-        <genre>Western</genre>
-        <type>film</type>
-        <description>Tricky Dicky is after a gold treasure with his companion. He tracks the treasure down in insane asylums, Ku Klux Klan rallies, and finally, the outlaw's hideout.</description>
-        <imageUrl>https://img.youtube.com/vi/HAuZJ1YawIU/0.jpg</imageUrl>
-        <videoId>HAuZJ1YawIU</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>de</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>ja</sub>
-            <sub>pt</sub>
-            <sub>ru</sub>
-            <sub>vi</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>Lo dieron por muerto, ahora busca venganza</title>
         <year>2026</year>
         <genre>Western</genre>
@@ -6802,6 +6776,32 @@
         <available_audio>
             <audio>en</audio>
             <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Crazy Bunch</title>
+        <year>1974</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>Tricky Dicky is after a gold treasure with his companion. He tracks the treasure down in insane asylums, Ku Klux Klan rallies, and finally, the outlaw's hideout.</description>
+        <imageUrl>https://img.youtube.com/vi/HAuZJ1YawIU/0.jpg</imageUrl>
+        <videoId>HAuZJ1YawIU</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
