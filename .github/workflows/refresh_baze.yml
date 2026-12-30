@@ -47,11 +47,32 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+
           git add domaci_filmovi_baza.json domace_serije_baza.json strani_filmovi_baza.json
           git add domaci_filmovi.xml domace_serije.xml strani_xml/
           git add refresh_state.json
           git diff --staged --quiet || git commit -m "chore: refresh baze + view_count + XML [skip ci]"
-          git push
+
+          PUSH_OK=0
+          for i in 1 2 3; do
+            echo "🔄 Pokušaj $i/3: pull --rebase + push"
+            if ! git pull --rebase origin main; then
+              echo "❌ Rebase conflict!"
+              git rebase --abort || true
+              exit 1
+            fi
+            if git push; then
+              echo "✅ Push uspešan (pokušaj $i)"
+              PUSH_OK=1
+              break
+            fi
+            echo "⚠️ Push odbijen, čekam 15s..."
+            sleep 15
+          done
+          if [ "$PUSH_OK" -ne 1 ]; then
+            echo "❌ Push nije uspeo posle 3 pokušaja"
+            exit 1
+          fi
 
       - name: Mirror u stare repoe
         env:
