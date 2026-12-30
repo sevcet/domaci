@@ -2097,6 +2097,50 @@
   </movie>
 
   <movie>
+    <title>Tri muškarca i tetka</title>
+    <year>Nedostupno</year>
+    <genre>Comedy</genre>
+    <type>serija</type>
+    <description>﻿
+
+Tri muškarca i tetka
+
+Topla i duhovita priča, kao i fantastična glumačka postava glavni su aduti nove domaće serije
+
+U zanimljivim, komičnim ali i napetim situacijama pratićemo život jedne porodice u kojoj glavnu reč vode bogata tetka Milka, stari partijski
+
+kadar iz devedesetihiI njeni bratanci Ljuba i Joviša.
+
+Sitkom prati život jedne porodice i njihove zamršene odnose. Zajednički život i izbegavanje odgovornosti su na duhovit način prikazani kroz
+
+odnose dva brata Joviše i Ljubiše i tetke Milke koja im je zamenila
+
+majku.
+
+﻿</description>
+    <imageUrl>https://img.youtube.com/vi/y35DZyv8ego/0.jpg</imageUrl>
+    <seasons>
+      <season number="1">
+        <episode>
+          <title></title>
+          <imageUrl>https://img.youtube.com/vi/mpOEH08Y3bk/0.jpg</imageUrl>
+          <videoId>mpOEH08Y3bk</videoId>
+        </episode>
+        <episode>
+          <title></title>
+          <imageUrl>https://img.youtube.com/vi/3O5IXl9gL5I/0.jpg</imageUrl>
+          <videoId>3O5IXl9gL5I</videoId>
+        </episode>
+        <episode>
+          <title></title>
+          <imageUrl>https://img.youtube.com/vi/y35DZyv8ego/0.jpg</imageUrl>
+          <videoId>y35DZyv8ego</videoId>
+        </episode>
+      </season>
+    </seasons>
+  </movie>
+
+  <movie>
     <title>Ms. X</title>
     <year>2026</year>
     <genre>Crime, Comedy</genre>
@@ -2991,6 +3035,29 @@ Opijeni pobedom u ratu i nepovratno inficirani „duhom slobode i napretka“ ko
           <title></title>
           <imageUrl>https://img.youtube.com/vi/8XBfkqpSqKQ/0.jpg</imageUrl>
           <videoId>8XBfkqpSqKQ</videoId>
+        </episode>
+      </season>
+    </seasons>
+  </movie>
+
+  <movie>
+    <title>Popadija</title>
+    <year>2022</year>
+    <genre>Comedy</genre>
+    <type>serija</type>
+    <description>Nema opisa.</description>
+    <imageUrl>https://img.youtube.com/vi/Z8wrBiYyfy4/0.jpg</imageUrl>
+    <seasons>
+      <season number="2">
+        <episode>
+          <title></title>
+          <imageUrl>https://img.youtube.com/vi/MoIKjb0JoOU/0.jpg</imageUrl>
+          <videoId>MoIKjb0JoOU</videoId>
+        </episode>
+        <episode>
+          <title></title>
+          <imageUrl>https://img.youtube.com/vi/Z8wrBiYyfy4/0.jpg</imageUrl>
+          <videoId>Z8wrBiYyfy4</videoId>
         </episode>
       </season>
     </seasons>
@@ -4150,6 +4217,24 @@ Nataliju je odmah nakon rođenja njene ćerke, Sonje, još pre 15 godina, ostavi
   </movie>
 
   <movie>
+    <title>Aviondžije</title>
+    <year>2021</year>
+    <genre>Comedy</genre>
+    <type>serija</type>
+    <description>Nema opisa.</description>
+    <imageUrl>https://img.youtube.com/vi/ro0CJlM9PVc/0.jpg</imageUrl>
+    <seasons>
+      <season number="3">
+        <episode>
+          <title></title>
+          <imageUrl>https://img.youtube.com/vi/ro0CJlM9PVc/0.jpg</imageUrl>
+          <videoId>ro0CJlM9PVc</videoId>
+        </episode>
+      </season>
+    </seasons>
+  </movie>
+
+  <movie>
     <title>Igra sudbine</title>
     <year>2020</year>
     <genre>Drama, Comedy, Soap</genre>
@@ -4640,6 +4725,52 @@ Nataliju je odmah nakon rođenja njene ćerke, Sonje, još pre 15 godina, ostavi
   </movie>
 
   <movie>
+    <title>Igra sudbine</title>
+    <year>2020</year>
+    <genre>Drama, Comedy, Soap</genre>
+    <type>serija</type>
+    <description>Nema opisa.</description>
+    <imageUrl>https://img.youtube.com/vi/cZNHb0U-_hk/0.jpg</imageUrl>
+    <seasons>
+      <season number="6">
+        <episode>
+          <title></title>
+          <imageUrl>https://img.youtube.com/vi/acOwquUc2KQ/0.jpg</imageUrl>
+          <videoId>acOwquUc2KQ</videoId>
+        </episode>
+        <episode>
+          <title></title>
+          <imageUrl>https://img.youtube.com/vi/cZNHb0U-_hk/0.jpg</imageUrl>
+          <videoId>cZNHb0U-_hk</videoId>
+        </episode>
+      </season>
+    </seasons>
+  </movie>
+
+  <movie>
+    <title>Blago nama</title>
+    <year>2020</year>
+    <genre>Comedy</genre>
+    <type>serija</type>
+    <description>Serija govori o porodici koja delimično  primorana da živi pod jednim krovom. Ana i Boris su mladi bračni par, kome se, slučajno, iznenada presele njena sestra i cela njena porodica, kao i on i Anin otac.</description>
+    <imageUrl>https://img.youtube.com/vi/mElgJVWWryM/0.jpg</imageUrl>
+    <seasons>
+      <season number="1">
+        <episode>
+          <title></title>
+          <imageUrl>https://img.youtube.com/vi/yS227_pr6oY/0.jpg</imageUrl>
+          <videoId>yS227_pr6oY</videoId>
+        </episode>
+        <episode>
+          <title></title>
+          <imageUrl>https://img.youtube.com/vi/mElgJVWWryM/0.jpg</imageUrl>
+          <videoId>mElgJVWWryM</videoId>
+        </episode>
+      </season>
+    </seasons>
+  </movie>
+
+  <movie>
     <title>I Am the Night</title>
     <year>2019</year>
     <genre>Crime, Drama, Mystery</genre>
@@ -5120,6 +5251,39 @@ Kroz borbu sa životnim izazovima jedne generacije, serija pokušava i da dočar
           <title></title>
           <imageUrl>https://img.youtube.com/vi/DbcCDlw8Ej8/0.jpg</imageUrl>
           <videoId>DbcCDlw8Ej8</videoId>
+        </episode>
+      </season>
+    </seasons>
+  </movie>
+
+  <movie>
+    <title>Mamini sinovi</title>
+    <year>2017</year>
+    <genre>Comedy</genre>
+    <type>serija</type>
+    <description>Nema opisa.</description>
+    <imageUrl>https://img.youtube.com/vi/eyGgTM3-5f4/0.jpg</imageUrl>
+    <seasons>
+      <season number="1">
+        <episode>
+          <title></title>
+          <imageUrl>https://img.youtube.com/vi/bjN_HyuFWj0/0.jpg</imageUrl>
+          <videoId>bjN_HyuFWj0</videoId>
+        </episode>
+        <episode>
+          <title></title>
+          <imageUrl>https://img.youtube.com/vi/K_nn3jYg2_Y/0.jpg</imageUrl>
+          <videoId>K_nn3jYg2_Y</videoId>
+        </episode>
+        <episode>
+          <title></title>
+          <imageUrl>https://img.youtube.com/vi/YbiYPiFNPfo/0.jpg</imageUrl>
+          <videoId>YbiYPiFNPfo</videoId>
+        </episode>
+        <episode>
+          <title></title>
+          <imageUrl>https://img.youtube.com/vi/eyGgTM3-5f4/0.jpg</imageUrl>
+          <videoId>eyGgTM3-5f4</videoId>
         </episode>
       </season>
     </seasons>
@@ -7707,6 +7871,36 @@ Priča je o smešnim iskustvima političara po imenu Srećko Šojić, koga igra 
           <title></title>
           <imageUrl>https://img.youtube.com/vi/jZdsrV3-FPQ/0.jpg</imageUrl>
           <videoId>jZdsrV3-FPQ</videoId>
+        </episode>
+      </season>
+    </seasons>
+  </movie>
+
+  <movie>
+    <title>Luda kuca</title>
+    <year>2005</year>
+    <genre>Nepoznato</genre>
+    <type>serija</type>
+    <description>Nema opisa.</description>
+    <imageUrl>https://img.youtube.com/vi/7QXa91H7TBM/0.jpg</imageUrl>
+    <seasons>
+      <season number="4">
+        <episode>
+          <title></title>
+          <imageUrl>https://img.youtube.com/vi/ru2PK4zTmPM/0.jpg</imageUrl>
+          <videoId>ru2PK4zTmPM</videoId>
+        </episode>
+        <episode>
+          <title></title>
+          <imageUrl>https://img.youtube.com/vi/ziMtz51c9gQ/0.jpg</imageUrl>
+          <videoId>ziMtz51c9gQ</videoId>
+        </episode>
+      </season>
+      <season number="5">
+        <episode>
+          <title></title>
+          <imageUrl>https://img.youtube.com/vi/7QXa91H7TBM/0.jpg</imageUrl>
+          <videoId>7QXa91H7TBM</videoId>
         </episode>
       </season>
     </seasons>
