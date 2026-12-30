@@ -658,6 +658,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Évasion fiscale - Le hold-up du siècle</title>
+        <year>2013</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description />
+        <imageUrl>https://img.youtube.com/vi/smnSfmQeNyE/0.jpg</imageUrl>
+        <videoId>smnSfmQeNyE</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Captain Scarlet Retrometabolised: Revenge of the Mysterons From Mars</title>
         <year>2026</year>
         <genre>Documentary</genre>
@@ -4795,55 +4812,6 @@
             <sub>hr</sub>
             <sub>hu</sub>
             <sub>pl</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>The Price of Fame</title>
-        <year>2017</year>
-        <genre>Documentary</genre>
-        <type>film</type>
-        <description>Ted DiBiase Jr. takes a journey through pro-wrestlings past to tell the faith-based story of his father's rise, fall and redemption.</description>
-        <imageUrl>https://img.youtube.com/vi/GwUSwWKnVRY/0.jpg</imageUrl>
-        <videoId>GwUSwWKnVRY</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
         </available_subtitles>
         <available_audio>
             <audio>en</audio>

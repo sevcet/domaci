@@ -3551,6 +3551,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Witchville</title>
+        <year>2010</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>When Prince Malachy returns to his father’s kingdom after the Crusades his first impression is that a bad harvest is the reason that the villagers are sick and hungry. But all is not as it seems and a stranger to the village, warns the new king that a dark force is the cause of their ills.</description>
+        <imageUrl>https://img.youtube.com/vi/QF3bQH6ToQM/0.jpg</imageUrl>
+        <videoId>QF3bQH6ToQM</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>AVATAR 3 2026: The Fire</title>
         <year>2026</year>
         <genre>SciFi</genre>
@@ -6672,6 +6690,22 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Revolt</title>
+        <year>2017</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>The story of humankind's last stand against a cataclysmic alien invasion. Set in the war-ravaged African countryside, a U.S. soldier and a French foreign aid worker team up to survive the alien onslaught. Their bond will be tested as they search for refuge across a crumbling world.</description>
+        <imageUrl>https://img.youtube.com/vi/I6t8L9OTPxw/0.jpg</imageUrl>
+        <videoId>I6t8L9OTPxw</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -12031,6 +12065,22 @@
             <sub>hr</sub>
             <sub>hu</sub>
             <sub>pl</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Planetarium</title>
+        <year>2016</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>In 1930s France, two sisters who are thought to be able to communicate with ghosts meet a visionary producer while performing in Paris.</description>
+        <imageUrl>https://img.youtube.com/vi/aEAR4YoBxwU/0.jpg</imageUrl>
+        <videoId>aEAR4YoBxwU</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>

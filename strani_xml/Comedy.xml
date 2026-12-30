@@ -1639,6 +1639,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Target</title>
+        <year>1997</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>A young French sailor falls in love with a Russian tourist during a passion-filled three-day furlough, but is whisked away for a months worth of submarine duty before he can learn her last name and Moscow address. When he is finally freed again, he embarks upon a search for his lost love. Unfortunately, while his aim is true, his timing is off. His first stop is the broadcast headquarters of a major television network. He arrives shortly before the place blasted apart by a bomb. Later, he goes to the apartment of a noted talk-show host in hopes of receiving air-time during which he will plead for information concerning his lost love. But things don't come out as planned for somehow, the sailor ends up considered the prime suspect in the bombing while the real-life terrorist and his cohort, who happen to be in the same apartment building in hopes of knocking off a crooked judge.</description>
+        <imageUrl>https://img.youtube.com/vi/3rCquzVFAGU/0.jpg</imageUrl>
+        <videoId>3rCquzVFAGU</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Farmer's Daughter</title>
         <year>1947</year>
         <genre>Comedy</genre>
@@ -7949,6 +7965,24 @@
         <available_audio>
             <audio>en</audio>
             <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Le Justicier</title>
+        <year>2024</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description />
+        <imageUrl>https://img.youtube.com/vi/BcC0nhBjLAU/0.jpg</imageUrl>
+        <videoId>BcC0nhBjLAU</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>
@@ -17377,6 +17411,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Special Partners</title>
+        <year>2018</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Three couples reassess their relationships while on a weekend away in the Alps.</description>
+        <imageUrl>https://img.youtube.com/vi/pSoEtCN2L28/0.jpg</imageUrl>
+        <videoId>pSoEtCN2L28</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>

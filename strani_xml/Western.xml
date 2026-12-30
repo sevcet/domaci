@@ -5264,6 +5264,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Un Cœur à Protéger</title>
+        <year>2024</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/LWuQ5rXoBu4/0.jpg</imageUrl>
+        <videoId>LWuQ5rXoBu4</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Pericoloso Puzzo Di Dollari Spaghetti Western</title>
         <year>2024</year>
         <genre>Western</genre>

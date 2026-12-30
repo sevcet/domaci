@@ -2484,6 +2484,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Les Petits Espions</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/vEXCOu9mZTw/0.jpg</imageUrl>
+        <videoId>vEXCOu9mZTw</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>日軍叢林追殺小夥殊不知小夥是最強獵人消滅日軍一個連 抗日 MMA</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -6626,6 +6644,25 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Un Lourd Secret</title>
+        <year>2021</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/FmWxEwoBi8w/0.jpg</imageUrl>
+        <videoId>FmWxEwoBi8w</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>
@@ -12642,6 +12679,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Une Mère en Danger</title>
+        <year>2022</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/vrTsk1_7QPM/0.jpg</imageUrl>
+        <videoId>vrTsk1_7QPM</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>日本武士瞧不起中國功夫被功夫小子一拳秒殺 抗日 MMA</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -15147,6 +15202,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Un Enfant Spécial</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/5AcZ0X68jqg/0.jpg</imageUrl>
+        <videoId>5AcZ0X68jqg</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>L'Épée de Dieu : La dernière croisade Convertir ou périr</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -15566,6 +15639,22 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>La Vie de Cité</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/bwI9UI-bLK4/0.jpg</imageUrl>
+        <videoId>bwI9UI-bLK4</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>
@@ -16389,6 +16478,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Les Erreurs d'un Mari</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/OUpZsvl9AeA/0.jpg</imageUrl>
+        <videoId>OUpZsvl9AeA</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>
@@ -20796,6 +20903,22 @@
             <audio>no</audio>
             <audio>fr-FR</audio>
             <audio>sv</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Le Courage de Vivre</title>
+        <year>2022</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/vUxiFhHesb4/0.jpg</imageUrl>
+        <videoId>vUxiFhHesb4</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -27458,6 +27581,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Une Etrangère Dans Notre Maison</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/amp-LkoFvyI/0.jpg</imageUrl>
+        <videoId>amp-LkoFvyI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Secrets and Betrayal in Occupied France</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -29446,6 +29587,23 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>La Fin d'un Couple</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/pxh8C-KI4h8/0.jpg</imageUrl>
+        <videoId>pxh8C-KI4h8</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>
@@ -32206,6 +32364,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Left to Die</title>
+        <year>2012</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>With help from U.S. Rep. Corrine Brown, Tammi Chase (Rachael Leigh Cook) fights to free her mother (Barbara Hershey) from an Ecuadorean prison where she has been wrongly imprisoned for drug trafficking.</description>
+        <imageUrl>https://img.youtube.com/vi/Eu2GG3pJ6gg/0.jpg</imageUrl>
+        <videoId>Eu2GG3pJ6gg</videoId>
+        <available_subtitles>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>被綁住欺負的女子竟是絕世功夫高手掙脫繩子殺光所有日軍 抗日 MMA</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -33703,6 +33877,26 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Un Soldat Brisé</title>
+        <year>2021</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/2UrbIvdxTzg/0.jpg</imageUrl>
+        <videoId>2UrbIvdxTzg</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+            <audio>la</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -35904,6 +36098,26 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Cadence</title>
+        <year>1990</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>As punishment for drunken, rebellious behavior, a young white soldier is thrown into a stockade populated entirely by black inmates. But instead of falling victim to racial hatred, the soldier joins forces with his fellow prisoners and rises up against the insanely tyrannical and bigoted prison warden.</description>
+        <imageUrl>https://img.youtube.com/vi/PDmaSS-LLuA/0.jpg</imageUrl>
+        <videoId>PDmaSS-LLuA</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>fr</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Jean Pierre Lefebvre</title>
         <year>2013</year>
         <genre>Drama</genre>
@@ -36219,6 +36433,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Une Jeune Femme Troublée</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/tcZqsdGMhqU/0.jpg</imageUrl>
+        <videoId>tcZqsdGMhqU</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>
@@ -37152,6 +37384,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Une Vérité Douloureuse</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/BDE9Uxz3kUg/0.jpg</imageUrl>
+        <videoId>BDE9Uxz3kUg</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>
@@ -43739,6 +43989,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Adversaire Mortel</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/msAuXh2rtAU/0.jpg</imageUrl>
+        <videoId>msAuXh2rtAU</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>MR. WONG AT HEADQUARTERS Murder, Smuggling &amp; A Deadly Cover-Up</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -45039,6 +45307,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Switched for Christmas</title>
+        <year>2017</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Identical twins Kate and Chris Lockhart plot to be the other sister – at Kate’s office and Chris’ school – and take on planning their sister’s Christmas events. One rule, though: no romance.</description>
+        <imageUrl>https://img.youtube.com/vi/daE1X1HPZFY/0.jpg</imageUrl>
+        <videoId>daE1X1HPZFY</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>日本武士嘲笑正在喝酒的乞丐豈料乞丐酒後施展醉拳功夫秒殺全場 抗日 MMA</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -45219,6 +45505,22 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Les Secrets d'un Homme Mystérieux</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/3uiFz5yQgIg/0.jpg</imageUrl>
+        <videoId>3uiFz5yQgIg</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>
@@ -57910,6 +58212,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Double Jeu</title>
+        <year>1972</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description />
+        <imageUrl>https://img.youtube.com/vi/N85y_1jaeQo/0.jpg</imageUrl>
+        <videoId>N85y_1jaeQo</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>
@@ -79186,6 +79506,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Le Chagrin d'une Héritière</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/sZ42nfU15o0/0.jpg</imageUrl>
+        <videoId>sZ42nfU15o0</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Every Day Has Its Secret</title>
         <year>1958</year>
         <genre>Drama</genre>
@@ -79780,6 +80118,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Un Homme Impulsif</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/Dc26glVeEiM/0.jpg</imageUrl>
+        <videoId>Dc26glVeEiM</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Deep Lies Some secrets never stay buried</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -79903,6 +80259,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Un Bonheur en Péril</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/v_bF2_NY7ZY/0.jpg</imageUrl>
+        <videoId>v_bF2_NY7ZY</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>
@@ -80971,6 +81345,23 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Le Poids de la Dépendance</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/Ba2i9qhTyYw/0.jpg</imageUrl>
+        <videoId>Ba2i9qhTyYw</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+            <sub>live_chat</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -88015,6 +88406,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Les Rivaux de la Rue</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/lIKl6p4oWaI/0.jpg</imageUrl>
+        <videoId>lIKl6p4oWaI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Lo que siento por ti - 2018 Película completa en español</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -92666,6 +93075,23 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Accident en Alaska</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/QvtalpDCO1k/0.jpg</imageUrl>
+        <videoId>QvtalpDCO1k</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>
@@ -100057,6 +100483,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Le Jour de sa Mort</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/0nYci3GwvzU/0.jpg</imageUrl>
+        <videoId>0nYci3GwvzU</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>
@@ -108231,6 +108675,23 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Une Vie à la Neige</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/PzxI1dPvuc4/0.jpg</imageUrl>
+        <videoId>PzxI1dPvuc4</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>

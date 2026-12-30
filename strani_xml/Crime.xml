@@ -1682,6 +1682,21 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Silent Witness</title>
+        <year>2011</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>Prominent defense attorney Tony Lord returns to his hometown to defend an old friend, a teacher accused of murdering one of his students. The case re-opens the heartache from Tony's own high school days, when he was a student falsely accused of murdering his first love.</description>
+        <imageUrl>https://img.youtube.com/vi/82KX1X8hviQ/0.jpg</imageUrl>
+        <videoId>82KX1X8hviQ</videoId>
+        <available_subtitles>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Vengeance Served Cold</title>
         <year>2021</year>
         <genre>Crime</genre>

@@ -439,6 +439,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Haïti : la loi des gangs</title>
+        <year>2024</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description />
+        <imageUrl>https://img.youtube.com/vi/DClvvfEVBI8/0.jpg</imageUrl>
+        <videoId>DClvvfEVBI8</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Voyeur</title>
         <year>2017</year>
         <genre>Documentary</genre>
@@ -785,6 +803,24 @@
             <audio>es</audio>
             <audio>fr</audio>
             <audio>pl</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Leopard Dynasty – The Rise of Rana</title>
+        <year>2025</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>Jhalana’s refuge, India's urban leopard habitat, is controlled by the strong and experienced Bahadur. But his dominance is being challenged – by his son, Rana! Once a quiet youngster, Rana has grown into an ambitious young male. But in the animal kingdom, power is not inherited – it is fought for with strength and persistence. Rana is not content with just securing his place; he wants more. To fulfill his ambitions, he forms a bond with one of his father's females, and what begins as a simple interaction soon turns into a powerful partnership. The aging Bahadur has held his territory for six years and will not tolerate his son's claim. Rana faces a decision: retreat or fight. But Rana follows his instincts.</description>
+        <imageUrl>https://img.youtube.com/vi/359cO88YGjM/0.jpg</imageUrl>
+        <videoId>359cO88YGjM</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>
@@ -1568,6 +1604,23 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Évasion fiscale - Le hold-up du siècle</title>
+        <year>2013</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description />
+        <imageUrl>https://img.youtube.com/vi/smnSfmQeNyE/0.jpg</imageUrl>
+        <videoId>smnSfmQeNyE</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>

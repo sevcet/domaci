@@ -1515,6 +1515,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Wishmaster</title>
+        <year>1997</year>
+        <genre>Horror</genre>
+        <type>film</type>
+        <description>The Djinn, having been released from his ancient prison, seeks to capture the soul of the woman who discovered him, thereby opening a portal and freeing his fellow Djinn to take over the earth.</description>
+        <imageUrl>https://img.youtube.com/vi/CzjEn2xUdck/0.jpg</imageUrl>
+        <videoId>CzjEn2xUdck</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Curse of the Wolf</title>
         <year>2006</year>
         <genre>Horror</genre>
@@ -4703,6 +4720,22 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Total Retribution</title>
+        <year>2011</year>
+        <genre>Horror</genre>
+        <type>film</type>
+        <description>Trapped on a space station orbiting Earth, a small army of human survivors battle the undead in order to prevent the destruction of Earth.</description>
+        <imageUrl>https://img.youtube.com/vi/_YtPtLsxEYc/0.jpg</imageUrl>
+        <videoId>_YtPtLsxEYc</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>
@@ -8261,6 +8294,23 @@
         <available_audio>
             <audio>default</audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Ginger Snaps</title>
+        <year>2000</year>
+        <genre>Horror</genre>
+        <type>film</type>
+        <description>The story of two outcast sisters, Ginger and Brigitte, in the mindless suburban town of Bailey Downs. On the night of Ginger's first period, she is savagely attacked by a wild creature. Ginger's wounds miraculously heal but something is not quite right. Now Brigitte must save her sister and save herself.</description>
+        <imageUrl>https://img.youtube.com/vi/kujUkoJjlpM/0.jpg</imageUrl>
+        <videoId>kujUkoJjlpM</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>
@@ -19447,6 +19497,22 @@
             <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Night Explorers: The Asylum</title>
+        <year>2023</year>
+        <genre>Horror</genre>
+        <type>film</type>
+        <description>When a group of Urban Explores get the chance of a lifetime to explore one of the world's most haunted asylums, they encounter something truly evil, that will not let them leave and will push them to the edge of sanity.</description>
+        <imageUrl>https://img.youtube.com/vi/JUhZ4ppSKMA/0.jpg</imageUrl>
+        <videoId>JUhZ4ppSKMA</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>

@@ -152,6 +152,34 @@
         </available_audio>
     </movie>
     <movie>
+        <title>L'Elève et le Professeur</title>
+        <year>2022</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/9uptArO0gW8/0.jpg</imageUrl>
+        <videoId>9uptArO0gW8</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>th</sub>
+            <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Deadly Seduction</title>
         <year>2021</year>
         <genre>Thriller</genre>
@@ -6037,6 +6065,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Mercernaires sans Pitié</title>
+        <year>2026</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/NFU0RJF0Yco/0.jpg</imageUrl>
+        <videoId>NFU0RJF0Yco</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+            <sub>live_chat</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Scandinavian thriller</title>
         <year>2025</year>
         <genre>Thriller</genre>
@@ -6336,6 +6381,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Justice Mortelle</title>
+        <year>2026</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/8trdq8WKmow/0.jpg</imageUrl>
+        <videoId>8trdq8WKmow</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Christian Slater</title>
         <year>2025</year>
         <genre>Thriller</genre>
@@ -6483,6 +6544,22 @@
             <audio>en</audio>
             <audio>pt</audio>
             <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Frères d'armes</title>
+        <year>2025</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>For his 18th birthday, Édouard celebrates at a chalet with friends, but buried tensions and the arrival of his brother Max force them to confront unsettling truths about trust, boundaries, and consent.</description>
+        <imageUrl>https://img.youtube.com/vi/aUi3mlpBDLg/0.jpg</imageUrl>
+        <videoId>aUi3mlpBDLg</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>
@@ -7665,6 +7742,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>L'Embuscade</title>
+        <year>1941</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>A young man is hired by an industrialist, while a secret hangs over his birth. His boss's wife turns out to be his mother, who hides the truth from him.</description>
+        <imageUrl>https://img.youtube.com/vi/1YlwqyjPVXA/0.jpg</imageUrl>
+        <videoId>1YlwqyjPVXA</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Si douces, si perverses Policier, Thriller</title>
         <year>2024</year>
         <genre>Thriller</genre>
@@ -8058,6 +8153,22 @@
         </available_subtitles>
         <available_audio>
             <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Guerre Urbaine</title>
+        <year>2026</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/PV7_P4aI3KI/0.jpg</imageUrl>
+        <videoId>PV7_P4aI3KI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -8800,6 +8911,22 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Out in Fifty</title>
+        <year>1999</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>A reformed ex-convict enters a love triangle and gets manipulated into being a scapegoat in a murder scheme for revenge.</description>
+        <imageUrl>https://img.youtube.com/vi/1DzehpTikjU/0.jpg</imageUrl>
+        <videoId>1DzehpTikjU</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -11038,6 +11165,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>O Invasor (L'intrus)</title>
+        <year>2002</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Two businessmen hire a hitman to kill their third partner and are then blackmailed by the hitman as he takes over their company.</description>
+        <imageUrl>https://img.youtube.com/vi/V6DLRmfXEVM/0.jpg</imageUrl>
+        <videoId>V6DLRmfXEVM</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Enemy Within</title>
         <year>1994</year>
         <genre>Thriller</genre>
@@ -12499,6 +12644,22 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Vengeance Mortelle</title>
+        <year>2026</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/gSTA5Bjqd8o/0.jpg</imageUrl>
+        <videoId>gSTA5Bjqd8o</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>
@@ -14469,6 +14630,22 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Street Wars</title>
+        <year>2011</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>When Officer Elijah Kane and his team of undercover cops discover a new lab drug flooding through the nightclubs of Seattle, they struggle to eliminate it from the streets immediately. As if dealing with a dozen dead ravers isn't enough, the cops begin to act as security guards for an obnoxious documentarian. They quickly become privy to the filmmaker's arrogance as he attempts to make a film regarding Seattle's underbelly.</description>
+        <imageUrl>https://img.youtube.com/vi/M1Rvls7LO2I/0.jpg</imageUrl>
+        <videoId>M1Rvls7LO2I</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -26725,6 +26902,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Chantage et Braquage</title>
+        <year>2026</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/eEcrevSiPp8/0.jpg</imageUrl>
+        <videoId>eEcrevSiPp8</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Desperate to Kill</title>
         <year>2024</year>
         <genre>Thriller</genre>
@@ -34270,6 +34463,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Hand That Robs the Cradle</title>
+        <year>2023</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>A nanny discovers the little boy she's caring for was kidnapped and the couple who claim to be his parents are actually his captors.</description>
+        <imageUrl>https://img.youtube.com/vi/_S1c5P0BZMQ/0.jpg</imageUrl>
+        <videoId>_S1c5P0BZMQ</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Helpless</title>
         <year>2025</year>
         <genre>Thriller</genre>
@@ -41390,6 +41600,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Deadly Interview</title>
+        <year>2025</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/RmITegGciqc/0.jpg</imageUrl>
+        <videoId>RmITegGciqc</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>

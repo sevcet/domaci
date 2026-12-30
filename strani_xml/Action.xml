@@ -1740,6 +1740,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Vengeance</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>The brutal murder of the wife of “Toro,” a military hero in the special forces, turns him into a man with a single purpose: revenge. After a stroke of fate makes him a millionaire, Carlos transforms his fortune into an arsenal and, together with his closest soldiers, sets out to hunt down those responsible.</description>
+        <imageUrl>https://img.youtube.com/vi/tXK-pnBHCTU/0.jpg</imageUrl>
+        <videoId>tXK-pnBHCTU</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Wing Chun</title>
         <year>1994</year>
         <genre>Action</genre>
@@ -2068,6 +2086,54 @@
             <audio>en</audio>
             <audio>es</audio>
             <audio>es-419</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Raid</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>When an anti-narcotics raid goes disastrously wrong, officer Chen Fei is left with the devastating loss of her undercover partner. Lin Xiao’s final sacrifice delivers crucial evidence, propelling Chen Fei into a high-stakes mission to dismantle an international drug trafficking network once and for all.</description>
+        <imageUrl>https://img.youtube.com/vi/O3T1JW2uQeE/0.jpg</imageUrl>
+        <videoId>O3T1JW2uQeE</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -5719,6 +5785,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Mafia Takedown</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/cELESQNj8dY/0.jpg</imageUrl>
+        <videoId>cELESQNj8dY</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>VENOM 2024: New Spider-Man 2</title>
         <year>2024</year>
         <genre>Action</genre>
@@ -8260,6 +8342,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>V for Vendetta</title>
+        <year>2006</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>In a world in which Great Britain has become a fascist state, a masked vigilante known only as “V” conducts guerrilla warfare against the oppressive British government. When V rescues a young woman from the secret police, he finds in her an ally with whom he can continue his fight to free the people of Britain.</description>
+        <imageUrl>https://img.youtube.com/vi/texlFP5mrtw/0.jpg</imageUrl>
+        <videoId>texlFP5mrtw</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Balance of Power</title>
         <year>1996</year>
         <genre>Action</genre>
@@ -9235,6 +9334,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>La Rage Derrière le Barreaux</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/vzS0tKhbyhI/0.jpg</imageUrl>
+        <videoId>vzS0tKhbyhI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>
@@ -10428,6 +10545,22 @@
         <available_audio>
             <audio>en</audio>
             <audio>es</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Justice Patrol</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/Yvn7fIrXcbg/0.jpg</imageUrl>
+        <videoId>Yvn7fIrXcbg</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
             <audio>fr</audio>
         </available_audio>
     </movie>
@@ -13172,6 +13305,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Le Vol de la Mort</title>
+        <year>2024</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/U4U3AYzSS4A/0.jpg</imageUrl>
+        <videoId>U4U3AYzSS4A</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>DEADPOOL 2024: Hulk and Wolverine</title>
         <year>2024</year>
         <genre>Action</genre>
@@ -15830,6 +15981,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Samurai Cop 2: Deadly Vengeance</title>
+        <year>2015</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>25 years later after the events of Samurai Cop (1991), Detective Frank Washington is forced to team up with his long estranged partner Joe Marshall to solve a series of assassinations being committed by a secret group of female vigilante killers.</description>
+        <imageUrl>https://img.youtube.com/vi/j6KHT5Fuj44/0.jpg</imageUrl>
+        <videoId>j6KHT5Fuj44</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Official Exterminator 4: Goddess Mission</title>
         <year>1988</year>
         <genre>Action</genre>
@@ -15929,6 +16096,22 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Resistance Nairobi</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/hGRR8VyYoco/0.jpg</imageUrl>
+        <videoId>hGRR8VyYoco</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>
@@ -23689,6 +23872,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Lady of Heaven</title>
+        <year>2021</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Two stories separated by 1400 years. After losing his mother in the midst of a war-torn country, an Iraqi child learns the importance and power of patience by discovering the historical story of Lady Fatima and her suffering.</description>
+        <imageUrl>https://img.youtube.com/vi/W5GTwlOssLM/0.jpg</imageUrl>
+        <videoId>W5GTwlOssLM</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>SUPERMAN 2025: The Flash</title>
         <year>2025</year>
         <genre>Action</genre>
@@ -24883,6 +25084,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Crossworlds : La Guerre des Univers</title>
+        <year>2022</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/OmFRPachTg4/0.jpg</imageUrl>
+        <videoId>OmFRPachTg4</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>IMPACT ALERT: The Moon Splits Open and Triggers the Ultimate Apocalypse! - ACTION</title>
         <year>2026</year>
         <genre>Action</genre>
@@ -25139,6 +25356,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Arnaque, Crime &amp; Botanique</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/I62XoepzdeY/0.jpg</imageUrl>
+        <videoId>I62XoepzdeY</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>
@@ -25714,6 +25949,22 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Lone Runner</title>
+        <year>1986</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>The Summerking's daughter has been kidnapped, and the legendary hero of the desert comes to her rescue as he did when she was young. The Lone Runner proves to be an unstoppable hero with limitless fighting abilities. He battles those who would harm innocents, and does what ever else he can for them.</description>
+        <imageUrl>https://img.youtube.com/vi/77Opy_LCTj8/0.jpg</imageUrl>
+        <videoId>77Opy_LCTj8</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>
@@ -30515,6 +30766,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>CIA : Cibles en Vue</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/gDEWdcrNCuw/0.jpg</imageUrl>
+        <videoId>gDEWdcrNCuw</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Hardened Mercenary</title>
         <year>2026</year>
         <genre>Action</genre>
@@ -33496,6 +33763,22 @@
             <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Outside the Law</title>
+        <year>2010</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>After losing their family home in Algeria in the 1920s, three brothers and their mother are scattered across the globe. Messaoud joins the French army fighting in Indochina; Abdelkader becomes a leader of the Algerian independence movement in France and Saïd moves to Paris to make his fortune in the shady clubs and boxing halls of Pigalle.</description>
+        <imageUrl>https://img.youtube.com/vi/cE7pyiF-aFI/0.jpg</imageUrl>
+        <videoId>cE7pyiF-aFI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -38739,6 +39022,56 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Cascadeur de lExtrême</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/akTyCA8xBsQ/0.jpg</imageUrl>
+        <videoId>akTyCA8xBsQ</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>live_chat</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A Father's Fight</title>
         <year>2021</year>
         <genre>Action</genre>
@@ -42586,6 +42919,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Hollywood Confidential</title>
+        <year>1997</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>A former LA cop runs a top-flight private detective agency that caters to spoiled Hollywood types.</description>
+        <imageUrl>https://img.youtube.com/vi/H0n_afpuPqk/0.jpg</imageUrl>
+        <videoId>H0n_afpuPqk</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>

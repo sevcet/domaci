@@ -724,6 +724,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Tic et Tac- les rangers du risque- A la poursuite de la souris Maltaise</title>
+        <year>2007</year>
+        <genre>Family</genre>
+        <type>film</type>
+        <description />
+        <imageUrl>https://img.youtube.com/vi/WsPx5CipxmE/0.jpg</imageUrl>
+        <videoId>WsPx5CipxmE</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+            <sub>live_chat</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Sailor Moon R: The Movie - The Promise of the Rose</title>
         <year>1993</year>
         <genre>Family</genre>
@@ -2189,6 +2206,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Millennium Actress</title>
+        <year>2002</year>
+        <genre>Family</genre>
+        <type>film</type>
+        <description>Documentary filmmaker Genya Tachibana has tracked down the legendary actress Chiyoko Fujiwara, who mysteriously vanished at the height of her career. When he presents her with a key she had lost and thought was gone forever, the filmmaker could not have imagined that it would not only unlock the long-held secrets of Chiyoko’s life... but also his own.</description>
+        <imageUrl>https://img.youtube.com/vi/vCXQrPbjnR0/0.jpg</imageUrl>
+        <videoId>vCXQrPbjnR0</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Two Rival Farms, One Innocent Dog</title>
         <year>2026</year>
         <genre>Family</genre>
@@ -3454,6 +3487,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Super Mario Brothers: Great Mission to Rescue Princess Peach</title>
+        <year>1986</year>
+        <genre>Family</genre>
+        <type>film</type>
+        <description>When Princess Peach is kidnapped by the monster King Koopa, Mario and his brother Luigi journey to the Mushroom Kingdom to rescue her.</description>
+        <imageUrl>https://img.youtube.com/vi/2YO8rTwvhks/0.jpg</imageUrl>
+        <videoId>2YO8rTwvhks</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Leaves of the Tree</title>
         <year>2016</year>
         <genre>Family</genre>
@@ -3993,6 +4044,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The One and Only Ivan</title>
+        <year>2020</year>
+        <genre>Family</genre>
+        <type>film</type>
+        <description>A gorilla named Ivan who’s living in a suburban shopping mall tries to piece together his past, with the help of other animals, as they hatch a plan to escape from captivity.</description>
+        <imageUrl>https://img.youtube.com/vi/HuC5JkJ0dzE/0.jpg</imageUrl>
+        <videoId>HuC5JkJ0dzE</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Happiness The Bad Boy</title>
         <year>2007</year>
         <genre>Family</genre>
@@ -4186,6 +4254,22 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>A Street Cat Named Bob</title>
+        <year>2016</year>
+        <genre>Family</genre>
+        <type>film</type>
+        <description>James Bowen, a homeless busker and recovering drug addict, has his life transformed when he meets a stray ginger cat.</description>
+        <imageUrl>https://img.youtube.com/vi/YVoJ-HOce3o/0.jpg</imageUrl>
+        <videoId>YVoJ-HOce3o</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>
