@@ -51,9 +51,30 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+
           git add strani_filmovi_baza.json strani_processed.json strani_rotation_state.json strani_xml/
           git diff --staged --quiet || git commit -m "chore: automatsko ažuriranje stranih filmova [skip ci]"
-          git push
+
+          PUSH_OK=0
+          for i in 1 2 3; do
+            echo "🔄 Pokušaj $i/3: pull --rebase + push"
+            if ! git pull --rebase origin main; then
+              echo "❌ Rebase conflict!"
+              git rebase --abort || true
+              exit 1
+            fi
+            if git push; then
+              echo "✅ Push uspešan (pokušaj $i)"
+              PUSH_OK=1
+              break
+            fi
+            echo "⚠️ Push odbijen, čekam 15s..."
+            sleep 15
+          done
+          if [ "$PUSH_OK" -ne 1 ]; then
+            echo "❌ Push nije uspeo posle 3 pokušaja"
+            exit 1
+          fi
 
       - name: Mirror u stare repoe
         env:
