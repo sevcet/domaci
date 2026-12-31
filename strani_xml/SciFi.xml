@@ -280,6 +280,38 @@
         </available_audio>
     </movie>
     <movie>
+        <title>TRANSFORMERS 2024: Bumblebee</title>
+        <year>2024</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/S7oGBnEmJR0/0.jpg</imageUrl>
+        <videoId>S7oGBnEmJR0</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>th</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de-DE</audio>
+            <audio>en</audio>
+            <audio>en-US</audio>
+            <audio>es-US</audio>
+            <audio>fr-FR</audio>
+            <audio>id</audio>
+            <audio>pt-BR</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>SUPERMAN 2024: Justice League</title>
         <year>2024</year>
         <genre>SciFi</genre>
@@ -329,38 +361,6 @@
             <audio>ta</audio>
             <audio>te</audio>
             <audio>uk</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>TRANSFORMERS 2024: Bumblebee</title>
-        <year>2024</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/S7oGBnEmJR0/0.jpg</imageUrl>
-        <videoId>S7oGBnEmJR0</videoId>
-        <available_subtitles>
-            <sub>de</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>id</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>th</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>de-DE</audio>
-            <audio>en</audio>
-            <audio>en-US</audio>
-            <audio>es-US</audio>
-            <audio>fr-FR</audio>
-            <audio>id</audio>
-            <audio>pt-BR</audio>
         </available_audio>
     </movie>
     <movie>
@@ -1093,6 +1093,67 @@
         </available_audio>
     </movie>
     <movie>
+        <title>AVATAR 2026: The Last World</title>
+        <year>2026</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/zeXzexqykSI/0.jpg</imageUrl>
+        <videoId>zeXzexqykSI</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fi</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>sk</sub>
+            <sub>sl</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>uk</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>ar</audio>
+            <audio>bn</audio>
+            <audio>de-DE</audio>
+            <audio>en-US</audio>
+            <audio>es-US</audio>
+            <audio>fr-FR</audio>
+            <audio>hi</audio>
+            <audio>id</audio>
+            <audio>it</audio>
+            <audio>iw</audio>
+            <audio>ko</audio>
+            <audio>ml</audio>
+            <audio>nl-NL</audio>
+            <audio>pa</audio>
+            <audio>pl</audio>
+            <audio>pt-BR</audio>
+            <audio>ta</audio>
+            <audio>te</audio>
+            <audio>uk</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>HARRY POTTER 2025: Dragon</title>
         <year>2025</year>
         <genre>SciFi</genre>
@@ -1199,67 +1260,6 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>AVATAR 2026: The Last World</title>
-        <year>2026</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/zeXzexqykSI/0.jpg</imageUrl>
-        <videoId>zeXzexqykSI</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>cs</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>es</sub>
-            <sub>fi</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>sk</sub>
-            <sub>sl</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>uk</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>ar</audio>
-            <audio>bn</audio>
-            <audio>de-DE</audio>
-            <audio>en-US</audio>
-            <audio>es-US</audio>
-            <audio>fr-FR</audio>
-            <audio>hi</audio>
-            <audio>id</audio>
-            <audio>it</audio>
-            <audio>iw</audio>
-            <audio>ko</audio>
-            <audio>ml</audio>
-            <audio>nl-NL</audio>
-            <audio>pa</audio>
-            <audio>pl</audio>
-            <audio>pt-BR</audio>
-            <audio>ta</audio>
-            <audio>te</audio>
-            <audio>uk</audio>
         </available_audio>
     </movie>
     <movie>
@@ -1527,6 +1527,48 @@
         </available_audio>
     </movie>
     <movie>
+        <title>SUPERMAN 2026: Justice League</title>
+        <year>2026</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/PqKgJK9dsJo/0.jpg</imageUrl>
+        <videoId>PqKgJK9dsJo</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fi</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>sk</sub>
+            <sub>sl</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Watch the Skies</title>
         <year>2022</year>
         <genre>SciFi</genre>
@@ -1571,48 +1613,6 @@
             <audio>default</audio>
             <audio>en</audio>
             <audio>fr</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>SUPERMAN 2026: Justice League</title>
-        <year>2026</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/PqKgJK9dsJo/0.jpg</imageUrl>
-        <videoId>PqKgJK9dsJo</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>cs</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>es</sub>
-            <sub>fi</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>sk</sub>
-            <sub>sl</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -1669,6 +1669,48 @@
         </available_audio>
     </movie>
     <movie>
+        <title>ALIEN VS PREDATOR 2026: Romulus</title>
+        <year>2026</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/a8Ee0DkEBjU/0.jpg</imageUrl>
+        <videoId>a8Ee0DkEBjU</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fi</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>sk</sub>
+            <sub>sl</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Warlock III: The End of Innocence</title>
         <year>1999</year>
         <genre>SciFi</genre>
@@ -1720,48 +1762,6 @@
             <audio>es-419</audio>
             <audio>pt</audio>
             <audio>es</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>ALIEN VS PREDATOR 2026: Romulus</title>
-        <year>2026</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/a8Ee0DkEBjU/0.jpg</imageUrl>
-        <videoId>a8Ee0DkEBjU</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>cs</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>es</sub>
-            <sub>fi</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>sk</sub>
-            <sub>sl</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -1990,6 +1990,49 @@
         </available_audio>
     </movie>
     <movie>
+        <title>SPIDER-MAN 2026: Avengers</title>
+        <year>2026</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/grEYBHChrBI/0.jpg</imageUrl>
+        <videoId>grEYBHChrBI</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fi</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>sk</sub>
+            <sub>sl</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>uk</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>JOKER 2024: Harley Quinn</title>
         <year>2024</year>
         <genre>SciFi</genre>
@@ -2039,49 +2082,6 @@
             <sub>id</sub>
             <sub>pt</sub>
             <sub>th</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>SPIDER-MAN 2026: Avengers</title>
-        <year>2026</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/grEYBHChrBI/0.jpg</imageUrl>
-        <videoId>grEYBHChrBI</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>cs</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>es</sub>
-            <sub>fi</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>sk</sub>
-            <sub>sl</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>uk</sub>
-            <sub>zh</sub>
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
@@ -2623,13 +2623,13 @@
         </available_audio>
     </movie>
     <movie>
-        <title>AVENGERS 2026 Doctor Doom</title>
+        <title>SUPERMAN 2026: Man of Steel</title>
         <year>2026</year>
         <genre>SciFi</genre>
         <type>film</type>
         <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/xgvdmMFAY24/0.jpg</imageUrl>
-        <videoId>xgvdmMFAY24</videoId>
+        <imageUrl>https://img.youtube.com/vi/Eiv9tSGSylY/0.jpg</imageUrl>
+        <videoId>Eiv9tSGSylY</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -2666,13 +2666,13 @@
         </available_audio>
     </movie>
     <movie>
-        <title>SUPERMAN 2026: Man of Steel</title>
+        <title>AVENGERS 2026 Doctor Doom</title>
         <year>2026</year>
         <genre>SciFi</genre>
         <type>film</type>
         <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/Eiv9tSGSylY/0.jpg</imageUrl>
-        <videoId>Eiv9tSGSylY</videoId>
+        <imageUrl>https://img.youtube.com/vi/xgvdmMFAY24/0.jpg</imageUrl>
+        <videoId>xgvdmMFAY24</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -3620,24 +3620,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Witchville</title>
-        <year>2010</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>When Prince Malachy returns to his father’s kingdom after the Crusades his first impression is that a bad harvest is the reason that the villagers are sick and hungry. But all is not as it seems and a stranger to the village, warns the new king that a dark force is the cause of their ills.</description>
-        <imageUrl>https://img.youtube.com/vi/QF3bQH6ToQM/0.jpg</imageUrl>
-        <videoId>QF3bQH6ToQM</videoId>
-        <available_subtitles>
-            <sub>en</sub>
-            <sub>fr</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-            <audio>en</audio>
-            <audio>fr</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>AVATAR 3 2026: The Fire</title>
         <year>2026</year>
         <genre>SciFi</genre>
@@ -3719,6 +3701,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Witchville</title>
+        <year>2010</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>When Prince Malachy returns to his father’s kingdom after the Crusades his first impression is that a bad harvest is the reason that the villagers are sick and hungry. But all is not as it seems and a stranger to the village, warns the new king that a dark force is the cause of their ills.</description>
+        <imageUrl>https://img.youtube.com/vi/QF3bQH6ToQM/0.jpg</imageUrl>
+        <videoId>QF3bQH6ToQM</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>
@@ -3811,6 +3811,21 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Ebirah, Horror of the Deep</title>
+        <year>1966</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Searching for his brother, Ryota stows away on a boat belonging to a criminal alongside two other teenagers. The group shipwrecks on Letchi island and discover the Infant Island natives have been enslaved by a terrorist organization controlling a crustacean monster. Finding a sleeping Godzilla, they decide to awaken him to defeat the terrorists and liberate the natives.</description>
+        <imageUrl>https://img.youtube.com/vi/dlfPxxqf8AI/0.jpg</imageUrl>
+        <videoId>dlfPxxqf8AI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>hi</audio>
         </available_audio>
     </movie>
     <movie>
@@ -3924,21 +3939,6 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Ebirah, Horror of the Deep</title>
-        <year>1966</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>Searching for his brother, Ryota stows away on a boat belonging to a criminal alongside two other teenagers. The group shipwrecks on Letchi island and discover the Infant Island natives have been enslaved by a terrorist organization controlling a crustacean monster. Finding a sleeping Godzilla, they decide to awaken him to defeat the terrorists and liberate the natives.</description>
-        <imageUrl>https://img.youtube.com/vi/dlfPxxqf8AI/0.jpg</imageUrl>
-        <videoId>dlfPxxqf8AI</videoId>
-        <available_subtitles>
-            <sub>en</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>hi</audio>
         </available_audio>
     </movie>
     <movie>
@@ -4482,6 +4482,101 @@
         </available_audio>
     </movie>
     <movie>
+        <title>2026 Fantasy: Dwarf Enters a Giant's Cave, Clever Escape Angers Olympus!</title>
+        <year>2026</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/xt9Oat8UZBs/0.jpg</imageUrl>
+        <videoId>xt9Oat8UZBs</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Return of the Six-Million-Dollar Man and the Bionic Woman</title>
+        <year>1987</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Ten years after his retirement from the government, Colonel Steve Austin must again team up with Jaime Sommers to stop a terrorist group. Complicating matters for Austin are his estranged son Michael, who struggles for his father's acceptance as he graduates from flight school, and Jaime, who must cope with her and Steve's past. When Michael is severely injured in a crash, Steve must make the same decision about fitting him with bionics that he had to make with Jaime years ago after her accident.</description>
+        <imageUrl>https://img.youtube.com/vi/J24GEelnFLE/0.jpg</imageUrl>
+        <videoId>J24GEelnFLE</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>PIRATES OF THE CARIBBEAN 2024: Jack Sparrow</title>
         <year>2024</year>
         <genre>SciFi</genre>
@@ -4499,40 +4594,6 @@
             <sub>fr</sub>
             <sub>hi</sub>
             <sub>id</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>GLADIATOR 2024: Rome</title>
-        <year>2024</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/EIxKRcNbbKY/0.jpg</imageUrl>
-        <videoId>EIxKRcNbbKY</videoId>
-        <available_subtitles>
-            <sub>cs</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fi</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>id</sub>
-            <sub>it</sub>
             <sub>ja</sub>
             <sub>ko</sub>
             <sub>nl</sub>
@@ -4592,24 +4653,22 @@
         </available_audio>
     </movie>
     <movie>
-        <title>THE TERMINATOR 2025: Robot</title>
-        <year>2025</year>
+        <title>GLADIATOR 2024: Rome</title>
+        <year>2024</year>
         <genre>SciFi</genre>
         <type>film</type>
         <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/L_O7vMBLxkw/0.jpg</imageUrl>
-        <videoId>L_O7vMBLxkw</videoId>
+        <imageUrl>https://img.youtube.com/vi/EIxKRcNbbKY/0.jpg</imageUrl>
+        <videoId>EIxKRcNbbKY</videoId>
         <available_subtitles>
             <sub>cs</sub>
             <sub>da</sub>
             <sub>de</sub>
-            <sub>el</sub>
             <sub>en</sub>
             <sub>es</sub>
             <sub>fi</sub>
             <sub>fr</sub>
             <sub>hi</sub>
-            <sub>hu</sub>
             <sub>id</sub>
             <sub>it</sub>
             <sub>ja</sub>
@@ -4621,57 +4680,10 @@
             <sub>ro</sub>
             <sub>sv</sub>
             <sub>th</sub>
-            <sub>tr</sub>
             <sub>zh</sub>
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>2026 Fantasy: Dwarf Enters a Giant's Cave, Clever Escape Angers Olympus!</title>
-        <year>2026</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/xt9Oat8UZBs/0.jpg</imageUrl>
-        <videoId>xt9Oat8UZBs</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>cs</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>es</sub>
-            <sub>fi</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>km</sub>
-            <sub>ko</sub>
-            <sub>ms</sub>
-            <sub>my</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -4717,52 +4729,40 @@
         </available_audio>
     </movie>
     <movie>
-        <title>The Return of the Six-Million-Dollar Man and the Bionic Woman</title>
-        <year>1987</year>
+        <title>THE TERMINATOR 2025: Robot</title>
+        <year>2025</year>
         <genre>SciFi</genre>
         <type>film</type>
-        <description>Ten years after his retirement from the government, Colonel Steve Austin must again team up with Jaime Sommers to stop a terrorist group. Complicating matters for Austin are his estranged son Michael, who struggles for his father's acceptance as he graduates from flight school, and Jaime, who must cope with her and Steve's past. When Michael is severely injured in a crash, Steve must make the same decision about fitting him with bionics that he had to make with Jaime years ago after her accident.</description>
-        <imageUrl>https://img.youtube.com/vi/J24GEelnFLE/0.jpg</imageUrl>
-        <videoId>J24GEelnFLE</videoId>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/L_O7vMBLxkw/0.jpg</imageUrl>
+        <videoId>L_O7vMBLxkw</videoId>
         <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
+            <sub>cs</sub>
             <sub>da</sub>
             <sub>de</sub>
             <sub>el</sub>
             <sub>en</sub>
             <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
+            <sub>fi</sub>
             <sub>fr</sub>
             <sub>hi</sub>
-            <sub>hr</sub>
             <sub>hu</sub>
             <sub>id</sub>
             <sub>it</sub>
-            <sub>iw</sub>
             <sub>ja</sub>
-            <sub>jv</sub>
             <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
             <sub>nl</sub>
             <sub>no</sub>
             <sub>pl</sub>
             <sub>pt</sub>
             <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
             <sub>sv</sub>
             <sub>th</sub>
             <sub>tr</sub>
-            <sub>vi</sub>
             <sub>zh</sub>
         </available_subtitles>
         <available_audio>
-            <audio>default</audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -4910,13 +4910,13 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Humanity's End</title>
-        <year>2008</year>
+        <title>Winter: Battleground</title>
+        <year>2026</year>
         <genre>SciFi</genre>
         <type>film</type>
-        <description>The year is 3313. Mankind is being systematically massacred throughout the galaxy by an invading species. All hope is lost until the last strand of pure human DNA is found on a remote planet in the far reaches of the galaxy. Now, an epic battle will be waged across time and space to save and protect the last of the human race.</description>
-        <imageUrl>https://img.youtube.com/vi/Jlgrfgy2vPQ/0.jpg</imageUrl>
-        <videoId>Jlgrfgy2vPQ</videoId>
+        <description>Hunted by an AI-controlled regime, a rogue soldier hiding in the forest must outfight elite assassins, cybernetic soldiers, and corrupted machines to stop an artificial intelligence from seizing total control of America.</description>
+        <imageUrl>https://img.youtube.com/vi/-1JFfwHW9ek/0.jpg</imageUrl>
+        <videoId>-1JFfwHW9ek</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -4959,13 +4959,13 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Winter: Battleground</title>
-        <year>2026</year>
+        <title>Humanity's End</title>
+        <year>2008</year>
         <genre>SciFi</genre>
         <type>film</type>
-        <description>Hunted by an AI-controlled regime, a rogue soldier hiding in the forest must outfight elite assassins, cybernetic soldiers, and corrupted machines to stop an artificial intelligence from seizing total control of America.</description>
-        <imageUrl>https://img.youtube.com/vi/-1JFfwHW9ek/0.jpg</imageUrl>
-        <videoId>-1JFfwHW9ek</videoId>
+        <description>The year is 3313. Mankind is being systematically massacred throughout the galaxy by an invading species. All hope is lost until the last strand of pure human DNA is found on a remote planet in the far reaches of the galaxy. Now, an epic battle will be waged across time and space to save and protect the last of the human race.</description>
+        <imageUrl>https://img.youtube.com/vi/Jlgrfgy2vPQ/0.jpg</imageUrl>
+        <videoId>Jlgrfgy2vPQ</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -5456,6 +5456,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Garrison7: War Is Coming</title>
+        <year>Nedostupno</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>When an elite special forces commander accidentally uncovers an insidious military conspiracy, his family is brutally murdered. Now the target of an intergalactic manhunt, they will stop at nothing to silence him.</description>
+        <imageUrl>https://img.youtube.com/vi/sRpxhSFBnSk/0.jpg</imageUrl>
+        <videoId>sRpxhSFBnSk</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>WORLD OF WARCRAFT 2025</title>
         <year>2025</year>
         <genre>SciFi</genre>
@@ -5799,55 +5848,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Garrison7: War Is Coming</title>
-        <year>Nedostupno</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>When an elite special forces commander accidentally uncovers an insidious military conspiracy, his family is brutally murdered. Now the target of an intergalactic manhunt, they will stop at nothing to silence him.</description>
-        <imageUrl>https://img.youtube.com/vi/sRpxhSFBnSk/0.jpg</imageUrl>
-        <videoId>sRpxhSFBnSk</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>Jane Birkin -1968 - Wonderwall - Let your mind wander through psychedelic Beatles-scored fantasy</title>
         <year>2026</year>
         <genre>SciFi</genre>
@@ -5962,48 +5962,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>DIABLO 2025: Paladin</title>
-        <year>2025</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/F1F3_fb-TdM/0.jpg</imageUrl>
-        <videoId>F1F3_fb-TdM</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>cs</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>es</sub>
-            <sub>fi</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>sk</sub>
-            <sub>sl</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>Faun</title>
         <year>Nedostupno</year>
         <genre>SciFi</genre>
@@ -6050,6 +6008,48 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>DIABLO 2025: Paladin</title>
+        <year>2025</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/F1F3_fb-TdM/0.jpg</imageUrl>
+        <videoId>F1F3_fb-TdM</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>es</sub>
+            <sub>fi</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>sk</sub>
+            <sub>sl</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -6518,6 +6518,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Quiet Hour</title>
+        <year>2026</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>"The Quiet Hour" is a gripping, intimate drama set over the course of one relentless night shift in an NHS hospital, where overworked nurse Riya battles exhaustion, guilt, and the ghosts of past mistakes while caring for her patients. As she juggles a collapsing system, an understaffed ward, and a stream of emergencies—from dying patients to Fred, a combative amputee, and a medical error that nearly costs a life—her professional composure begins to fracture. Haunted by the memory of a young girl she couldn’t save and the growing distance from her teenage daughter, Riya’s night spirals into a raw reckoning with compassion, burnout, and the quiet heroism that holds the health service together.</description>
+        <imageUrl>https://img.youtube.com/vi/f5mN4rxSX5Y/0.jpg</imageUrl>
+        <videoId>f5mN4rxSX5Y</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Paperhouse</title>
         <year>1988</year>
         <genre>SciFi</genre>
@@ -6843,55 +6892,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>The Quiet Hour</title>
-        <year>2026</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>"The Quiet Hour" is a gripping, intimate drama set over the course of one relentless night shift in an NHS hospital, where overworked nurse Riya battles exhaustion, guilt, and the ghosts of past mistakes while caring for her patients. As she juggles a collapsing system, an understaffed ward, and a stream of emergencies—from dying patients to Fred, a combative amputee, and a medical error that nearly costs a life—her professional composure begins to fracture. Haunted by the memory of a young girl she couldn’t save and the growing distance from her teenage daughter, Riya’s night spirals into a raw reckoning with compassion, burnout, and the quiet heroism that holds the health service together.</description>
-        <imageUrl>https://img.youtube.com/vi/f5mN4rxSX5Y/0.jpg</imageUrl>
-        <videoId>f5mN4rxSX5Y</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>SUPERMAN 2025: Doomsday</title>
         <year>2025</year>
         <genre>SciFi</genre>
@@ -7004,22 +7004,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Revolt</title>
-        <year>2017</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>The story of humankind's last stand against a cataclysmic alien invasion. Set in the war-ravaged African countryside, a U.S. soldier and a French foreign aid worker team up to survive the alien onslaught. Their bond will be tested as they search for refuge across a crumbling world.</description>
-        <imageUrl>https://img.youtube.com/vi/I6t8L9OTPxw/0.jpg</imageUrl>
-        <videoId>I6t8L9OTPxw</videoId>
-        <available_subtitles>
-            <sub>en</sub>
-            <sub>fr</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>Wil Wheaton</title>
         <year>2024</year>
         <genre>SciFi</genre>
@@ -7068,6 +7052,53 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Revolt</title>
+        <year>2017</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>The story of humankind's last stand against a cataclysmic alien invasion. Set in the war-ravaged African countryside, a U.S. soldier and a French foreign aid worker team up to survive the alien onslaught. Their bond will be tested as they search for refuge across a crumbling world.</description>
+        <imageUrl>https://img.youtube.com/vi/I6t8L9OTPxw/0.jpg</imageUrl>
+        <videoId>I6t8L9OTPxw</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Imitation Girl</title>
+        <year>2017</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>A mysterious young woman materializes in the middle of the southwestern desert, where each step teaches her about her new world and her new body. As she assumes her new life, she discovers she has a twin with whom she shares more than just an outward appearance.</description>
+        <imageUrl>https://img.youtube.com/vi/Y_UrJxYSjz4/0.jpg</imageUrl>
+        <videoId>Y_UrJxYSjz4</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>sw</sub>
+            <sub>te</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -7191,6 +7222,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Retro Apocalypse</title>
+        <year>2026</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/6hrUySTXcUk/0.jpg</imageUrl>
+        <videoId>6hrUySTXcUk</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Across the outback, a legend returns to rule the night</title>
         <year>2025</year>
         <genre>SciFi</genre>
@@ -7287,6 +7367,55 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Planet Dune</title>
+        <year>2021</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>A crew on a mission to rescue a marooned base on a desert planet turns deadly when the crew finds themselves hunted and attacked by the planet’s apex predators: giant sand worms.</description>
+        <imageUrl>https://img.youtube.com/vi/qDQAMOOncnE/0.jpg</imageUrl>
+        <videoId>qDQAMOOncnE</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -7455,6 +7584,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>After She's Gone</title>
+        <year>2018</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>When their only daughter suddenly dies, a grieving mother and father are forced to confront their once competitive relationship over her - and their failing relationship with each other.</description>
+        <imageUrl>https://img.youtube.com/vi/X0wwOUzDI0o/0.jpg</imageUrl>
+        <videoId>X0wwOUzDI0o</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Escaping the Wilderness</title>
         <year>2025</year>
         <genre>SciFi</genre>
@@ -7501,23 +7679,6 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Mongolischer Todeswurm</title>
-        <year>2026</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/WdKkH4Z5FEI/0.jpg</imageUrl>
-        <videoId>WdKkH4Z5FEI</videoId>
-        <available_subtitles>
-            <sub>de</sub>
-            <sub>en</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>de</audio>
-            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -7570,51 +7731,19 @@
         </available_audio>
     </movie>
     <movie>
-        <title>After She's Gone</title>
-        <year>2018</year>
+        <title>Mongolischer Todeswurm</title>
+        <year>2026</year>
         <genre>SciFi</genre>
         <type>film</type>
-        <description>When their only daughter suddenly dies, a grieving mother and father are forced to confront their once competitive relationship over her - and their failing relationship with each other.</description>
-        <imageUrl>https://img.youtube.com/vi/X0wwOUzDI0o/0.jpg</imageUrl>
-        <videoId>X0wwOUzDI0o</videoId>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/WdKkH4Z5FEI/0.jpg</imageUrl>
+        <videoId>WdKkH4Z5FEI</videoId>
         <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
             <sub>de</sub>
-            <sub>el</sub>
             <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
         </available_subtitles>
         <available_audio>
+            <audio>de</audio>
             <audio>en</audio>
         </available_audio>
     </movie>
@@ -7787,6 +7916,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Darken</title>
+        <year>2017</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Darken is set in a bizarre, mysterious, and violent unknown world with danger and death around every corner. After a young woman is accosted by a dying warrior in the middle of the street, a bizarre incantation propels her into the realm of Darken - a violent prison-like world of labyrinthine rooms, interconnected with no apparent rhyme or reason and no way of escape. As she fights for survival within this brutal place, she finds allies who are rebelling against the rule of a self-appointed religious despot who demands allegiance to an all-powerful god called "Mother Darken." Eve and her allies must fight with everything they have if they are to have any hope of surviving the horrors Darken has in store for them.</description>
+        <imageUrl>https://img.youtube.com/vi/jhc-mDYc99I/0.jpg</imageUrl>
+        <videoId>jhc-mDYc99I</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>2001: A Space Odyssey</title>
         <year>1968</year>
         <genre>SciFi</genre>
@@ -7928,55 +8106,6 @@
             <sub>su</sub>
             <sub>sv</sub>
             <sub>th</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Darken</title>
-        <year>2017</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>Darken is set in a bizarre, mysterious, and violent unknown world with danger and death around every corner. After a young woman is accosted by a dying warrior in the middle of the street, a bizarre incantation propels her into the realm of Darken - a violent prison-like world of labyrinthine rooms, interconnected with no apparent rhyme or reason and no way of escape. As she fights for survival within this brutal place, she finds allies who are rebelling against the rule of a self-appointed religious despot who demands allegiance to an all-powerful god called "Mother Darken." Eve and her allies must fight with everything they have if they are to have any hope of surviving the horrors Darken has in store for them.</description>
-        <imageUrl>https://img.youtube.com/vi/jhc-mDYc99I/0.jpg</imageUrl>
-        <videoId>jhc-mDYc99I</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
         </available_subtitles>
@@ -8247,37 +8376,6 @@
             <sub>sv</sub>
             <sub>th</sub>
             <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Imitation Girl</title>
-        <year>2017</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>A mysterious young woman materializes in the middle of the southwestern desert, where each step teaches her about her new world and her new body. As she assumes her new life, she discovers she has a twin with whom she shares more than just an outward appearance.</description>
-        <imageUrl>https://img.youtube.com/vi/Y_UrJxYSjz4/0.jpg</imageUrl>
-        <videoId>Y_UrJxYSjz4</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>de</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>pt</sub>
-            <sub>ru</sub>
-            <sub>sw</sub>
-            <sub>te</sub>
             <sub>vi</sub>
             <sub>zh</sub>
         </available_subtitles>
@@ -9057,6 +9155,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Amazonian Curse</title>
+        <year>2026</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/6ZisHUVM45k/0.jpg</imageUrl>
+        <videoId>6ZisHUVM45k</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Space Rage</title>
         <year>1985</year>
         <genre>SciFi</genre>
@@ -9106,13 +9253,13 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Amazonian Curse</title>
+        <title>Locked in Space</title>
         <year>2026</year>
         <genre>SciFi</genre>
         <type>film</type>
         <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/6ZisHUVM45k/0.jpg</imageUrl>
-        <videoId>6ZisHUVM45k</videoId>
+        <imageUrl>https://img.youtube.com/vi/luS_lcHBCUk/0.jpg</imageUrl>
+        <videoId>luS_lcHBCUk</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -9203,55 +9350,6 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Locked in Space</title>
-        <year>2026</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/luS_lcHBCUk/0.jpg</imageUrl>
-        <videoId>luS_lcHBCUk</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -10087,55 +10185,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Retro Apocalypse</title>
-        <year>2026</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/6hrUySTXcUk/0.jpg</imageUrl>
-        <videoId>6hrUySTXcUk</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>National Geographic - Chinas Frozen Desert</title>
         <year>Nedostupno</year>
         <genre>SciFi</genre>
@@ -10526,6 +10575,104 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Restart the Earth</title>
+        <year>2021</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>When a drug to replicate plant cells creates a sentient form of flower, the planet is over taken by flora and humankind is depleted. A Chinese task force, a widowed father and his young daughter fight to survive in a mission to inject an antidote to the core of the plants to reverse their growth.</description>
+        <imageUrl>https://img.youtube.com/vi/C1zN-5LU9Q4/0.jpg</imageUrl>
+        <videoId>C1zN-5LU9Q4</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Gifted Hands: The Ben Carson Story</title>
+        <year>2009</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Gifted Hands: The Ben Carson Story is a movie based on the life story of world-renowned neurosurgeon Ben Carson from 1961 to 1987.</description>
+        <imageUrl>https://img.youtube.com/vi/34vk2gV2fao/0.jpg</imageUrl>
+        <videoId>34vk2gV2fao</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Mia and the Dragon Princess A heart of pirates, an iron fist !</title>
         <year>2025</year>
         <genre>SciFi</genre>
@@ -10709,55 +10856,6 @@
             <sub>hr</sub>
             <sub>hu</sub>
             <sub>pl</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Restart the Earth</title>
-        <year>2021</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>When a drug to replicate plant cells creates a sentient form of flower, the planet is over taken by flora and humankind is depleted. A Chinese task force, a widowed father and his young daughter fight to survive in a mission to inject an antidote to the core of the plants to reverse their growth.</description>
-        <imageUrl>https://img.youtube.com/vi/C1zN-5LU9Q4/0.jpg</imageUrl>
-        <videoId>C1zN-5LU9Q4</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -11109,6 +11207,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Maze Runner: The Death Cure</title>
+        <year>2018</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Thomas leads his group of escaped Gladers on their final and most dangerous mission yet. To save their friends, they must break into the legendary Last City, a WCKD-controlled labyrinth that may turn out to be the deadliest maze of all. Anyone who makes it out alive will get answers to the questions the Gladers have been asking since they first arrived in the maze.</description>
+        <imageUrl>https://img.youtube.com/vi/BWF9HypmC1o/0.jpg</imageUrl>
+        <videoId>BWF9HypmC1o</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Scavenger Zone</title>
         <year>2026</year>
         <genre>SciFi</genre>
@@ -11334,21 +11481,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Queen of the Damned</title>
-        <year>2002</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>Vampire Lestat awakens from his slumber and becomes a rock star. But chaos strikes when his music awakens Akasha, the vampire queen, who may not rest until she makes Lestat her new king.</description>
-        <imageUrl>https://img.youtube.com/vi/4hb1aDKenlw/0.jpg</imageUrl>
-        <videoId>4hb1aDKenlw</videoId>
-        <available_subtitles>
-            <sub>en</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>Polaris</title>
         <year>2017</year>
         <genre>SciFi</genre>
@@ -11395,6 +11527,21 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Queen of the Damned</title>
+        <year>2002</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Vampire Lestat awakens from his slumber and becomes a rock star. But chaos strikes when his music awakens Akasha, the vampire queen, who may not rest until she makes Lestat her new king.</description>
+        <imageUrl>https://img.youtube.com/vi/4hb1aDKenlw/0.jpg</imageUrl>
+        <videoId>4hb1aDKenlw</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -11502,55 +11649,6 @@
         <description>It's millennium eve. At the stroke of midnight, the Y2K computer bug kicks in, causing widespread chaos in the U.S.</description>
         <imageUrl>https://img.youtube.com/vi/tcgBG3Adhc4/0.jpg</imageUrl>
         <videoId>tcgBG3Adhc4</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Planet Dune</title>
-        <year>2021</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>A crew on a mission to rescue a marooned base on a desert planet turns deadly when the crew finds themselves hunted and attacked by the planet’s apex predators: giant sand worms.</description>
-        <imageUrl>https://img.youtube.com/vi/qDQAMOOncnE/0.jpg</imageUrl>
-        <videoId>qDQAMOOncnE</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -11729,6 +11827,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Angel of Vengeance: The Female Hamlet</title>
+        <year>1976</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Hamlet returns home from drama school in United States, after the cold-blooded assassination of her father by her uncle, who has married Hamlet’s mother. After seeing her father’s ghost, Hamlet decides to feign insanity, in order to get to the truth.</description>
+        <imageUrl>https://img.youtube.com/vi/4wx7ygLs9po/0.jpg</imageUrl>
+        <videoId>4wx7ygLs9po</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Cyber Rebellion</title>
         <year>2026</year>
         <genre>SciFi</genre>
@@ -11778,13 +11925,13 @@
         </available_audio>
     </movie>
     <movie>
-        <title>The Angel of Vengeance: The Female Hamlet</title>
-        <year>1976</year>
+        <title>Saturnalia</title>
+        <year>2022</year>
         <genre>SciFi</genre>
         <type>film</type>
-        <description>Hamlet returns home from drama school in United States, after the cold-blooded assassination of her father by her uncle, who has married Hamlet’s mother. After seeing her father’s ghost, Hamlet decides to feign insanity, in order to get to the truth.</description>
-        <imageUrl>https://img.youtube.com/vi/4wx7ygLs9po/0.jpg</imageUrl>
-        <videoId>4wx7ygLs9po</videoId>
+        <description>A cave-girl from outer space wreaks havoc after she is brought to life by a top secret super-weapon that transforms drawings into real people.</description>
+        <imageUrl>https://img.youtube.com/vi/JJ0dLXxkod4/0.jpg</imageUrl>
+        <videoId>JJ0dLXxkod4</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -11873,55 +12020,6 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Saturnalia</title>
-        <year>2022</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>A cave-girl from outer space wreaks havoc after she is brought to life by a top secret super-weapon that transforms drawings into real people.</description>
-        <imageUrl>https://img.youtube.com/vi/JJ0dLXxkod4/0.jpg</imageUrl>
-        <videoId>JJ0dLXxkod4</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -12086,6 +12184,55 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>VICTORIA DE MARE</title>
+        <year>2026</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/Sce1yPPf42U/0.jpg</imageUrl>
+        <videoId>Sce1yPPf42U</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -12524,55 +12671,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Maze Runner: The Death Cure</title>
-        <year>2018</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>Thomas leads his group of escaped Gladers on their final and most dangerous mission yet. To save their friends, they must break into the legendary Last City, a WCKD-controlled labyrinth that may turn out to be the deadliest maze of all. Anyone who makes it out alive will get answers to the questions the Gladers have been asking since they first arrived in the maze.</description>
-        <imageUrl>https://img.youtube.com/vi/BWF9HypmC1o/0.jpg</imageUrl>
-        <videoId>BWF9HypmC1o</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>The Invisible Maniac</title>
         <year>1990</year>
         <genre>SciFi</genre>
@@ -12853,55 +12951,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Gifted Hands: The Ben Carson Story</title>
-        <year>2009</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>Gifted Hands: The Ben Carson Story is a movie based on the life story of world-renowned neurosurgeon Ben Carson from 1961 to 1987.</description>
-        <imageUrl>https://img.youtube.com/vi/34vk2gV2fao/0.jpg</imageUrl>
-        <videoId>34vk2gV2fao</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>Master Face Changer: Awaken from a Nightmare</title>
         <year>2021</year>
         <genre>SciFi</genre>
@@ -12948,55 +12997,6 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>VICTORIA DE MARE</title>
-        <year>2026</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/Sce1yPPf42U/0.jpg</imageUrl>
-        <videoId>Sce1yPPf42U</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>cs</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fi</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>sr</sub>
-            <sub>sv</sub>
-            <sub>sw</sub>
-            <sub>te</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -13053,6 +13053,55 @@
         <description>Nema opisa.</description>
         <imageUrl>https://img.youtube.com/vi/zR5xELLjeXg/0.jpg</imageUrl>
         <videoId>zR5xELLjeXg</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Drowning of Arthur Braxton</title>
+        <year>2021</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>When an awkward, heavily bullied schoolboy from a dysfunctional home discovers a beautiful water nymph hiding in an abandoned Edwardian bathhouse, he must confront his own personal demons in order to save them both from the depraved custodian who keeps the enchanted waters alive with the ritual sacrifice of children.</description>
+        <imageUrl>https://img.youtube.com/vi/bq7FtVYCs3U/0.jpg</imageUrl>
+        <videoId>bq7FtVYCs3U</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -13215,55 +13264,6 @@
         <videoId>q7JVHwHKQT8</videoId>
         <available_subtitles>
             <sub>en</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>The Drowning of Arthur Braxton</title>
-        <year>2021</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>When an awkward, heavily bullied schoolboy from a dysfunctional home discovers a beautiful water nymph hiding in an abandoned Edwardian bathhouse, he must confront his own personal demons in order to save them both from the depraved custodian who keeps the enchanted waters alive with the ritual sacrifice of children.</description>
-        <imageUrl>https://img.youtube.com/vi/bq7FtVYCs3U/0.jpg</imageUrl>
-        <videoId>bq7FtVYCs3U</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -13594,47 +13594,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>We Three Kings</title>
-        <year>2024</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>A fantasy-adventure spin on the journey of the three Magi, as they follow a mysterious star and encounter grave danger along the way.</description>
-        <imageUrl>https://img.youtube.com/vi/SfkLuPJH-tk/0.jpg</imageUrl>
-        <videoId>SfkLuPJH-tk</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>2026 Fantasy Epic: Savage Stone Monsters Invade Oz, The Witch Queen Strikes Back!</title>
         <year>2026</year>
         <genre>SciFi</genre>
@@ -13680,26 +13639,41 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Future TX</title>
-        <year>2022</year>
+        <title>We Three Kings</title>
+        <year>2024</year>
         <genre>SciFi</genre>
         <type>film</type>
-        <description>Dylan and Molly get their first mobile phones and immediately they both ring at the same time. When they answer, a Mystery Man (known as Future TX) says he's calling from the future and needs their help. Like, right now. To save the world!</description>
-        <imageUrl>https://img.youtube.com/vi/hrO0JDnZQkQ/0.jpg</imageUrl>
-        <videoId>hrO0JDnZQkQ</videoId>
+        <description>A fantasy-adventure spin on the journey of the three Magi, as they follow a mysterious star and encounter grave danger along the way.</description>
+        <imageUrl>https://img.youtube.com/vi/SfkLuPJH-tk/0.jpg</imageUrl>
+        <videoId>SfkLuPJH-tk</videoId>
         <available_subtitles>
             <sub>ar</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
             <sub>de</sub>
+            <sub>el</sub>
             <sub>en</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
             <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
             <sub>id</sub>
             <sub>it</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
             <sub>ms</sub>
             <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
             <sub>pt</sub>
-            <sub>ru</sub>
-            <sub>th</sub>
-            <sub>zh</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -13745,6 +13719,32 @@
             <sub>th</sub>
             <sub>tr</sub>
             <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Future TX</title>
+        <year>2022</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Dylan and Molly get their first mobile phones and immediately they both ring at the same time. When they answer, a Mystery Man (known as Future TX) says he's calling from the future and needs their help. Like, right now. To save the world!</description>
+        <imageUrl>https://img.youtube.com/vi/hrO0JDnZQkQ/0.jpg</imageUrl>
+        <videoId>hrO0JDnZQkQ</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>en</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
             <sub>zh</sub>
         </available_subtitles>
         <available_audio>

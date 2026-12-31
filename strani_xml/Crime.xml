@@ -927,6 +927,101 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Ash &amp; Dust</title>
+        <year>2022</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>The film is set in a small town where two modest couples find themselves caught up in a game of life &amp; death with a vicious gang after the discovery of a mysterious box buried long ago.</description>
+        <imageUrl>https://img.youtube.com/vi/zzidzI6jMks/0.jpg</imageUrl>
+        <videoId>zzidzI6jMks</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Une brillante évasion 2017</title>
+        <year>2023</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/3HYMA4Sgp3A/0.jpg</imageUrl>
+        <videoId>3HYMA4Sgp3A</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sw</sub>
+            <sub>ta</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>uk</sub>
+            <sub>ur</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>You Should Have Killed Me</title>
         <year>2023</year>
         <genre>Crime</genre>
@@ -978,59 +1073,30 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Une brillante évasion 2017</title>
-        <year>2023</year>
+        <title>The Thomas Crown Affair</title>
+        <year>1999</year>
         <genre>Crime</genre>
         <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/3HYMA4Sgp3A/0.jpg</imageUrl>
-        <videoId>3HYMA4Sgp3A</videoId>
+        <description>Bored billionaire executive Thomas Crown decides to plan a robbery and assigns a professional agent with the right information to the job. However, Crown is soon betrayed yet cannot blow his cover as he’s fallen in love.</description>
+        <imageUrl>https://img.youtube.com/vi/0O1eE1Lf5cU/0.jpg</imageUrl>
+        <videoId>0O1eE1Lf5cU</videoId>
         <available_subtitles>
-            <sub>ar</sub>
-            <sub>de</sub>
-            <sub>el</sub>
             <sub>en</sub>
             <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
             <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>sr</sub>
-            <sub>sw</sub>
-            <sub>ta</sub>
-            <sub>te</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>uk</sub>
-            <sub>ur</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
-            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>
-        <title>Ash &amp; Dust</title>
+        <title>A Violent Man</title>
         <year>2022</year>
         <genre>Crime</genre>
         <type>film</type>
-        <description>The film is set in a small town where two modest couples find themselves caught up in a game of life &amp; death with a vicious gang after the discovery of a mysterious box buried long ago.</description>
-        <imageUrl>https://img.youtube.com/vi/zzidzI6jMks/0.jpg</imageUrl>
-        <videoId>zzidzI6jMks</videoId>
+        <description>Steve Mackleson is a dangerous prisoner, incarcerated for double murder in a maximum security prison. We follow, as he navigates his struggle against redemption the system and his inner turmoil, when a young black gang member becomes his unlikely new cell mate and a daughter he has never met, finally requests to meet her estranged father, face to face.</description>
+        <imageUrl>https://img.youtube.com/vi/OQ8vsrxnY-4/0.jpg</imageUrl>
+        <videoId>OQ8vsrxnY-4</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -1067,23 +1133,6 @@
             <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>The Thomas Crown Affair</title>
-        <year>1999</year>
-        <genre>Crime</genre>
-        <type>film</type>
-        <description>Bored billionaire executive Thomas Crown decides to plan a robbery and assigns a professional agent with the right information to the job. However, Crown is soon betrayed yet cannot blow his cover as he’s fallen in love.</description>
-        <imageUrl>https://img.youtube.com/vi/0O1eE1Lf5cU/0.jpg</imageUrl>
-        <videoId>0O1eE1Lf5cU</videoId>
-        <available_subtitles>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fr</sub>
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
@@ -1144,23 +1193,24 @@
         </available_audio>
     </movie>
     <movie>
-        <title>A Violent Man</title>
-        <year>2022</year>
+        <title>MARK RUFFALO</title>
+        <year>2026</year>
         <genre>Crime</genre>
         <type>film</type>
-        <description>Steve Mackleson is a dangerous prisoner, incarcerated for double murder in a maximum security prison. We follow, as he navigates his struggle against redemption the system and his inner turmoil, when a young black gang member becomes his unlikely new cell mate and a daughter he has never met, finally requests to meet her estranged father, face to face.</description>
-        <imageUrl>https://img.youtube.com/vi/OQ8vsrxnY-4/0.jpg</imageUrl>
-        <videoId>OQ8vsrxnY-4</videoId>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/fPRKVFnZYDE/0.jpg</imageUrl>
+        <videoId>fPRKVFnZYDE</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
-            <sub>bn</sub>
+            <sub>cs</sub>
             <sub>da</sub>
             <sub>de</sub>
             <sub>el</sub>
             <sub>en</sub>
             <sub>es</sub>
             <sub>fa</sub>
+            <sub>fi</sub>
             <sub>fil</sub>
             <sub>fr</sub>
             <sub>hi</sub>
@@ -1170,9 +1220,7 @@
             <sub>it</sub>
             <sub>iw</sub>
             <sub>ja</sub>
-            <sub>jv</sub>
             <sub>ko</sub>
-            <sub>ml</sub>
             <sub>ms</sub>
             <sub>nl</sub>
             <sub>no</sub>
@@ -1180,9 +1228,10 @@
             <sub>pt</sub>
             <sub>ro</sub>
             <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
+            <sub>sr</sub>
             <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>te</sub>
             <sub>th</sub>
             <sub>tr</sub>
             <sub>vi</sub>
@@ -1190,6 +1239,8 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+            <audio>es</audio>
+            <audio>ru</audio>
         </available_audio>
     </movie>
     <movie>
@@ -1357,6 +1408,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Highway Killer</title>
+        <year>2022</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>Created in GTA 5 using Rockstar Editor: Detectives in the BCSO pursue a killer that always seems to be one step ahead.</description>
+        <imageUrl>https://img.youtube.com/vi/DdmXz1P8aHE/0.jpg</imageUrl>
+        <videoId>DdmXz1P8aHE</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Criminal Network</title>
         <year>2023</year>
         <genre>Crime</genre>
@@ -1364,6 +1464,57 @@
         <description>Ryan and James, two brothers, leave University parting ways with what seems like a bleak future. Two years pass before James seeks to meet up with Ryan only to find himself swept up in London's organised crime. Uncertainty bewilders them as they try to escape their situation.</description>
         <imageUrl>https://img.youtube.com/vi/wg5LvUSZfDg/0.jpg</imageUrl>
         <videoId>wg5LvUSZfDg</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>ta</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>uk</sub>
+            <sub>ur</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Be Good Or Be Gone Losing it all to survive</title>
+        <year>2024</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/wZ4634kp688/0.jpg</imageUrl>
+        <videoId>wZ4634kp688</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -1476,57 +1627,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Be Good Or Be Gone Losing it all to survive</title>
-        <year>2024</year>
-        <genre>Crime</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/wZ4634kp688/0.jpg</imageUrl>
-        <videoId>wZ4634kp688</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>cs</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fi</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>sr</sub>
-            <sub>sv</sub>
-            <sub>sw</sub>
-            <sub>ta</sub>
-            <sub>te</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>uk</sub>
-            <sub>ur</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>A Charming Killer</title>
         <year>Nedostupno</year>
         <genre>Crime</genre>
@@ -1625,6 +1725,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Death Note Relight 1: Visions of a God</title>
+        <year>2007</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>When rogue shinigami Ryuk leaves his Death Note in the human world, he has no idea how far the one who finds it will take his new-found power. With the Death Note in hand, brilliant high school student Light Yagami vows to rid the world of evil. A recap of Death Note episodes 1–26, with alternate footage.</description>
+        <imageUrl>https://img.youtube.com/vi/vry-qYCXULg/0.jpg</imageUrl>
+        <videoId>vry-qYCXULg</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Hush Little Baby</title>
         <year>2024</year>
         <genre>Crime</genre>
@@ -1671,6 +1820,55 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Vengeance Served Cold</title>
+        <year>2021</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>A 15 year old Madison watched her mother be murdered by a local pimp. As an adult, she takes justice into her own hands to get revenge on her mother's killer.</description>
+        <imageUrl>https://img.youtube.com/vi/uTlGsowWC1c/0.jpg</imageUrl>
+        <videoId>uTlGsowWC1c</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -1723,55 +1921,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Death Note Relight 1: Visions of a God</title>
-        <year>2007</year>
-        <genre>Crime</genre>
-        <type>film</type>
-        <description>When rogue shinigami Ryuk leaves his Death Note in the human world, he has no idea how far the one who finds it will take his new-found power. With the Death Note in hand, brilliant high school student Light Yagami vows to rid the world of evil. A recap of Death Note episodes 1–26, with alternate footage.</description>
-        <imageUrl>https://img.youtube.com/vi/vry-qYCXULg/0.jpg</imageUrl>
-        <videoId>vry-qYCXULg</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>Silent Witness</title>
         <year>2011</year>
         <genre>Crime</genre>
@@ -1784,55 +1933,6 @@
         </available_subtitles>
         <available_audio>
             <audio>fr</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Vengeance Served Cold</title>
-        <year>2021</year>
-        <genre>Crime</genre>
-        <type>film</type>
-        <description>A 15 year old Madison watched her mother be murdered by a local pimp. As an adult, she takes justice into her own hands to get revenge on her mother's killer.</description>
-        <imageUrl>https://img.youtube.com/vi/uTlGsowWC1c/0.jpg</imageUrl>
-        <videoId>uTlGsowWC1c</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -2202,6 +2302,56 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Last Rampage</title>
+        <year>2017</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>The true story of the infamous prison break of Gary Tison and Randy Greenwalt from the Arizona State prison in Florence, in the summer of 1978.</description>
+        <imageUrl>https://img.youtube.com/vi/cSHU7wEjOd0/0.jpg</imageUrl>
+        <videoId>cSHU7wEjOd0</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A Killing in a Small Town</title>
         <year>1990</year>
         <genre>Crime</genre>
@@ -2281,105 +2431,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Bad Intentions</title>
-        <year>2026</year>
-        <genre>Crime</genre>
-        <type>film</type>
-        <description>A story about a successful indie film power couple, Kiwan and Chloe Banks, find their empire threatened by lust, lies, and betrayal. An unlikely encounter spirals into scandal-forcing them to fight for both their legacy and each other.</description>
-        <imageUrl>https://img.youtube.com/vi/J7dTARTt_RU/0.jpg</imageUrl>
-        <videoId>J7dTARTt_RU</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Last Rampage</title>
-        <year>2017</year>
-        <genre>Crime</genre>
-        <type>film</type>
-        <description>The true story of the infamous prison break of Gary Tison and Randy Greenwalt from the Arizona State prison in Florence, in the summer of 1978.</description>
-        <imageUrl>https://img.youtube.com/vi/cSHU7wEjOd0/0.jpg</imageUrl>
-        <videoId>cSHU7wEjOd0</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-            <audio>fr</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>No Ordinary Heist</title>
         <year>2026</year>
         <genre>Crime</genre>
@@ -2429,24 +2480,23 @@
         </available_audio>
     </movie>
     <movie>
-        <title>MARK RUFFALO</title>
+        <title>Bad Intentions</title>
         <year>2026</year>
         <genre>Crime</genre>
         <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/fPRKVFnZYDE/0.jpg</imageUrl>
-        <videoId>fPRKVFnZYDE</videoId>
+        <description>A story about a successful indie film power couple, Kiwan and Chloe Banks, find their empire threatened by lust, lies, and betrayal. An unlikely encounter spirals into scandal-forcing them to fight for both their legacy and each other.</description>
+        <imageUrl>https://img.youtube.com/vi/J7dTARTt_RU/0.jpg</imageUrl>
+        <videoId>J7dTARTt_RU</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
-            <sub>cs</sub>
+            <sub>bn</sub>
             <sub>da</sub>
             <sub>de</sub>
             <sub>el</sub>
             <sub>en</sub>
             <sub>es</sub>
             <sub>fa</sub>
-            <sub>fi</sub>
             <sub>fil</sub>
             <sub>fr</sub>
             <sub>hi</sub>
@@ -2456,7 +2506,9 @@
             <sub>it</sub>
             <sub>iw</sub>
             <sub>ja</sub>
+            <sub>jv</sub>
             <sub>ko</sub>
+            <sub>ml</sub>
             <sub>ms</sub>
             <sub>nl</sub>
             <sub>no</sub>
@@ -2464,19 +2516,16 @@
             <sub>pt</sub>
             <sub>ro</sub>
             <sub>ru</sub>
-            <sub>sr</sub>
+            <sub>si</sub>
+            <sub>su</sub>
             <sub>sv</sub>
-            <sub>sw</sub>
-            <sub>te</sub>
             <sub>th</sub>
             <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
         </available_subtitles>
         <available_audio>
-            <audio>en</audio>
-            <audio>es</audio>
-            <audio>ru</audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -2825,6 +2874,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Crime Scene</title>
+        <year>2001</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>A homicide detective investigating a series of sex murders in L.A receives help on the case from a well-known sex therapist with a dark secret.</description>
+        <imageUrl>https://img.youtube.com/vi/5hGx27WB10k/0.jpg</imageUrl>
+        <videoId>5hGx27WB10k</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Good Liar</title>
         <year>2019</year>
         <genre>Crime</genre>
@@ -2888,55 +2986,6 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Crime Scene</title>
-        <year>2001</year>
-        <genre>Crime</genre>
-        <type>film</type>
-        <description>A homicide detective investigating a series of sex murders in L.A receives help on the case from a well-known sex therapist with a dark secret.</description>
-        <imageUrl>https://img.youtube.com/vi/5hGx27WB10k/0.jpg</imageUrl>
-        <videoId>5hGx27WB10k</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -3137,55 +3186,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Her Deadly Rival</title>
-        <year>1995</year>
-        <genre>Crime</genre>
-        <type>film</type>
-        <description>A man's life and marriage fall apart when he is stalked and harassed by a mysterious secret admirer -- a woman he claims he has never met, in this fact-based variation on "Fatal Attraction."</description>
-        <imageUrl>https://img.youtube.com/vi/qdRRSreJcCs/0.jpg</imageUrl>
-        <videoId>qdRRSreJcCs</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>Do Or Die</title>
         <year>2026</year>
         <genre>Crime</genre>
@@ -3232,6 +3232,55 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Her Deadly Rival</title>
+        <year>1995</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>A man's life and marriage fall apart when he is stalked and harassed by a mysterious secret admirer -- a woman he claims he has never met, in this fact-based variation on "Fatal Attraction."</description>
+        <imageUrl>https://img.youtube.com/vi/qdRRSreJcCs/0.jpg</imageUrl>
+        <videoId>qdRRSreJcCs</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -3284,6 +3333,56 @@
             <audio>en</audio>
             <audio>es</audio>
             <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>ESCAPED FROM PRISON, HUNTING EVERY WITNESS! Ferocious</title>
+        <year>2026</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/EnLipocgNL4/0.jpg</imageUrl>
+        <videoId>EnLipocgNL4</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>cs</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sr</sub>
+            <sub>sv</sub>
+            <sub>sw</sub>
+            <sub>te</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>it</audio>
         </available_audio>
     </movie>
     <movie>
@@ -4809,6 +4908,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Roads of Fear</title>
+        <year>2022</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>Elon, who suffers bipolar disorders, wants to please his dad, head of a southern France mafia, and reluctantly commit crimes. However, each of his acts have consequences, and a heavy price to pay.</description>
+        <imageUrl>https://img.youtube.com/vi/mlyO2ezUrus/0.jpg</imageUrl>
+        <videoId>mlyO2ezUrus</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The master of crime cleans up the dirty game of murder!</title>
         <year>2026</year>
         <genre>Crime</genre>
@@ -5514,55 +5662,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>The Highway Killer</title>
-        <year>2022</year>
-        <genre>Crime</genre>
-        <type>film</type>
-        <description>Created in GTA 5 using Rockstar Editor: Detectives in the BCSO pursue a killer that always seems to be one step ahead.</description>
-        <imageUrl>https://img.youtube.com/vi/DdmXz1P8aHE/0.jpg</imageUrl>
-        <videoId>DdmXz1P8aHE</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>Another Mother</title>
         <year>2020</year>
         <genre>Crime</genre>
@@ -5609,6 +5708,21 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Soul Eater</title>
+        <year>2024</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>When the disappearance of children and bloody murders multiply in a small mountain village, an old legend shrouded in sulphur reappears... Commander Guardiano and Captain of the Gendarmerie De Rolan are forced to join forces to uncover the truth.</description>
+        <imageUrl>https://img.youtube.com/vi/c_ilkVRodZc/0.jpg</imageUrl>
+        <videoId>c_ilkVRodZc</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -5707,71 +5821,6 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>ESCAPED FROM PRISON, HUNTING EVERY WITNESS! Ferocious</title>
-        <year>2026</year>
-        <genre>Crime</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/EnLipocgNL4/0.jpg</imageUrl>
-        <videoId>EnLipocgNL4</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>cs</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fi</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>sr</sub>
-            <sub>sv</sub>
-            <sub>sw</sub>
-            <sub>te</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-            <audio>it</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>The Soul Eater</title>
-        <year>2024</year>
-        <genre>Crime</genre>
-        <type>film</type>
-        <description>When the disappearance of children and bloody murders multiply in a small mountain village, an old legend shrouded in sulphur reappears... Commander Guardiano and Captain of the Gendarmerie De Rolan are forced to join forces to uncover the truth.</description>
-        <imageUrl>https://img.youtube.com/vi/c_ilkVRodZc/0.jpg</imageUrl>
-        <videoId>c_ilkVRodZc</videoId>
-        <available_subtitles>
-            <sub>en</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -6301,6 +6350,21 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Believe Me: The Abduction of Lisa McVey</title>
+        <year>2018</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>On the night she plans on taking her own life, 17-year-old 'Lisa McVey' is kidnapped and finds herself fighting to stay alive and is raped. She manages to talk her attacker into releasing her, but when she returns home, no one believes her story except for one detective, who suspects she was abducted by a serial killer. Based on horrifying true events.</description>
+        <imageUrl>https://img.youtube.com/vi/Ap98wm5IFTY/0.jpg</imageUrl>
+        <videoId>Ap98wm5IFTY</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Ma Barker's Killer Brood</title>
         <year>1960</year>
         <genre>Crime</genre>
@@ -6350,21 +6414,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Believe Me: The Abduction of Lisa McVey</title>
-        <year>2018</year>
-        <genre>Crime</genre>
-        <type>film</type>
-        <description>On the night she plans on taking her own life, 17-year-old 'Lisa McVey' is kidnapped and finds herself fighting to stay alive and is raped. She manages to talk her attacker into releasing her, but when she returns home, no one believes her story except for one detective, who suspects she was abducted by a serial killer. Based on horrifying true events.</description>
-        <imageUrl>https://img.youtube.com/vi/Ap98wm5IFTY/0.jpg</imageUrl>
-        <videoId>Ap98wm5IFTY</videoId>
-        <available_subtitles>
-            <sub>en</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>No Witnesses</title>
         <year>2021</year>
         <genre>Crime</genre>
@@ -6411,55 +6460,6 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Roads of Fear</title>
-        <year>2022</year>
-        <genre>Crime</genre>
-        <type>film</type>
-        <description>Elon, who suffers bipolar disorders, wants to please his dad, head of a southern France mafia, and reluctantly commit crimes. However, each of his acts have consequences, and a heavy price to pay.</description>
-        <imageUrl>https://img.youtube.com/vi/mlyO2ezUrus/0.jpg</imageUrl>
-        <videoId>mlyO2ezUrus</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -6682,55 +6682,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>The Next Victim</title>
-        <year>1975</year>
-        <genre>Crime</genre>
-        <type>film</type>
-        <description>A woman confined to a wheelchair is terrorized by a killer.</description>
-        <imageUrl>https://img.youtube.com/vi/RZpHzPHBKds/0.jpg</imageUrl>
-        <videoId>RZpHzPHBKds</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>The Corpse Breaks a Date</title>
         <year>1944</year>
         <genre>Crime</genre>
@@ -6777,6 +6728,55 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Next Victim</title>
+        <year>1975</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>A woman confined to a wheelchair is terrorized by a killer.</description>
+        <imageUrl>https://img.youtube.com/vi/RZpHzPHBKds/0.jpg</imageUrl>
+        <videoId>RZpHzPHBKds</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>

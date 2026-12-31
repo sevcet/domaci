@@ -951,16 +951,6 @@
   </movie>
 
   <movie>
-    <title>Ime: Dobrica, prezime: nepoznato</title>
-    <year>2016</year>
-    <genre>Comedy</genre>
-    <type>film</type>
-    <description>Nema opisa.</description>
-    <imageUrl>https://img.youtube.com/vi/6OSKsVDUymA/0.jpg</imageUrl>
-    <videoId>6OSKsVDUymA</videoId>
-  </movie>
-
-  <movie>
     <title>Dnevnik mašinovođe</title>
     <year>2016</year>
     <genre>Comedy, Drama</genre>
@@ -968,6 +958,16 @@
     <description>Svaki mašinovođa, tokom svoje profesionalne karijere, nenamerno ubije 20 - 30 ljudi. Žrtve su obično samoubice, nepažljivi, pijani, ili samo odsutni ljudi. Ovo je tragična komedija o nevinim ubicama i njihovim životima.</description>
     <imageUrl>https://img.youtube.com/vi/M2FMDs5DqYM/0.jpg</imageUrl>
     <videoId>M2FMDs5DqYM</videoId>
+  </movie>
+
+  <movie>
+    <title>Ime: Dobrica, prezime: nepoznato</title>
+    <year>2016</year>
+    <genre>Comedy</genre>
+    <type>film</type>
+    <description>Nema opisa.</description>
+    <imageUrl>https://img.youtube.com/vi/6OSKsVDUymA/0.jpg</imageUrl>
+    <videoId>6OSKsVDUymA</videoId>
   </movie>
 
   <movie>
@@ -1091,16 +1091,6 @@
   </movie>
 
   <movie>
-    <title>Špadijer-jedan život</title>
-    <year>1986</year>
-    <genre>Drama</genre>
-    <type>film</type>
-    <description>Nema opisa.</description>
-    <imageUrl>https://img.youtube.com/vi/hDurcOQtHVI/0.jpg</imageUrl>
-    <videoId>hDurcOQtHVI</videoId>
-  </movie>
-
-  <movie>
     <title>Tren</title>
     <year>2017</year>
     <genre>Nepoznato</genre>
@@ -1108,6 +1098,16 @@
     <description>Nema opisa.</description>
     <imageUrl>https://img.youtube.com/vi/X-oOEd6yhEc/0.jpg</imageUrl>
     <videoId>X-oOEd6yhEc</videoId>
+  </movie>
+
+  <movie>
+    <title>Špadijer-jedan život</title>
+    <year>1986</year>
+    <genre>Drama</genre>
+    <type>film</type>
+    <description>Nema opisa.</description>
+    <imageUrl>https://img.youtube.com/vi/hDurcOQtHVI/0.jpg</imageUrl>
+    <videoId>hDurcOQtHVI</videoId>
   </movie>
 
   <movie>
@@ -2541,16 +2541,6 @@
   </movie>
 
   <movie>
-    <title>Jesen Samuraja</title>
-    <year>2016</year>
-    <genre>Action, Comedy, Drama</genre>
-    <type>film</type>
-    <description>Glavni junak, Vladica (Petar Strugar) je profesionalni karatista, šarmantni bonvivan koji je nekada bio veliki talenat, ali nije napravio veliku karijeru zbog prevelike sklonosti ka provodu i noćnom životu. Po okončanju karijere vraća se u rodni grad i zaljubljuje se u Snežanu (Hristina Popović) i vezuje za nju i njenog malog sina Vukašina. Vladica želi da se brine o njima, ali shvata da ne ume da radi ništa osim karatea. Njegova potraga za poslom koji bi mu omogućio da brine o porodici koju je upravo počeo da stvara, dovodi ga u niz urnebesnih komičnih situacija.</description>
-    <imageUrl>https://img.youtube.com/vi/FOCwAPCHCfE/0.jpg</imageUrl>
-    <videoId>FOCwAPCHCfE</videoId>
-  </movie>
-
-  <movie>
     <title>Lajanje na zvezde</title>
     <year>1998</year>
     <genre>Comedy, Romance</genre>
@@ -2558,6 +2548,16 @@
     <description>Radnja filma „Lajanje na zvezde“ odvija se u malom gradu u provinciji 1963. godine. Junaci ove duhovite priče su yčenici i nastavnici jedne provincijske gimnazije i odeljenje IV-2. Njihove dogodovštine su prepoznatljive i bliske svakom ko ima predstavu o srednjoškolskom životu, a opet su veoma lične. Glavni junak Mihailo Knežević se duhom, inteligencijom i znanjem uzdiže iznad ostalih đaka, a često i profesora. Njemu školsko znanje nije problem, njegov problem je devojka iz razreda Danica koju uporno pokušava da osvoji. Glavni suparnik mu je brat, stariji momak koji već zna da pravi pare. Tu je i njegov najbolji drug učenik koji se razmeće snagom i koga profesor fiskulture fanatično trenira za bokserskog šampiona, sve dok se sa meča u prestonici ne vrati modar i podvijenog repa. Jedan od učenika je obavezno „zlatno dete“ za profesore, a ulizica za drugove. Najviše je onih koji oskudno znanje pokušavaju da nadoknade nizom trikova i dosetki.</description>
     <imageUrl>https://img.youtube.com/vi/gYPqpCcAgzM/0.jpg</imageUrl>
     <videoId>gYPqpCcAgzM</videoId>
+  </movie>
+
+  <movie>
+    <title>Jesen Samuraja</title>
+    <year>2016</year>
+    <genre>Action, Comedy, Drama</genre>
+    <type>film</type>
+    <description>Glavni junak, Vladica (Petar Strugar) je profesionalni karatista, šarmantni bonvivan koji je nekada bio veliki talenat, ali nije napravio veliku karijeru zbog prevelike sklonosti ka provodu i noćnom životu. Po okončanju karijere vraća se u rodni grad i zaljubljuje se u Snežanu (Hristina Popović) i vezuje za nju i njenog malog sina Vukašina. Vladica želi da se brine o njima, ali shvata da ne ume da radi ništa osim karatea. Njegova potraga za poslom koji bi mu omogućio da brine o porodici koju je upravo počeo da stvara, dovodi ga u niz urnebesnih komičnih situacija.</description>
+    <imageUrl>https://img.youtube.com/vi/FOCwAPCHCfE/0.jpg</imageUrl>
+    <videoId>FOCwAPCHCfE</videoId>
   </movie>
 
   <movie>
