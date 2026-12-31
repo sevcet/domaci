@@ -180,6 +180,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Fascinação Fatal</title>
+        <year>2024</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/SMVhiqjbB0s/0.jpg</imageUrl>
+        <videoId>SMVhiqjbB0s</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Deadly Seduction</title>
         <year>2021</year>
         <genre>Thriller</genre>
@@ -576,6 +594,42 @@
             <sub>hr</sub>
             <sub>hu</sub>
             <sub>pl</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Southern Comfort</title>
+        <year>1981</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>A squad of National Guards on an isolated weekend exercise in the Louisiana swamp must fight for their lives when they anger local Cajuns by stealing their canoes. Without live ammunition and in a strange country, their experience begins to mirror the Vietnam experience.</description>
+        <imageUrl>https://img.youtube.com/vi/yC63QfxPcCI/0.jpg</imageUrl>
+        <videoId>yC63QfxPcCI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>fr</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Una Vida Criminal</title>
+        <year>2023</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/21UdwezyHDc/0.jpg</imageUrl>
+        <videoId>21UdwezyHDc</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -1024,6 +1078,39 @@
         <available_audio>
             <audio>default</audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Dentist</title>
+        <year>1996</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Dr. Alan Feinstone has everything: a beautiful wife and a successful career in dentistry. However, when he discovers his wife's affair, he realizes that behind every clean, white surface lies the stench of decay.</description>
+        <imageUrl>https://img.youtube.com/vi/IaHO5hapCRs/0.jpg</imageUrl>
+        <videoId>IaHO5hapCRs</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>es-419</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Dentist</title>
+        <year>1996</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Dr. Alan Feinstone has everything: a beautiful wife and a successful career in dentistry. However, when he discovers his wife's affair, he realizes that behind every clean, white surface lies the stench of decay.</description>
+        <imageUrl>https://img.youtube.com/vi/_jFJJWbScbY/0.jpg</imageUrl>
+        <videoId>_jFJJWbScbY</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>pt</audio>
+            <audio>pt-BR</audio>
         </available_audio>
     </movie>
     <movie>
@@ -2108,6 +2195,23 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Two Lost in a Dirty Night</title>
+        <year>1970</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Two outcasts fight over a pair of shoes in a run-down boarding-house room.</description>
+        <imageUrl>https://img.youtube.com/vi/_eH6RIB1_OQ/0.jpg</imageUrl>
+        <videoId>_eH6RIB1_OQ</videoId>
+        <available_subtitles>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>pt</audio>
+            <audio>pt-BR</audio>
         </available_audio>
     </movie>
     <movie>
@@ -3389,6 +3493,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Vingança</title>
+        <year>2008</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>In a small country town in the south of Brazil, the daughter of a wealthy farmer is brutally raped and left for dead near a river. Miguel arrives in Rio and starts following Carol, an upper-class young girl, while himself is being followed by Luciano. When Miguel starts going out with Carol, his purpose becomes more clear, putting in motion events which relate to the rape.</description>
+        <imageUrl>https://img.youtube.com/vi/cBHSbGTBf7I/0.jpg</imageUrl>
+        <videoId>cBHSbGTBf7I</videoId>
+        <available_subtitles>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Babysitter's Seduction</title>
         <year>1996</year>
         <genre>Thriller</genre>
@@ -4108,6 +4229,25 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Judas Kiss</title>
+        <year>1998</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>The shooting of a U.S. senator's wife raises the stakes for kidnappers seeking a hefty ransom for a computer magnate.</description>
+        <imageUrl>https://img.youtube.com/vi/GBMMK6eyl6Q/0.jpg</imageUrl>
+        <videoId>GBMMK6eyl6Q</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>pt</audio>
+            <audio>pt-BR</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Good Lawyer</title>
         <year>2026</year>
         <genre>Thriller</genre>
@@ -4484,6 +4624,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Faszination Fatal</title>
+        <year>2025</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/CtNjwnpbrzI/0.jpg</imageUrl>
+        <videoId>CtNjwnpbrzI</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Femme Fatale</title>
         <year>2002</year>
         <genre>Thriller</genre>
@@ -4678,6 +4836,22 @@
         </available_subtitles>
         <available_audio>
             <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Sea Fever</title>
+        <year>2020</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>The crew of a West of Ireland trawler—marooned at sea—struggle for their lives against a growing parasite in their water supply.</description>
+        <imageUrl>https://img.youtube.com/vi/iXbX9RIpGNI/0.jpg</imageUrl>
+        <videoId>iXbX9RIpGNI</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -6223,6 +6397,25 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Angel Maker</title>
+        <year>2023</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Laura is a detective on leave with postpartum depression. When a horrifying serial killer begins methodically murdering women in the most brutal ways, she decides it is time to return to the field. As the bodies pile up, it becomes increasingly clear that she too hides a dark secret that could derail the case and her career.</description>
+        <imageUrl>https://img.youtube.com/vi/6Btzr1WaRJo/0.jpg</imageUrl>
+        <videoId>6Btzr1WaRJo</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>es-419</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Scandinavian thriller</title>
         <year>2025</year>
         <genre>Thriller</genre>
@@ -7724,6 +7917,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The General's Daughter</title>
+        <year>1999</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>When the body of Army Capt. Elisabeth Campbell is found on a Georgia military base, two investigators, Warrant Officers Paul Brenner and Sara Sunhill, are ordered to solve her murder. What they uncover is anything but clear-cut. Unseemly details emerge about Campbell's life, leading to allegations of a possible military coverup of her death and the involvement of her father, Lt. Gen. Joseph Campbell.</description>
+        <imageUrl>https://img.youtube.com/vi/xrkqr0v-6Vs/0.jpg</imageUrl>
+        <videoId>xrkqr0v-6Vs</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -10479,6 +10690,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Amnesia</title>
+        <year>1997</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Paul Keller is a minister who has found himself heavily involved in an illicit affair with his son's teacher. Unable to see an end to his deceptive and sinful path, he concocts a scheme to fake his own death. However, his cunning plan goes awry and he is left with no recollection of himself or his former life.</description>
+        <imageUrl>https://img.youtube.com/vi/92xrTs8-EQA/0.jpg</imageUrl>
+        <videoId>92xrTs8-EQA</videoId>
+        <available_subtitles>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Arctic Defense</title>
         <year>2026</year>
         <genre>Thriller</genre>
@@ -11081,6 +11309,24 @@
         </available_subtitles>
         <available_audio>
             <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Incident</title>
+        <year>2014</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Two parallel stories about people trapped in illogical endless spaces: two brothers and a detective locked on an infinite staircase, and a family locked on an infinite road... for over 35 years.</description>
+        <imageUrl>https://img.youtube.com/vi/uafvmTE8mOg/0.jpg</imageUrl>
+        <videoId>uafvmTE8mOg</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -12249,6 +12495,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Der Ex-Söldner</title>
+        <year>2024</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/NAByk39HaII/0.jpg</imageUrl>
+        <videoId>NAByk39HaII</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Chinese Ring The 1,000,000 Poisoned Arrow Mystery Classic Mystery Movie</title>
         <year>2026</year>
         <genre>Thriller</genre>
@@ -13087,6 +13351,24 @@
             <sub>zh</sub>
         </available_subtitles>
         <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Junge Frau auf der Flucht</title>
+        <year>2024</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/tHgt1VKXFTo/0.jpg</imageUrl>
+        <videoId>tHgt1VKXFTo</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
             <audio>en</audio>
         </available_audio>
     </movie>
@@ -14393,6 +14675,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Uma Mulher Perturbada</title>
+        <year>2024</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/YY9420_Fayw/0.jpg</imageUrl>
+        <videoId>YY9420_Fayw</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>PRISON OR ONE FINAL SCORE! Mark Ruffalo &amp; Ethan Hawke</title>
         <year>2026</year>
         <genre>Thriller</genre>
@@ -14489,6 +14789,24 @@
             <sub>zh</sub>
         </available_subtitles>
         <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Die Falle des Jägers</title>
+        <year>2024</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/gY7K9SCaDU0/0.jpg</imageUrl>
+        <videoId>gY7K9SCaDU0</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
             <audio>en</audio>
         </available_audio>
     </movie>
@@ -14904,6 +15222,23 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>A Superfície da Sombra</title>
+        <year>2017</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Lonely Tony travels to the far south of the country for a funeral for an old friend. He ends up late and misses the ceremony, but meets Blanca, a mysterious girl who offers to guide him around town. They end up starting a romantic relationship while strange events become part of Tony's routine in the village.</description>
+        <imageUrl>https://img.youtube.com/vi/gtdQCVeOKAE/0.jpg</imageUrl>
+        <videoId>gtdQCVeOKAE</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -16523,6 +16858,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Der Straßengeist</title>
+        <year>2024</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/LpwztYamLL4/0.jpg</imageUrl>
+        <videoId>LpwztYamLL4</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -18176,6 +18529,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Encerrado con los Reclusos</title>
+        <year>2025</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/vjg5AAhbuQw/0.jpg</imageUrl>
+        <videoId>vjg5AAhbuQw</videoId>
+        <available_subtitles>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Jennifer Beals - Troubled Waters Truth runs deep beneath the surface</title>
         <year>2025</year>
         <genre>Thriller</genre>
@@ -19074,6 +19443,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Diários de um Vigilante</title>
+        <year>2026</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/sva2upcRLNE/0.jpg</imageUrl>
+        <videoId>sva2upcRLNE</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>DEEP CUT</title>
         <year>2024</year>
         <genre>Thriller</genre>
@@ -19089,6 +19475,24 @@
             <audio>default</audio>
             <audio>en</audio>
             <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Hausmord</title>
+        <year>2024</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/w6tV7-FnKY4/0.jpg</imageUrl>
+        <videoId>w6tV7-FnKY4</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -19992,6 +20396,22 @@
             <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Quiet</title>
+        <year>2006</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>After her widowed father dies, deaf teenager Dot moves in with her godparents, Olivia and Paul Deer. The Deers' daughter, Nina, is openly hostile to Dot, but that does not prevent her from telling her secrets to her silent stepsister, including the fact that she wants to kill her lecherous father.</description>
+        <imageUrl>https://img.youtube.com/vi/tFmK2MgNfhY/0.jpg</imageUrl>
+        <videoId>tFmK2MgNfhY</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -21559,6 +21979,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Der Letzte Stehende</title>
+        <year>2024</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/cn4Znqs_Gls/0.jpg</imageUrl>
+        <videoId>cn4Znqs_Gls</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Collateral Betrayal</title>
         <year>2025</year>
         <genre>Thriller</genre>
@@ -22696,6 +23134,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Asesino Despiadado</title>
+        <year>2024</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/COsb0nrUDBQ/0.jpg</imageUrl>
+        <videoId>COsb0nrUDBQ</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Death Ward</title>
         <year>1989</year>
         <genre>Thriller</genre>
@@ -22742,6 +23198,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Brush with Fate</title>
+        <year>2003</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>A mystery hidden for generations. Now the truth will finally be revealed.</description>
+        <imageUrl>https://img.youtube.com/vi/sYkvXma2omg/0.jpg</imageUrl>
+        <videoId>sYkvXma2omg</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -22840,6 +23314,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Raat Akeli Hai - The Bansal Murders</title>
+        <year>2025</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>When members of the Bansal family are found murdered, Inspector Jatil Yadav uncovers a trail of greed, betrayal and secrets tied to a deadly conspiracy.</description>
+        <imageUrl>https://img.youtube.com/vi/ZELkx1ByYcI/0.jpg</imageUrl>
+        <videoId>ZELkx1ByYcI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -23775,6 +24267,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Brush with Fate</title>
+        <year>2003</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>A mystery hidden for generations. Now the truth will finally be revealed.</description>
+        <imageUrl>https://img.youtube.com/vi/ntI9CHq4uJc/0.jpg</imageUrl>
+        <videoId>ntI9CHq4uJc</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -25219,6 +25729,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Dunkler Tourist</title>
+        <year>2025</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/nEbHXo_2S1g/0.jpg</imageUrl>
+        <videoId>nEbHXo_2S1g</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>You Can't Escape Me</title>
         <year>2023</year>
         <genre>Thriller</genre>
@@ -25842,6 +26370,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Der Unschuldige Engel</title>
+        <year>2024</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/W0spXVamseA/0.jpg</imageUrl>
+        <videoId>W0spXVamseA</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -26686,6 +27232,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Confrontación Definitiva</title>
+        <year>2024</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/SvECc0nbENs/0.jpg</imageUrl>
+        <videoId>SvECc0nbENs</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>es</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A Deranged Man</title>
         <year>2025</year>
         <genre>Thriller</genre>
@@ -27286,6 +27850,25 @@
         </available_subtitles>
         <available_audio>
             <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Ecos de Venganza</title>
+        <year>2024</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/Dg1RoPDz72k/0.jpg</imageUrl>
+        <videoId>Dg1RoPDz72k</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>es-419</audio>
         </available_audio>
     </movie>
     <movie>
@@ -29175,6 +29758,22 @@
             <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>El Precio del Deseo</title>
+        <year>2026</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/R-pEBinp8jo/0.jpg</imageUrl>
+        <videoId>R-pEBinp8jo</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -31713,6 +32312,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Geisel in großer Höhe</title>
+        <year>2026</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/QDvgPT2R_Ps/0.jpg</imageUrl>
+        <videoId>QDvgPT2R_Ps</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Hostile Hijacking</title>
         <year>2026</year>
         <genre>Thriller</genre>
@@ -32053,6 +32670,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Father’s Chair</title>
+        <year>2012</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Theo is living the good life in an upscale Brazilian neighborhood. He’s a hardworking doctor, husband, and father. However, Theo has chosen his career over his family, and little by little he discovers that his world is crumbling around him. His beloved mentor and surrogate father is dying, and his wife announces that she wants a divorce. Yet nothing prepares him for the day when he comes home to discover that his 15-year-old son, Pedro, has disappeared. Theo takes to the road in search of his son. In a journey that leads him throughout Brazil, Theo discovers what really matters to him. Searching for his missing son, Theo finds himself.</description>
+        <imageUrl>https://img.youtube.com/vi/JaeFpRTc6GE/0.jpg</imageUrl>
+        <videoId>JaeFpRTc6GE</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>pt</audio>
+            <audio>pt-BR</audio>
         </available_audio>
     </movie>
     <movie>
@@ -33513,6 +34148,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Die Entfesselte Bürgerwehr</title>
+        <year>2024</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/UsvjzA6vz9s/0.jpg</imageUrl>
+        <videoId>UsvjzA6vz9s</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A Charming Thief</title>
         <year>2025</year>
         <genre>Thriller</genre>
@@ -33961,6 +34614,21 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Un Calor Peligroso</title>
+        <year>2026</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/n03zftsyKbM/0.jpg</imageUrl>
+        <videoId>n03zftsyKbM</videoId>
+        <available_subtitles>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -34934,6 +35602,25 @@
         </available_audio>
     </movie>
     <movie>
+        <title>O Maníaco do Parque</title>
+        <year>2002</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description />
+        <imageUrl>https://img.youtube.com/vi/424cu23skLU/0.jpg</imageUrl>
+        <videoId>424cu23skLU</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>live_chat</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>They Made Me a Fugitive</title>
         <year>1947</year>
         <genre>Thriller</genre>
@@ -34977,6 +35664,24 @@
         </available_subtitles>
         <available_audio>
             <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Die Pinkerton-Agentin</title>
+        <year>2024</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/D4Mr2-qel10/0.jpg</imageUrl>
+        <videoId>D4Mr2-qel10</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -35739,6 +36444,24 @@
             <audio>pt-BR</audio>
             <audio>ru</audio>
             <audio>uk</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Der Liebling der Mafia</title>
+        <year>2026</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/Km48wZ-Ipks/0.jpg</imageUrl>
+        <videoId>Km48wZ-Ipks</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -36768,6 +37491,24 @@
         <available_audio>
             <audio>en</audio>
             <audio>pl</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Inundación Mortal</title>
+        <year>2024</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/OtUfOtsG_70/0.jpg</imageUrl>
+        <videoId>OtUfOtsG_70</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -38116,6 +38857,24 @@
         <available_audio>
             <audio>default</audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Força Magnética</title>
+        <year>2026</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/mm8HXHpmeMk/0.jpg</imageUrl>
+        <videoId>mm8HXHpmeMk</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -39504,6 +40263,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Un Ruido Fuera</title>
+        <year>2025</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/vLIkGEM7qbk/0.jpg</imageUrl>
+        <videoId>vLIkGEM7qbk</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Urge of Possession</title>
         <year>2026</year>
         <genre>Thriller</genre>
@@ -40084,6 +40860,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Don’t Take the Name of God in Vain</title>
+        <year>1999</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>In the year 2046, a powerful gang lord assembles a group of religious leaders, demanding to know what it takes to be a true messiah. Meanwhile, lying imprisoned in a garage somewhere nearby is a man who claims to be the son of God.</description>
+        <imageUrl>https://img.youtube.com/vi/CwaN6EldPTM/0.jpg</imageUrl>
+        <videoId>CwaN6EldPTM</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -40686,6 +41480,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Diarios de un Vigilante</title>
+        <year>2026</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/zOctnRmHB0U/0.jpg</imageUrl>
+        <videoId>zOctnRmHB0U</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Hostage Family</title>
         <year>2001</year>
         <genre>Thriller</genre>
@@ -41143,6 +41955,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Hijo Rehén</title>
+        <year>2024</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/SvXzjhbGrho/0.jpg</imageUrl>
+        <videoId>SvXzjhbGrho</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -42250,6 +43080,22 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Advertencia de Francotirador</title>
+        <year>2026</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/Pbb8Bd-th9Q/0.jpg</imageUrl>
+        <videoId>Pbb8Bd-th9Q</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -44720,6 +45566,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Santander, la ciudad en llamas</title>
+        <year>1944</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description />
+        <imageUrl>https://img.youtube.com/vi/r418TPDQTVE/0.jpg</imageUrl>
+        <videoId>r418TPDQTVE</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Weight Of Knowing</title>
         <year>Nedostupno</year>
         <genre>Thriller</genre>
@@ -45667,6 +46530,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Intruso Alienígena</title>
+        <year>2025</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/i8v8AEmJzfA/0.jpg</imageUrl>
+        <videoId>i8v8AEmJzfA</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Blood of My Own</title>
         <year>2025</year>
         <genre>Thriller</genre>
@@ -46225,6 +47106,24 @@
             <sub>zh</sub>
         </available_subtitles>
         <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Entfliehen Sie der Bestie</title>
+        <year>2024</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/nBLoj51OrIc/0.jpg</imageUrl>
+        <videoId>nBLoj51OrIc</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
             <audio>en</audio>
         </available_audio>
     </movie>
@@ -47270,6 +48169,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Experimentos subterráneos</title>
+        <year>2025</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/qTJsyHascn8/0.jpg</imageUrl>
+        <videoId>qTJsyHascn8</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -48803,6 +49720,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>La Amenaza Interna</title>
+        <year>2026</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/fOxM9kzWcx8/0.jpg</imageUrl>
+        <videoId>fOxM9kzWcx8</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Top Star Falls to Her Death? Her Brother Becomes a Bloodthirsty Killer!</title>
         <year>2026</year>
         <genre>Thriller</genre>
@@ -49389,6 +50323,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>La Maldición Rota</title>
+        <year>2025</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/uFPXGUnvFM8/0.jpg</imageUrl>
+        <videoId>uFPXGUnvFM8</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>No Morals Left</title>
         <year>2026</year>
         <genre>Thriller</genre>
@@ -49597,6 +50549,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Containment</title>
+        <year>2015</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Neighbors in a block wake one morning to find they have been sealed inside their apartments. Can they work together to find out why? Or will they destroy each other in their fight to escape?</description>
+        <imageUrl>https://img.youtube.com/vi/KGY-i4Oo3RU/0.jpg</imageUrl>
+        <videoId>KGY-i4Oo3RU</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -50077,6 +51047,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Sangre y Petróleo</title>
+        <year>2026</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/P-6hFlPuytU/0.jpg</imageUrl>
+        <videoId>P-6hFlPuytU</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Lockdown on Main Street</title>
         <year>2004</year>
         <genre>Thriller</genre>
@@ -50218,6 +51206,22 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Blackout</title>
+        <year>2019</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Contact between most towns on Earth has been severed. A small ring-like area in Eastern Europe still has electricity, and maybe even life is being reported from space. What military forces find outside the ring is shocking.</description>
+        <imageUrl>https://img.youtube.com/vi/8ezVBNdLzqI/0.jpg</imageUrl>
+        <videoId>8ezVBNdLzqI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -50381,6 +51385,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Refém em Altitude Elevada</title>
+        <year>2026</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/a5JJkx2KMPM/0.jpg</imageUrl>
+        <videoId>a5JJkx2KMPM</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Last Witness</title>
         <year>2018</year>
         <genre>Thriller</genre>
@@ -50424,6 +51445,22 @@
             <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Duell des Bösen</title>
+        <year>2026</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/8bvzySRq3vQ/0.jpg</imageUrl>
+        <videoId>8bvzySRq3vQ</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -52564,6 +53601,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Rehén a Gran Altura</title>
+        <year>2026</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/y8s0cDTXKH0/0.jpg</imageUrl>
+        <videoId>y8s0cDTXKH0</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Dark Sense</title>
         <year>2019</year>
         <genre>Thriller</genre>
@@ -53487,6 +54542,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Ruckus</title>
+        <year>1980</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Madoc County is a quiet and peaceful place until vagrant Kyle Hanson arrives. The people of Madoc County are repelled by his appearance and want to chase him out of the city. Unfortunately for them, Kyle Hanson is a former Vietnam elite soldier and he uses his skills to fight back.</description>
+        <imageUrl>https://img.youtube.com/vi/GiCiwSBWjn4/0.jpg</imageUrl>
+        <videoId>GiCiwSBWjn4</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Retaliation Mode</title>
         <year>2026</year>
         <genre>Thriller</genre>
@@ -54375,6 +55446,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Killing Midnight</title>
+        <year>1997</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Suspense novelist William Rhodes is suffering from a severe case of writer's block.  Under extreme stress, William is unable to produce the novel that was due to his publisher weeks ago.  When William's neighbor is murdered just feet away from his own boat, he finds himself being questioned by the police.  Not only has William become a suspect, but Detective Sanchez points out that the murder was committed in the same fashion as one of the murders in William's first novel, "Midnight".  While he concentrates on writing his book, the real killer has moved in next to him, leading William into a dangerous game of cat and mouse.</description>
+        <imageUrl>https://img.youtube.com/vi/ay96-ZrTsoM/0.jpg</imageUrl>
+        <videoId>ay96-ZrTsoM</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -55699,6 +56788,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Escapa del bruto</title>
+        <year>2025</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/99B0LaVXXWU/0.jpg</imageUrl>
+        <videoId>99B0LaVXXWU</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Avenging Souls</title>
         <year>2025</year>
         <genre>Thriller</genre>
@@ -55921,6 +57028,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>No Descanso Para Los Condenados</title>
+        <year>2025</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/LgKrLMCxix4/0.jpg</imageUrl>
+        <videoId>LgKrLMCxix4</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>

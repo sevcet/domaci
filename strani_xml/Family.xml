@@ -1,6 +1,24 @@
 <?xml version='1.0' encoding='utf-8'?>
 <category name="Family">
     <movie>
+        <title>That Darn Cat!</title>
+        <year>1965</year>
+        <genre>Family</genre>
+        <type>film</type>
+        <description>A young woman suspects foul play when her cat comes home wearing a wristwatch. Convincing the FBI, though, and catching the bad guys is tougher than she imagined.</description>
+        <imageUrl>https://img.youtube.com/vi/KHM2gNYc8lI/0.jpg</imageUrl>
+        <videoId>KHM2gNYc8lI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es-419</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A Christmas Miracle Starring Penélope Cruz &amp; Paul Walker</title>
         <year>2025</year>
         <genre>Family</genre>
@@ -110,6 +128,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>SpongeBob SquarePants: Kreepaway Kamp</title>
+        <year>2024</year>
+        <genre>Family</genre>
+        <type>film</type>
+        <description>While at Kamp Koral for a reunion, SpongeBob and the gang are stalked by a mysterious figure lurking in the shadows as campers start disappearing one by one!</description>
+        <imageUrl>https://img.youtube.com/vi/GV4QqToPCi4/0.jpg</imageUrl>
+        <videoId>GV4QqToPCi4</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>pt-BR</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Mole Family - Haunted Forest</title>
         <year>2015</year>
         <genre>Family</genre>
@@ -157,6 +192,24 @@
         <available_audio>
             <audio>default</audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>SpongeBob SquarePants: Kreepaway Kamp</title>
+        <year>2024</year>
+        <genre>Family</genre>
+        <type>film</type>
+        <description>While at Kamp Koral for a reunion, SpongeBob and the gang are stalked by a mysterious figure lurking in the shadows as campers start disappearing one by one!</description>
+        <imageUrl>https://img.youtube.com/vi/xIqlGS9IEz8/0.jpg</imageUrl>
+        <videoId>xIqlGS9IEz8</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es-419</audio>
         </available_audio>
     </movie>
     <movie>
@@ -740,6 +793,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Lucky Number</title>
+        <year>1951</year>
+        <genre>Family</genre>
+        <type>film</type>
+        <description>Gas station owner Donald thinks he's just missed the winning number for a new Zoom V8 car but his nephews hear a correction, and find he really does have the winner. They plan to pick it up and surprise him, but the car they take runs out of gas, and they're broke. They cut out the picture of a Zoom V8 from a billboard, dress one of the boys in drag, and trick Donald into filling their tank. As they drive off, Donald plots his revenge and executes it, when the boys return in Donald's new car.</description>
+        <imageUrl>https://img.youtube.com/vi/fIXREcz5WuQ/0.jpg</imageUrl>
+        <videoId>fIXREcz5WuQ</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -1351,6 +1422,23 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Bigfoot Family</title>
+        <year>2020</year>
+        <genre>Family</genre>
+        <type>film</type>
+        <description>Bigfoot, Adam's father, wants to use his fame for a good cause. Protecting a large wildlife reserve in Alaska sounds like the perfect opportunity! When Bigfoot mysteriously disappears without a trace, Adam and his animal friends will brave anything to find him again and save the nature reserve.</description>
+        <imageUrl>https://img.youtube.com/vi/7lkywZUeTDs/0.jpg</imageUrl>
+        <videoId>7lkywZUeTDs</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -1977,6 +2065,25 @@
         </available_audio>
     </movie>
     <movie>
+        <title>El Doctor</title>
+        <year>2006</year>
+        <genre>Family</genre>
+        <type>film</type>
+        <description>In a crumbling 1920s Mexican hospital, patients with bizarre afflictions are in constant need of medical attention, but the miserable doctor in charge prefers to drink. However, an encounter with the Saint of Holes will rearrange the doctor's fate, sending him on a journey of altered perspective.</description>
+        <imageUrl>https://img.youtube.com/vi/LCBX0Jer6VQ/0.jpg</imageUrl>
+        <videoId>LCBX0Jer6VQ</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Congregation</title>
         <year>1952</year>
         <genre>Family</genre>
@@ -2072,6 +2179,23 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>En La Superficie</title>
+        <year>2025</year>
+        <genre>Family</genre>
+        <type>film</type>
+        <description />
+        <imageUrl>https://img.youtube.com/vi/FcyhTi0EfMg/0.jpg</imageUrl>
+        <videoId>FcyhTi0EfMg</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -3540,6 +3664,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Bigfoot Family</title>
+        <year>2020</year>
+        <genre>Family</genre>
+        <type>film</type>
+        <description>Bigfoot, Adam's father, wants to use his fame for a good cause. Protecting a large wildlife reserve in Alaska sounds like the perfect opportunity! When Bigfoot mysteriously disappears without a trace, Adam and his animal friends will brave anything to find him again and save the nature reserve.</description>
+        <imageUrl>https://img.youtube.com/vi/c7jE_I-GJv0/0.jpg</imageUrl>
+        <videoId>c7jE_I-GJv0</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Leaves of the Tree</title>
         <year>2016</year>
         <genre>Family</genre>
@@ -3586,6 +3728,22 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Snoopy Presents: One-of-a-Kind Marcie</title>
+        <year>2023</year>
+        <genre>Family</genre>
+        <type>film</type>
+        <description>Quiet, kindhearted introvert Marcie has lots of brilliant ideas to help her friends achieve goals and solve problems. But when the world takes notice and the spotlight lands on her, sharing those ideas becomes a challenge.</description>
+        <imageUrl>https://img.youtube.com/vi/w81ojoBva9g/0.jpg</imageUrl>
+        <videoId>w81ojoBva9g</videoId>
+        <available_subtitles>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -5366,6 +5524,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Elvis the Pig</title>
+        <year>2023</year>
+        <genre>Family</genre>
+        <type>film</type>
+        <description>A young girl learns she may have to sell her beloved pet pig, Elvis, to a local farmer to save the family farm. Unbeknownst to her, the pig is in real danger, the farmer is planning a pig roast and not a forever home. After getting wind of the plan, the whole family bands together to save Elvis, uniting to reclaim their farm and prove that love is worth more than money.</description>
+        <imageUrl>https://img.youtube.com/vi/sse4u8PdEMw/0.jpg</imageUrl>
+        <videoId>sse4u8PdEMw</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>One Magic Christmas</title>
         <year>1985</year>
         <genre>Family</genre>
@@ -5378,6 +5553,22 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Tom and Jerry: Shiver Me Whiskers</title>
+        <year>2006</year>
+        <genre>Family</genre>
+        <type>film</type>
+        <description>Dueling cat-and-mouse team Tom and Jerry hit the high seas on a hunt for buried treasure in this pirate adventure. The tale begins when crew member Tom sets sail with an infamous pirate and finds a treasure map along with stowaway Jerry. The furry swashbucklers race to a deserted island where X marks the spot, but along with battling each other, they must outwit ruthless buccaneers, angry monkeys and a giant octopus to strike it rich.</description>
+        <imageUrl>https://img.youtube.com/vi/b_iqJWHrKYU/0.jpg</imageUrl>
+        <videoId>b_iqJWHrKYU</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>

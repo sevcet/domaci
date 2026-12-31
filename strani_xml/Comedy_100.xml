@@ -794,6 +794,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Christmas Eve in Miller's Point</title>
+        <year>2024</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>A family gathers on Christmas Eve for what could be the last holiday in their ancestral home. As the night wears on and tensions arise, one of the teenagers sneaks out with her friends to claim the wintry suburb for her own.</description>
+        <imageUrl>https://img.youtube.com/vi/hT6h8r5L9Es/0.jpg</imageUrl>
+        <videoId>hT6h8r5L9Es</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Listen Out for Love</title>
         <year>2022</year>
         <genre>Comedy</genre>
@@ -1376,6 +1393,23 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Ernest Saves Christmas</title>
+        <year>1988</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>When Santa Claus decides to retire and pass on his magic bag of Christmas surprises to a new Saint Nick, he enlists the aid of a perky teen runaway and hapless taxi driver Ernest P. Worrell, who must convince a skeptical Florida kiddie-show host to take over the post of Father Christmas before his agent signs him into a movie deal that will ruin his child-friendly image.</description>
+        <imageUrl>https://img.youtube.com/vi/gYKgenuVh8U/0.jpg</imageUrl>
+        <videoId>gYKgenuVh8U</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -3272,6 +3306,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Robbery</title>
+        <year>2017</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>What's going to happen when these though times get worse and there are more robbers than bars?</description>
+        <imageUrl>https://img.youtube.com/vi/jpIHyxRreMI/0.jpg</imageUrl>
+        <videoId>jpIHyxRreMI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Escaping the Madhouse</title>
         <year>2024</year>
         <genre>Comedy</genre>
@@ -4648,153 +4699,6 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Don't Tell Larry</title>
-        <year>2025</year>
-        <genre>Comedy</genre>
-        <type>film</type>
-        <description>After lying to her new eccentric coworker Larry about a company party, an ambitious corporate climber must deal with the deadly consequences.</description>
-        <imageUrl>https://img.youtube.com/vi/olyQUltXQBo/0.jpg</imageUrl>
-        <videoId>olyQUltXQBo</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Fiancé in Trouble</title>
-        <year>2026</year>
-        <genre>Comedy</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/XOrmc0AQuo4/0.jpg</imageUrl>
-        <videoId>XOrmc0AQuo4</videoId>
-        <available_subtitles>
-            <sub>zh</sub>
-            <sub>ko</sub>
-            <sub>en</sub>
-            <sub>nl</sub>
-            <sub>el</sub>
-            <sub>it</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>su</sub>
-            <sub>hi</sub>
-            <sub>fil</sub>
-            <sub>id</sub>
-            <sub>da</sub>
-            <sub>fa</sub>
-            <sub>de</sub>
-            <sub>fr</sub>
-            <sub>si</sub>
-            <sub>jv</sub>
-            <sub>vi</sub>
-            <sub>iw</sub>
-            <sub>no</sub>
-            <sub>bn</sub>
-            <sub>tr</sub>
-            <sub>ja</sub>
-            <sub>bg</sub>
-            <sub>ro</sub>
-            <sub>ar</sub>
-            <sub>ru</sub>
-            <sub>pt</sub>
-            <sub>ms</sub>
-            <sub>es</sub>
-            <sub>ml</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>pl</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>The Standoff</title>
-        <year>2016</year>
-        <genre>Comedy</genre>
-        <type>film</type>
-        <description>At Big Jim’s Auto Depot there’s only one rule. The last man – or woman – standing wins. Eight teens enter, one teen leaves. Actually, all eight teens leave, but only one leaves with the ride of their dreams. To reach that dream, they’re going through a nightmare. Keep your hand on the car. That sounds simple enough, but two days of sleep deprivation and fierce competition can make things awfully hard.</description>
-        <imageUrl>https://img.youtube.com/vi/jvVEXBY58Cg/0.jpg</imageUrl>
-        <videoId>jvVEXBY58Cg</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
         </available_audio>
     </movie>
 </category>

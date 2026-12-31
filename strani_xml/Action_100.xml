@@ -1049,6 +1049,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Death Race</title>
+        <year>2008</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Terminal Island, New York: 2020. Overcrowding in the US penal system has reached a breaking point. Prisons have been turned over to a monolithic Weyland Corporation, which sees jails full of thugs as an opportunity for televised sport. Adrenalized inmates, a global audience hungry for violence and a spectacular, enclosed arena come together to form the 'Death Race', the biggest, most brutal event.</description>
+        <imageUrl>https://img.youtube.com/vi/gxYXyfa7uFA/0.jpg</imageUrl>
+        <videoId>gxYXyfa7uFA</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Action Movie</title>
         <year>2020</year>
         <genre>Action</genre>
@@ -4163,48 +4179,6 @@
             <sub>ja</sub>
             <sub>ko</sub>
             <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Action Movie</title>
-        <year>2020</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>A writer attempts to write his own action film. Will he succeed or will he succumb to his own personal doubts about himself? Birdman meets Adaptation meets every action cliche on the planet!.</description>
-        <imageUrl>https://img.youtube.com/vi/--EFQvdAoj8/0.jpg</imageUrl>
-        <videoId>--EFQvdAoj8</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fi</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>lo</sub>
-            <sub>ms</sub>
-            <sub>my</sub>
             <sub>nl</sub>
             <sub>no</sub>
             <sub>pl</sub>

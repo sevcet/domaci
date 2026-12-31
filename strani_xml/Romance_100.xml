@@ -2435,6 +2435,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Amor en Los Ángeles</title>
+        <year>2026</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/93uS3h4Ye0o/0.jpg</imageUrl>
+        <videoId>93uS3h4Ye0o</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Royal Nannies</title>
         <year>2026</year>
         <genre>Romance</genre>
@@ -4173,6 +4190,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>O Beijo</title>
+        <year>2006</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>A young couple kisses while waiting for the bus, completely oblivious to everything around them.  The bus leaves, the day goes by, the kiss goes on.</description>
+        <imageUrl>https://img.youtube.com/vi/svAMQ-znz2s/0.jpg</imageUrl>
+        <videoId>svAMQ-znz2s</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Heartbreaker</title>
         <year>2010</year>
         <genre>Romance</genre>
@@ -4268,6 +4302,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Reunión en Nueva York</title>
+        <year>2026</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/cIfGr4-LUlk/0.jpg</imageUrl>
+        <videoId>cIfGr4-LUlk</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -4621,152 +4673,6 @@
         <description>Nema opisa.</description>
         <imageUrl>https://img.youtube.com/vi/2LO1PN6MnhI/0.jpg</imageUrl>
         <videoId>2LO1PN6MnhI</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Mistrust</title>
-        <year>2018</year>
-        <genre>Romance</genre>
-        <type>film</type>
-        <description>Happy, beautiful and independent, Veronica enjoys being a mistress. No commitment, no strings and she never has to be vulnerable. She has carefully laid every brick in the walls of the fortress surrounding her heart. She's safe and having a great time. However, there is one person who knew her heart before those walls were erected, her best friend Brandon, who has stood by her for too many years to count. And while Veronica has tried to keep her feelings at bay, he is the one who holds the key that opens her Pandora's box of emotions.</description>
-        <imageUrl>https://img.youtube.com/vi/uIOrX103_Gk/0.jpg</imageUrl>
-        <videoId>uIOrX103_Gk</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Hearts Entwined</title>
-        <year>2026</year>
-        <genre>Romance</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/LLBgNCJvfAE/0.jpg</imageUrl>
-        <videoId>LLBgNCJvfAE</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Million to One</title>
-        <year>2023</year>
-        <genre>Romance</genre>
-        <type>film</type>
-        <description>Dre Shaw reluctantly puts his life as a social media rising star on hold to return home for a family wedding, only to go from family liability to savior.</description>
-        <imageUrl>https://img.youtube.com/vi/LchVpM2rcw4/0.jpg</imageUrl>
-        <videoId>LchVpM2rcw4</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>

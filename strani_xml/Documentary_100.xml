@@ -560,6 +560,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Doble cara</title>
+        <year>1989</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>This documentary examines the formation of labor unions in El Salvador and the systematic violations of workers’ rights that characterized the country during the 1980s. Through testimonies and on-the-ground footage, it exposes the climate of employer authoritarianism and repression faced by workers, situating these conflicts within a broader history of social unrest that dates back to the 1930s and re-emerged with intensity in the 1980s. The film also depicts how the guerrilla movement carried out campaigns of political and labor awareness among peasants and workers, encouraging collective organization and the defense of labor rights. Ultimately, the documentary reveals the “two faces” of El Salvador: on one side, state power embodied by the army and the police; on the other, the opposition represented by guerrilla forces and grassroots popular organizations.</description>
+        <imageUrl>https://img.youtube.com/vi/NuF256Xc8qQ/0.jpg</imageUrl>
+        <videoId>NuF256Xc8qQ</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>nl</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>es</audio>
+            <audio>nl</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Every Time You Leave, You Are Born Again</title>
         <year>2025</year>
         <genre>Documentary</genre>
@@ -1113,6 +1131,23 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Seven Signs of the Apocalypse</title>
+        <year>2009</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>A look at the current natural disasters and happennings in our world and comparing them with the prophecies of the Bible on the second coming of Christ and the book of Revelations.</description>
+        <imageUrl>https://img.youtube.com/vi/jBbwVXdzbEQ/0.jpg</imageUrl>
+        <videoId>jBbwVXdzbEQ</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -3343,6 +3378,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Canuto's Transformation</title>
+        <year>2023</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>Ariel Kuaray Ortega returns to his hometown to visit his grandfather in a region of Brazil bordering Argentina. He wants to finally hear the full story of Canuto, a fellow villager who turned into a jaguar and then died a tragic death. A plan soon arises to make a film about the mysterious Canuto, with the villagers playing all the roles.</description>
+        <imageUrl>https://img.youtube.com/vi/TeuHCkXDe30/0.jpg</imageUrl>
+        <videoId>TeuHCkXDe30</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Buried Truth of the Maya</title>
         <year>2020</year>
         <genre>Documentary</genre>
@@ -4573,6 +4625,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Infinito amor</title>
+        <year>2022</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description />
+        <imageUrl>https://img.youtube.com/vi/1UhjNP4H7i8/0.jpg</imageUrl>
+        <videoId>1UhjNP4H7i8</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Hidden Scars: The Great Kanto Earthquake Korean Massacre, A Documentary</title>
         <year>2005</year>
         <genre>Documentary</genre>
@@ -4616,202 +4686,6 @@
             <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>The Day That Changed My Life</title>
-        <year>2015</year>
-        <genre>Documentary</genre>
-        <type>film</type>
-        <description>A powerful, uncensored and insightful documentary built around raw, heartfelt, never-seen-before, interviews captured in the immediate aftermath of the February 22nd 2011 earthquake in Christchurch. Survivors share their stories of panic and heart-breaking loss, courage and miraculous survival.</description>
-        <imageUrl>https://img.youtube.com/vi/yqstdF6uJsQ/0.jpg</imageUrl>
-        <videoId>yqstdF6uJsQ</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>BRATS</title>
-        <year>2024</year>
-        <genre>Documentary</genre>
-        <type>film</type>
-        <description>In the 1980s, Andrew McCarthy was part of a young generation of actors who were set to take over Hollywood after a string of successful teen movies. However, when the New York magazine cover story in 1985 dubs them the Brat Pack, stars in the making suddenly find themselves losing control over the trajectory of their careers. Now, almost forty years later, McCarthy looks to reconnect with peers and co-stars so that together they can reflect on their respective legacies.</description>
-        <imageUrl>https://img.youtube.com/vi/B67rheSZiCs/0.jpg</imageUrl>
-        <videoId>B67rheSZiCs</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>The Serial Killer's Apprentice</title>
-        <year>2025</year>
-        <genre>Documentary</genre>
-        <type>film</type>
-        <description>Dr. Katherine Ramsland interviews Elmer Wayne Henley, the sole survivor of the 1973 Houston Mass Murders, to unravel his chilling journey from manipulated teen to convicted killer — and the terrifying truth behind the line between victim and predator.</description>
-        <imageUrl>https://img.youtube.com/vi/eMYUCMVHkls/0.jpg</imageUrl>
-        <videoId>eMYUCMVHkls</videoId>
-        <available_subtitles>
-            <sub>zh</sub>
-            <sub>ko</sub>
-            <sub>en</sub>
-            <sub>nl</sub>
-            <sub>el</sub>
-            <sub>it</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>su</sub>
-            <sub>hi</sub>
-            <sub>fil</sub>
-            <sub>id</sub>
-            <sub>da</sub>
-            <sub>fa</sub>
-            <sub>de</sub>
-            <sub>fr</sub>
-            <sub>si</sub>
-            <sub>jv</sub>
-            <sub>vi</sub>
-            <sub>iw</sub>
-            <sub>no</sub>
-            <sub>bn</sub>
-            <sub>tr</sub>
-            <sub>ja</sub>
-            <sub>bg</sub>
-            <sub>ro</sub>
-            <sub>ar</sub>
-            <sub>ru</sub>
-            <sub>pt</sub>
-            <sub>ms</sub>
-            <sub>es</sub>
-            <sub>ml</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>pl</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Secrets of the Dead: Death on the Railroad</title>
-        <year>2013</year>
-        <genre>Documentary</genre>
-        <type>film</type>
-        <description />
-        <imageUrl>https://img.youtube.com/vi/PB-2z7p3Ejw/0.jpg</imageUrl>
-        <videoId>PB-2z7p3Ejw</videoId>
-        <available_subtitles>
-            <sub>zh</sub>
-            <sub>ko</sub>
-            <sub>en</sub>
-            <sub>nl</sub>
-            <sub>el</sub>
-            <sub>it</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>su</sub>
-            <sub>hi</sub>
-            <sub>fil</sub>
-            <sub>id</sub>
-            <sub>da</sub>
-            <sub>fa</sub>
-            <sub>de</sub>
-            <sub>fr</sub>
-            <sub>si</sub>
-            <sub>jv</sub>
-            <sub>vi</sub>
-            <sub>iw</sub>
-            <sub>no</sub>
-            <sub>bn</sub>
-            <sub>tr</sub>
-            <sub>ja</sub>
-            <sub>bg</sub>
-            <sub>ro</sub>
-            <sub>ar</sub>
-            <sub>ru</sub>
-            <sub>pt</sub>
-            <sub>ms</sub>
-            <sub>es</sub>
-            <sub>ml</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>pl</sub>
         </available_subtitles>
         <available_audio>
             <audio>en</audio>

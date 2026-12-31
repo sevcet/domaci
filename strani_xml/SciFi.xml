@@ -757,6 +757,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Entre dos mundos</title>
+        <year>2016</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Ramón is a former combatant from Malvinas who organized a meeting with his war companions. His brother, Jorge, went to greet him and when he crossed the portal he entered a dreamlike, timeless world where did he really find Ramón? asleep or suicidal?</description>
+        <imageUrl>https://img.youtube.com/vi/zTmQ4MVcHWc/0.jpg</imageUrl>
+        <videoId>zTmQ4MVcHWc</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>es-419</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>MAD MAX 2024: Furiosa</title>
         <year>2024</year>
         <genre>SciFi</genre>
@@ -1290,6 +1308,21 @@
             <audio>ml</audio>
             <audio>pt-BR</audio>
             <audio>te</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>R.I.P.D.</title>
+        <year>2013</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>A recently slain cop joins a team of undead police officers working for the Rest in Peace Department and tries to find the man who murdered him.</description>
+        <imageUrl>https://img.youtube.com/vi/BNr036sBmbU/0.jpg</imageUrl>
+        <videoId>BNr036sBmbU</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -2705,6 +2738,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Battle: Los Angeles</title>
+        <year>2011</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>When once distant UFOs become a terrifying threat and an alien invasion force begins attacking Earths major costal and riverside cities, a U.S Marine staff sergeant and his team are sent into battle only to find they must take it upon themselves to defeat an unknown enemy and protect what remains of Los Angeles.</description>
+        <imageUrl>https://img.youtube.com/vi/MiqlLoyaDWI/0.jpg</imageUrl>
+        <videoId>MiqlLoyaDWI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>NO MAN CAN RESIST HER MARTIAN RAY! Devil Girl from Mars</title>
         <year>2026</year>
         <genre>SciFi</genre>
@@ -2793,6 +2844,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>UFO: Red alert... Attack on Earth!</title>
+        <year>1971</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Few people know of the chilling reality behind the mysterious phenomenon of unidentified flying objects. Beings from a dying planet have arrived on Earth to kidnap humans and take over their vital organs. Against this threat, SHADO has been created, a secret organisation equipped with the most advanced technology and the best men.</description>
+        <imageUrl>https://img.youtube.com/vi/n2qctccPfmU/0.jpg</imageUrl>
+        <videoId>n2qctccPfmU</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -4394,6 +4463,25 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Entre dos mundos</title>
+        <year>2016</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Ramón is a former combatant from Malvinas who organized a meeting with his war companions. His brother, Jorge, went to greet him and when he crossed the portal he entered a dreamlike, timeless world where did he really find Ramón? asleep or suicidal?</description>
+        <imageUrl>https://img.youtube.com/vi/sxxtQ5pyI40/0.jpg</imageUrl>
+        <videoId>sxxtQ5pyI40</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>PIRATES OF THE CARIBBEAN 2024: Jack Sparrow</title>
         <year>2024</year>
         <genre>SciFi</genre>
@@ -5044,6 +5132,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Jugendprobleme</title>
+        <year>2024</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/_TiDBfwBX6k/0.jpg</imageUrl>
+        <videoId>_TiDBfwBX6k</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>1954 - Stranger from Venus - Starring Patricia Neal in a Sci-Fi Rarity</title>
         <year>2026</year>
         <genre>SciFi</genre>
@@ -5180,6 +5286,22 @@
             <audio>ta</audio>
             <audio>te</audio>
             <audio>uk</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Time Traveller: The Girl Who Leapt Through Time</title>
+        <year>2010</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Akari Yoshiyama is graduating high school soon and is expected to lead new life after she passes the university entrance exam, while her mother is working as a pharmacologist. However, her mother has a car accident and the situation is totally changed. She decides to go to 1972 to fulfill her mother's wish.</description>
+        <imageUrl>https://img.youtube.com/vi/t5-es5PlQUs/0.jpg</imageUrl>
+        <videoId>t5-es5PlQUs</videoId>
+        <available_subtitles>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -6638,6 +6760,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Singularity</title>
+        <year>2017</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>When Elias van Dorne, CEO of the world's largest robotics company, introduces his most powerful invention, Kronos-a super-computer designed to end all wars-it determines that humans are the biggest threat and launches a worldwide attack on mankind. A small band of survivors must form an unlikely alliance to survive the greatest artificial intelligence threat man will ever know.</description>
+        <imageUrl>https://img.youtube.com/vi/OHoYq4q7jVY/0.jpg</imageUrl>
+        <videoId>OHoYq4q7jVY</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Pour se frayer un chemin dans la jungle, il est bon de frapper avec un bâton pour écarter les dangers invisibles</title>
         <year>2013</year>
         <genre>SciFi</genre>
@@ -6684,6 +6824,22 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Danik, el viajero del tiempo</title>
+        <year>1996</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Danik, El Viajero Del Tiempo tells the story of an architect dude (Oscar Bonfiglio) who's very irresponsible &amp;amp; extremely cruel. All this dude ever does is drink heavily, smoke heavily, and be cruel to his steady (&amp;amp; pregnant) girlfriend (Maribel Palmer). One night after drinking heavily (as usual), the architect dude is visited by a female alien being from the future. The femalien from the future tells him that 7 years ago she used him to conceive a child and that now is the time for him to meet Danik, their 7 year old martian child. The femalien wants Danik to learn stuff from his 'father' and she wants the 'father' to learn how to be a better person from Danik. So, human father &amp;amp; martian son start out rough at first but then they quickly get along, they start to improve themselves, and Danik uses his powers to entertain the neighborhood children.</description>
+        <imageUrl>https://img.youtube.com/vi/v7ogofQbm-I/0.jpg</imageUrl>
+        <videoId>v7ogofQbm-I</videoId>
+        <available_subtitles>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -6952,6 +7108,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Apocalypse of Ice</title>
+        <year>2020</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Earthquakes cause a massive polar vortex that covers most of the planet, a family must make their way to a safe zone at the equator.</description>
+        <imageUrl>https://img.youtube.com/vi/RXF2zmLPp4A/0.jpg</imageUrl>
+        <videoId>RXF2zmLPp4A</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Fantasy 2026: Spider Witch vs. Dragon King! An Epic War of Gods and Demons!</title>
         <year>2026</year>
         <genre>SciFi</genre>
@@ -7216,6 +7388,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Sinbad and the Minotaur</title>
+        <year>2011</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Sinbad, armed with rumors of ancient gold, finds himself sneaking into the desert camp of the evil sorcerer Al-Jibar. Hidden among the many relics is an ivory scroll case containing the logs of the pirate Captain Minos, which will lead Sinbad to the golden head of the Colossus of Rhodes.</description>
+        <imageUrl>https://img.youtube.com/vi/dLExFWSZsP8/0.jpg</imageUrl>
+        <videoId>dLExFWSZsP8</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A Warrior Under Influence</title>
         <year>2025</year>
         <genre>SciFi</genre>
@@ -7311,6 +7501,23 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Mongolischer Todeswurm</title>
+        <year>2026</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/WdKkH4Z5FEI/0.jpg</imageUrl>
+        <videoId>WdKkH4Z5FEI</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -9146,6 +9353,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Winter's Tale</title>
+        <year>2014</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>A burglar falls for an heiress as she dies in his arms. When he learns that he has the gift of reincarnation, he sets out to save her.</description>
+        <imageUrl>https://img.youtube.com/vi/aTx1cp_lVuQ/0.jpg</imageUrl>
+        <videoId>aTx1cp_lVuQ</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Nightmare Before Christmas</title>
         <year>1993</year>
         <genre>SciFi</genre>
@@ -10131,6 +10356,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Übernatürlicher Kämpfer</title>
+        <year>2024</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/zc_9L-m1oYQ/0.jpg</imageUrl>
+        <videoId>zc_9L-m1oYQ</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Cry of the Winged Serpent</title>
         <year>2005</year>
         <genre>SciFi</genre>
@@ -10212,6 +10455,24 @@
             <sub>zh</sub>
         </available_subtitles>
         <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Iron Invader</title>
+        <year>2011</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>A local artist uses the wreckage of a crashed Russian satellite in his giant sculpture for the town's centennial celebration. But soon a mysterious alien substance brings the giant sculpture to life; creating an iron monster whose only instinct is to survive at any cost.</description>
+        <imageUrl>https://img.youtube.com/vi/1G5Qa8f4G5M/0.jpg</imageUrl>
+        <videoId>1G5Qa8f4G5M</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
             <audio>en</audio>
         </available_audio>
     </movie>
@@ -11332,6 +11593,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Earthtastrophe</title>
+        <year>2016</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>In a white hot flash of light, and with no warning, one minute our moon is there, the next it's gone. Then, a second flash. And that's the last thing anyone on Earth can remember. 11 months later, it's not post- apocalyptic; it's apocalyptic as Earth has been sucked through a wormhole, literally ripping our planet from the inside out. With bizarre disasters and civilization collapsing, our heroes must find a way to survive and get to "safe ground" before it's too late.</description>
+        <imageUrl>https://img.youtube.com/vi/FovdteDyb3Y/0.jpg</imageUrl>
+        <videoId>FovdteDyb3Y</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>NHL's Masked Men: The Last Line of Defense</title>
         <year>1998</year>
         <genre>SciFi</genre>
@@ -11693,6 +11971,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Singularity</title>
+        <year>2017</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>When Elias van Dorne, CEO of the world's largest robotics company, introduces his most powerful invention, Kronos-a super-computer designed to end all wars-it determines that humans are the biggest threat and launches a worldwide attack on mankind. A small band of survivors must form an unlikely alliance to survive the greatest artificial intelligence threat man will ever know.</description>
+        <imageUrl>https://img.youtube.com/vi/TthLIOBjXHc/0.jpg</imageUrl>
+        <videoId>TthLIOBjXHc</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -12845,6 +13141,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Emboscada de la Marina</title>
+        <year>2024</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/kOM-ya5H2bE/0.jpg</imageUrl>
+        <videoId>kOM-ya5H2bE</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>2025 FantasyFat girl to goddess? She falls into Wonderland, stunning overnight glow-up!</title>
         <year>2025</year>
         <genre>SciFi</genre>
@@ -12950,6 +13264,22 @@
             <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Entre dos mundos</title>
+        <year>2016</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Ramón is a former combatant from Malvinas who organized a meeting with his war companions. His brother, Jorge, went to greet him and when he crossed the portal he entered a dreamlike, timeless world where did he really find Ramón? asleep or suicidal?</description>
+        <imageUrl>https://img.youtube.com/vi/vYZPHSxDhyY/0.jpg</imageUrl>
+        <videoId>vYZPHSxDhyY</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -13123,6 +13453,23 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Wistful Lover</title>
+        <year>1984</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Ana is going through psychological problems. She and lifelong friend Cléia decide to revisit the place they spent their childhood together in an attempt to get better results in her treatment. But they meet a stranger who will upset their plans.</description>
+        <imageUrl>https://img.youtube.com/vi/0xfRGuqRwJw/0.jpg</imageUrl>
+        <videoId>0xfRGuqRwJw</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>

@@ -358,6 +358,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Vicios en la cocina</title>
+        <year>1978</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>Beatriz Mira, a Brazilian filmmaker living in Mexico, films the housework carried out by women at the end of a decade marked by numerous political and social movements, including feminist groups that disputed the fact that women had been banished from the public sphere, and thus confined to the household. In their fights and debates, they wielded the motto ‘what’s personal is political’.</description>
+        <imageUrl>https://img.youtube.com/vi/k8zo3-3obNw/0.jpg</imageUrl>
+        <videoId>k8zo3-3obNw</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Golden State Killer: Main Suspect</title>
         <year>2018</year>
         <genre>Documentary</genre>
@@ -402,6 +420,25 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>El Sicario, Room 164</title>
+        <year>2010</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>The story of a hitman for the drug cartels in Ciudad Juarez, Mexico.</description>
+        <imageUrl>https://img.youtube.com/vi/SOTM0mcOhc4/0.jpg</imageUrl>
+        <videoId>SOTM0mcOhc4</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>es-419</audio>
         </available_audio>
     </movie>
     <movie>
@@ -522,6 +559,22 @@
             <audio>default</audio>
             <audio>en</audio>
             <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>A Colônia</title>
+        <year>2021</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>Antônio Justa neighborhood, in Maracanaú (CE), arises from a colony founded in 1942 for the isolation of people with leprosy. Today the new residents and the descendants of the first patients live in a territory marked by irregular occupation and real estate speculation, crossed by the stigma of the disease in the past and the precarious current reality.</description>
+        <imageUrl>https://img.youtube.com/vi/rTPwGscTKbI/0.jpg</imageUrl>
+        <videoId>rTPwGscTKbI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -1059,6 +1112,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Infinito amor</title>
+        <year>2022</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description />
+        <imageUrl>https://img.youtube.com/vi/1UhjNP4H7i8/0.jpg</imageUrl>
+        <videoId>1UhjNP4H7i8</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Unwanted Witness</title>
         <year>2008</year>
         <genre>Documentary</genre>
@@ -1283,6 +1354,23 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Seven Signs of the Apocalypse</title>
+        <year>2009</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>A look at the current natural disasters and happennings in our world and comparing them with the prophecies of the Bible on the second coming of Christ and the book of Revelations.</description>
+        <imageUrl>https://img.youtube.com/vi/jBbwVXdzbEQ/0.jpg</imageUrl>
+        <videoId>jBbwVXdzbEQ</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -1675,6 +1763,41 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Canuto's Transformation</title>
+        <year>2023</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>Ariel Kuaray Ortega returns to his hometown to visit his grandfather in a region of Brazil bordering Argentina. He wants to finally hear the full story of Canuto, a fellow villager who turned into a jaguar and then died a tragic death. A plan soon arises to make a film about the mysterious Canuto, with the villagers playing all the roles.</description>
+        <imageUrl>https://img.youtube.com/vi/TeuHCkXDe30/0.jpg</imageUrl>
+        <videoId>TeuHCkXDe30</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Last Duel</title>
+        <year>2026</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>Two geniuses destined to define an era collided on the same stage. This documentary explores the origins of the rivalry between Cristiano Ronaldo and Lionel Messi-the moment their confrontation transformed Spanish football and forever redefined greatness in the modern game.</description>
+        <imageUrl>https://img.youtube.com/vi/H_VFZZvmBsI/0.jpg</imageUrl>
+        <videoId>H_VFZZvmBsI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Évasion fiscale - Le hold-up du siècle</title>
         <year>2013</year>
         <genre>Documentary</genre>
@@ -1738,6 +1861,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>La gran estafa del Rock Nacional</title>
+        <year>2026</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>An eighties rock veteran and a twenty-something queer performer collide in 'Fama y Guita', an intergenerational electro-punk duo setting the Buenos Aires night ablaze amidst karaoke tracks, leather fetishism, and a 'Yoga and Drugs' philosophy.</description>
+        <imageUrl>https://img.youtube.com/vi/beHkKVGlUxU/0.jpg</imageUrl>
+        <videoId>beHkKVGlUxU</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -3213,6 +3354,25 @@
         </available_audio>
     </movie>
     <movie>
+        <title>La amenaza silenciosa</title>
+        <year>2019</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description />
+        <imageUrl>https://img.youtube.com/vi/38WrkiRXtXE/0.jpg</imageUrl>
+        <videoId>38WrkiRXtXE</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>es-419</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>I Was a Soldier</title>
         <year>1970</year>
         <genre>Documentary</genre>
@@ -3454,6 +3614,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>2018: The Ultimate Test</title>
+        <year>2021</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>Just before the 2018 CrossFit Games, a new direction was handed down from the leadership team, instigating an overhaul of the sport. Big changes were on the horizon for 2019, and the focus now turned to making the 2018 Games the best yet.</description>
+        <imageUrl>https://img.youtube.com/vi/WD1ldNfdCQo/0.jpg</imageUrl>
+        <videoId>WD1ldNfdCQo</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>fr</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -3824,6 +4002,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Choque Cultural</title>
+        <year>1977</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description />
+        <imageUrl>https://img.youtube.com/vi/MKnp2gfGiPs/0.jpg</imageUrl>
+        <videoId>MKnp2gfGiPs</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -4222,6 +4418,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Seventh Art is Unique</title>
+        <year>2025</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>Seventh art is unique addresses people's relationship with a movie theater or film. What feelings do they feel? What changes in you when you go to the movies? It also addresses Jair Bolsonaro's harsh criticism of culture and cinema in Brazil.</description>
+        <imageUrl>https://img.youtube.com/vi/bnw0Fp9d2QE/0.jpg</imageUrl>
+        <videoId>bnw0Fp9d2QE</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>War Through the Eyes of a Child</title>
         <year>2021</year>
         <genre>Documentary</genre>
@@ -4314,6 +4528,22 @@
             <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The End of the Storm</title>
+        <year>2020</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>Featuring exceptional access to Liverpool Football Club, this is the gripping inside story of the club’s 2019/20 Premier League winning season, set against the context of their global fan base waiting for 30 years of disappointment and near misses to come to an end.</description>
+        <imageUrl>https://img.youtube.com/vi/0QdMDHqo0K0/0.jpg</imageUrl>
+        <videoId>0QdMDHqo0K0</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -4577,6 +4807,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Brabus Invicto - The Four Wheeled Fortress</title>
+        <year>2021</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>The company Brabus from Bottrop transforms SUVs of the G-Class models into fully armored special protection vehicles. As a result, the cars receive the certificate of the protection class VR6, which is prescribed, among other things, for state sedans. To get this safety standard, the car refiners give the bodies a full armor of hot-forged steel, and a robust glazing. (Text: WORLD)</description>
+        <imageUrl>https://img.youtube.com/vi/hd46wuVNOuQ/0.jpg</imageUrl>
+        <videoId>hd46wuVNOuQ</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -5606,6 +5854,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>A Summer Love</title>
+        <year>2021</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>A young author sets off to Argentina to seek the lost fragments of her life story. Using the archival photographs and a personal narrative, this autobiographical reconstruction of a family history documents how world history shaped the outcome of one summer fling, the emergence of new families and their tragic separation.</description>
+        <imageUrl>https://img.youtube.com/vi/bRtfXbPC4no/0.jpg</imageUrl>
+        <videoId>bRtfXbPC4no</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Red Horizon</title>
         <year>2021</year>
         <genre>Documentary</genre>
@@ -6345,6 +6611,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Memory for a Worker</title>
+        <year>2024</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>A journey through the day of a worker in the form of memories and sensations, through which we will reflect on the slow passage of a life dedicated to work.</description>
+        <imageUrl>https://img.youtube.com/vi/pg-4h-HEJfE/0.jpg</imageUrl>
+        <videoId>pg-4h-HEJfE</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -7121,6 +7405,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Doble cara</title>
+        <year>1989</year>
+        <genre>Documentary</genre>
+        <type>film</type>
+        <description>This documentary examines the formation of labor unions in El Salvador and the systematic violations of workers’ rights that characterized the country during the 1980s. Through testimonies and on-the-ground footage, it exposes the climate of employer authoritarianism and repression faced by workers, situating these conflicts within a broader history of social unrest that dates back to the 1930s and re-emerged with intensity in the 1980s. The film also depicts how the guerrilla movement carried out campaigns of political and labor awareness among peasants and workers, encouraging collective organization and the defense of labor rights. Ultimately, the documentary reveals the “two faces” of El Salvador: on one side, state power embodied by the army and the police; on the other, the opposition represented by guerrilla forces and grassroots popular organizations.</description>
+        <imageUrl>https://img.youtube.com/vi/NuF256Xc8qQ/0.jpg</imageUrl>
+        <videoId>NuF256Xc8qQ</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>nl</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>es</audio>
+            <audio>nl</audio>
         </available_audio>
     </movie>
     <movie>

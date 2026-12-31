@@ -51,6 +51,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Leprechaun: Back 2 tha Hood</title>
+        <year>2003</year>
+        <genre>Horror</genre>
+        <type>film</type>
+        <description>When Emily Woodrow and her friends happen on a treasure chest full of gold coins, they fail to to heed the warnings of a wise old psychic who had foretold that they would encounter trouble with a very nasty and protective Leprechaun.</description>
+        <imageUrl>https://img.youtube.com/vi/L_PbmRqtVhk/0.jpg</imageUrl>
+        <videoId>L_PbmRqtVhk</videoId>
+        <available_subtitles>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Saltwater Predator</title>
         <year>2024</year>
         <genre>Horror</genre>
@@ -100,6 +116,24 @@
             <audio>en</audio>
             <audio>es</audio>
             <audio>es-US</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Wyrmwood: Road of the Dead</title>
+        <year>2014</year>
+        <genre>Horror</genre>
+        <type>film</type>
+        <description>Barry is a talented mechanic and family man whose life is torn apart on the eve of a zombie apocalypse. His sister, Brooke, is kidnapped by a sinister team of gas-mask wearing soldiers and experimented on by a psychotic doctor. While Brooke plans her escape Barry goes out on the road to find her and teams up with Benny, a fellow survivor – together they must arm themselves and prepare to battle their way through hordes of flesh-eating monsters in a harsh Australian bushland.</description>
+        <imageUrl>https://img.youtube.com/vi/F75GYi0T7B4/0.jpg</imageUrl>
+        <videoId>F75GYi0T7B4</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es-419</audio>
         </available_audio>
     </movie>
     <movie>
@@ -223,6 +257,23 @@
             <audio>en</audio>
             <audio>es-419</audio>
             <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Wishmaster</title>
+        <year>1997</year>
+        <genre>Horror</genre>
+        <type>film</type>
+        <description>The Djinn, having been released from his ancient prison, seeks to capture the soul of the woman who discovered him, thereby opening a portal and freeing his fellow Djinn to take over the earth.</description>
+        <imageUrl>https://img.youtube.com/vi/ukvrHork49A/0.jpg</imageUrl>
+        <videoId>ukvrHork49A</videoId>
+        <available_subtitles>
+            <sub>ca</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -1509,6 +1560,25 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Yoni, el Payaso Asesino</title>
+        <year>1998</year>
+        <genre>Horror</genre>
+        <type>film</type>
+        <description />
+        <imageUrl>https://img.youtube.com/vi/bazBfB_JFX8/0.jpg</imageUrl>
+        <videoId>bazBfB_JFX8</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>la</audio>
         </available_audio>
     </movie>
     <movie>
@@ -3587,6 +3657,24 @@
             <audio>es-419</audio>
             <audio>pt</audio>
             <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Leprechauns Verlobte</title>
+        <year>2023</year>
+        <genre>Horror</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/D1kXTqzuVLQ/0.jpg</imageUrl>
+        <videoId>D1kXTqzuVLQ</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -6208,6 +6296,25 @@
         </available_audio>
     </movie>
     <movie>
+        <title>La Muerte viene para Todos</title>
+        <year>2024</year>
+        <genre>Horror</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/11kxJ0F-teg/0.jpg</imageUrl>
+        <videoId>11kxJ0F-teg</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>es-419</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Lady of the Lake</title>
         <year>2024</year>
         <genre>Horror</genre>
@@ -7150,6 +7257,23 @@
         <available_audio>
             <audio>en</audio>
             <audio>en-US</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Masacre en Matamoros: la secta satánica</title>
+        <year>1989</year>
+        <genre>Horror</genre>
+        <type>film</type>
+        <description />
+        <imageUrl>https://img.youtube.com/vi/els-r-RHRCQ/0.jpg</imageUrl>
+        <videoId>els-r-RHRCQ</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -8195,6 +8319,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Ogre</title>
+        <year>2009</year>
+        <genre>Horror</genre>
+        <type>film</type>
+        <description>A vicious Ogre rules over a town that has been stuck in time since the 1800's.</description>
+        <imageUrl>https://img.youtube.com/vi/kK0MlB_xFz4/0.jpg</imageUrl>
+        <videoId>kK0MlB_xFz4</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -10258,6 +10400,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Komodo vs. Cobra</title>
+        <year>2005</year>
+        <genre>Horror</genre>
+        <type>film</type>
+        <description>A team of environmentalists, including a reporter, her camera man, and an environmentalist's famous girlfriend charter a boat and with the captain, sail to a military island. They suspect the island is hosting to illegal activities. Upon arrival, however, they find no one. They finally reach a deserted house, where they find Dr. Susan Richardson, who tells them that everyone on the island is dead, including her father. Richardson's team were working on a compound that could make edible plants grow to super size, however the military intervened with plans of their own. They wanted to test the compound's effects on animals, and proceeded to feed it to several komodo dragons and cobras.</description>
+        <imageUrl>https://img.youtube.com/vi/UpAI-pUu5-g/0.jpg</imageUrl>
+        <videoId>UpAI-pUu5-g</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Conjuring the Genie</title>
         <year>2021</year>
         <genre>Horror</genre>
@@ -11957,6 +12117,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Ginger Snaps</title>
+        <year>2000</year>
+        <genre>Horror</genre>
+        <type>film</type>
+        <description>The story of two outcast sisters, Ginger and Brigitte, in the mindless suburban town of Bailey Downs. On the night of Ginger's first period, she is savagely attacked by a wild creature. Ginger's wounds miraculously heal but something is not quite right. Now Brigitte must save her sister and save herself.</description>
+        <imageUrl>https://img.youtube.com/vi/kocCTcqXUII/0.jpg</imageUrl>
+        <videoId>kocCTcqXUII</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A Darkness within Her</title>
         <year>2026</year>
         <genre>Horror</genre>
@@ -12101,6 +12279,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Buried Alive</title>
+        <year>1989</year>
+        <genre>Horror</genre>
+        <type>film</type>
+        <description>A young woman goes to teach at the Ravenscroft Institute, a spooky old girls' school overrun by ants and staffed by some unusual types. Spurred on by a series of horrific hallucinations, she begins to investigate the mysterious disappearances of several students.</description>
+        <imageUrl>https://img.youtube.com/vi/0ev4l-2aC8g/0.jpg</imageUrl>
+        <videoId>0ev4l-2aC8g</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -13135,6 +13331,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>A Onda de Vampiros</title>
+        <year>2025</year>
+        <genre>Horror</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/s5oJ9Cq6LUg/0.jpg</imageUrl>
+        <videoId>s5oJ9Cq6LUg</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Revenge of Ghost</title>
         <year>1971</year>
         <genre>Horror</genre>
@@ -13782,6 +13996,23 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Bay Coven</title>
+        <year>1987</year>
+        <genre>Horror</genre>
+        <type>film</type>
+        <description>A young newlywed couple move to a remote island only to find a secret coven of witches who want them to join all the fun...or face the consequences.</description>
+        <imageUrl>https://img.youtube.com/vi/ER0c2_nv3to/0.jpg</imageUrl>
+        <videoId>ER0c2_nv3to</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -14940,6 +15171,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Histeria</title>
+        <year>2008</year>
+        <genre>Horror</genre>
+        <type>film</type>
+        <description>Histeria is a horror film about six female students attending a supposedly haunted school. As part of a prank, they pretend to be hysterical and are so convincing that the school calls in a witch doctor to “cure” them. However, they soon find themselves faced with some truly mysterious occurrences and a series of grisly deaths that could either be caused by supernatural forces or by one of the girls themselves.</description>
+        <imageUrl>https://img.youtube.com/vi/2NhMieiW-Ug/0.jpg</imageUrl>
+        <videoId>2NhMieiW-Ug</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Halloween Night</title>
         <year>2024</year>
         <genre>Horror</genre>
@@ -15984,6 +16233,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Malibu Shark Attack</title>
+        <year>2009</year>
+        <genre>Horror</genre>
+        <type>film</type>
+        <description>An underwater earthquake generates a tsunami that strikes Malibu, bringing a hunting pack of prehistoric-looking goblin sharks to the surface. Although the beach is evacuated before the big wave strikes, a group of lifeguards and a crew of construction workers are stranded in the high water and have to fight the sharks to get to dry land.</description>
+        <imageUrl>https://img.youtube.com/vi/fIpNfYfAWQc/0.jpg</imageUrl>
+        <videoId>fIpNfYfAWQc</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es-419</audio>
         </available_audio>
     </movie>
     <movie>
@@ -17313,6 +17580,22 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>6-Headed Shark Attack</title>
+        <year>2018</year>
+        <genre>Horror</genre>
+        <type>film</type>
+        <description>What is supposed to be a marriage boot camp on a remote island turns into the ultimate test for survival when a 6-headed shark starts attacking the beach. Trapped with minimal weapons they try to fight off the shark, but quickly discover that no one is safe in the water or on land.</description>
+        <imageUrl>https://img.youtube.com/vi/88ott1sH8Go/0.jpg</imageUrl>
+        <videoId>88ott1sH8Go</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -19036,6 +19319,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Der verrückte Arzt</title>
+        <year>Nedostupno</year>
+        <genre>Horror</genre>
+        <type>film</type>
+        <description />
+        <imageUrl>https://img.youtube.com/vi/hEG-S1ciu5g/0.jpg</imageUrl>
+        <videoId>hEG-S1ciu5g</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Taste of Murder</title>
         <year>2026</year>
         <genre>Horror</genre>
@@ -20139,6 +20440,42 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Komodo vs. Cobra</title>
+        <year>2005</year>
+        <genre>Horror</genre>
+        <type>film</type>
+        <description>A team of environmentalists, including a reporter, her camera man, and an environmentalist's famous girlfriend charter a boat and with the captain, sail to a military island. They suspect the island is hosting to illegal activities. Upon arrival, however, they find no one. They finally reach a deserted house, where they find Dr. Susan Richardson, who tells them that everyone on the island is dead, including her father. Richardson's team were working on a compound that could make edible plants grow to super size, however the military intervened with plans of their own. They wanted to test the compound's effects on animals, and proceeded to feed it to several komodo dragons and cobras.</description>
+        <imageUrl>https://img.youtube.com/vi/C46mHr9PKyA/0.jpg</imageUrl>
+        <videoId>C46mHr9PKyA</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Ogre</title>
+        <year>2009</year>
+        <genre>Horror</genre>
+        <type>film</type>
+        <description>A vicious Ogre rules over a town that has been stuck in time since the 1800's.</description>
+        <imageUrl>https://img.youtube.com/vi/nWbxuE8kaqY/0.jpg</imageUrl>
+        <videoId>nWbxuE8kaqY</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -21759,6 +22096,23 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>A Nightmare on Elm Street Part 2: Freddy's Revenge</title>
+        <year>1985</year>
+        <genre>Horror</genre>
+        <type>film</type>
+        <description>A teenage boy is haunted in his dreams by deceased child murderer Freddy Krueger, who is out to possess him in order to continue his reign of terror in the real world.</description>
+        <imageUrl>https://img.youtube.com/vi/_fLwykARFew/0.jpg</imageUrl>
+        <videoId>_fLwykARFew</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>

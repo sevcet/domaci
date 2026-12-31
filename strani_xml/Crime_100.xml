@@ -2949,6 +2949,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Bad Boy Bubby</title>
+        <year>1993</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>Bubby has spent thirty years trapped in the same small room, tricked by his mother. One day, he manages to escape and, deranged and naive in equal measures, his adventure into a modern and nihilistic life begins.</description>
+        <imageUrl>https://img.youtube.com/vi/f-GsBYZkaA0/0.jpg</imageUrl>
+        <videoId>f-GsBYZkaA0</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The master of crime cleans up the dirty game of murder!</title>
         <year>2026</year>
         <genre>Crime</genre>
@@ -4882,56 +4899,6 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>David Janssen - Every fortune hides a crime - The Swiss Conspiracy</title>
-        <year>2025</year>
-        <genre>Crime</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/cBC2m_7KmO4/0.jpg</imageUrl>
-        <videoId>cBC2m_7KmO4</videoId>
-        <available_subtitles>
-            <sub>zh</sub>
-            <sub>ko</sub>
-            <sub>en</sub>
-            <sub>nl</sub>
-            <sub>el</sub>
-            <sub>it</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>cs</sub>
-            <sub>hi</sub>
-            <sub>sw</sub>
-            <sub>fil</sub>
-            <sub>id</sub>
-            <sub>da</sub>
-            <sub>fa</sub>
-            <sub>sr</sub>
-            <sub>fi</sub>
-            <sub>fr</sub>
-            <sub>de</sub>
-            <sub>te</sub>
-            <sub>vi</sub>
-            <sub>iw</sub>
-            <sub>no</sub>
-            <sub>tr</sub>
-            <sub>ja</sub>
-            <sub>bg</sub>
-            <sub>ro</sub>
-            <sub>ar</sub>
-            <sub>ru</sub>
-            <sub>pt</sub>
-            <sub>ms</sub>
-            <sub>es</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>pl</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en-desc</audio>
-            <audio>en</audio>
         </available_audio>
     </movie>
 </category>

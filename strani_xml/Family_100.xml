@@ -1424,6 +1424,41 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Elvis the Pig</title>
+        <year>2023</year>
+        <genre>Family</genre>
+        <type>film</type>
+        <description>A young girl learns she may have to sell her beloved pet pig, Elvis, to a local farmer to save the family farm. Unbeknownst to her, the pig is in real danger, the farmer is planning a pig roast and not a forever home. After getting wind of the plan, the whole family bands together to save Elvis, uniting to reclaim their farm and prove that love is worth more than money.</description>
+        <imageUrl>https://img.youtube.com/vi/sse4u8PdEMw/0.jpg</imageUrl>
+        <videoId>sse4u8PdEMw</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Bigfoot Family</title>
+        <year>2020</year>
+        <genre>Family</genre>
+        <type>film</type>
+        <description>Bigfoot, Adam's father, wants to use his fame for a good cause. Protecting a large wildlife reserve in Alaska sounds like the perfect opportunity! When Bigfoot mysteriously disappears without a trace, Adam and his animal friends will brave anything to find him again and save the nature reserve.</description>
+        <imageUrl>https://img.youtube.com/vi/c7jE_I-GJv0/0.jpg</imageUrl>
+        <videoId>c7jE_I-GJv0</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Can he escape his mafia family? Trapped by Blood</title>
         <year>2026</year>
         <genre>Family</genre>
@@ -1584,6 +1619,23 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>En La Superficie</title>
+        <year>2025</year>
+        <genre>Family</genre>
+        <type>film</type>
+        <description />
+        <imageUrl>https://img.youtube.com/vi/FcyhTi0EfMg/0.jpg</imageUrl>
+        <videoId>FcyhTi0EfMg</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -1782,6 +1834,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Bigfoot Family</title>
+        <year>2020</year>
+        <genre>Family</genre>
+        <type>film</type>
+        <description>Bigfoot, Adam's father, wants to use his fame for a good cause. Protecting a large wildlife reserve in Alaska sounds like the perfect opportunity! When Bigfoot mysteriously disappears without a trace, Adam and his animal friends will brave anything to find him again and save the nature reserve.</description>
+        <imageUrl>https://img.youtube.com/vi/7lkywZUeTDs/0.jpg</imageUrl>
+        <videoId>7lkywZUeTDs</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Two Sisters</title>
         <year>2021</year>
         <genre>Family</genre>
@@ -1795,6 +1864,22 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Snoopy Presents: One-of-a-Kind Marcie</title>
+        <year>2023</year>
+        <genre>Family</genre>
+        <type>film</type>
+        <description>Quiet, kindhearted introvert Marcie has lots of brilliant ideas to help her friends achieve goals and solve problems. But when the world takes notice and the spotlight lands on her, sharing those ideas becomes a challenge.</description>
+        <imageUrl>https://img.youtube.com/vi/w81ojoBva9g/0.jpg</imageUrl>
+        <videoId>w81ojoBva9g</videoId>
+        <available_subtitles>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -4182,6 +4267,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Lucky Number</title>
+        <year>1951</year>
+        <genre>Family</genre>
+        <type>film</type>
+        <description>Gas station owner Donald thinks he's just missed the winning number for a new Zoom V8 car but his nephews hear a correction, and find he really does have the winner. They plan to pick it up and surprise him, but the car they take runs out of gas, and they're broke. They cut out the picture of a Zoom V8 from a billboard, dress one of the boys in drag, and trick Donald into filling their tank. As they drive off, Donald plots his revenge and executes it, when the boys return in Donald's new car.</description>
+        <imageUrl>https://img.youtube.com/vi/fIXREcz5WuQ/0.jpg</imageUrl>
+        <videoId>fIXREcz5WuQ</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Mission Santa: Yoyo To The Rescue</title>
         <year>2025</year>
         <genre>Family</genre>
@@ -4309,265 +4412,6 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>The Heist Before Christmas</title>
-        <year>2023</year>
-        <genre>Family</genre>
-        <type>film</type>
-        <description>After a bank robber dressed as Santa Claus holds up a bank, a child disillusioned with Christmas encounters a man in the woods who, also dressed as Santa, claims to have fallen out of his sleigh. The pair strike up a friendship and go on an adventure.</description>
-        <imageUrl>https://img.youtube.com/vi/O4Z3b9UyulY/0.jpg</imageUrl>
-        <videoId>O4Z3b9UyulY</videoId>
-        <available_subtitles>
-            <sub>en</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Dragon Ball: Yo! Son Goku and His Friends Return!!</title>
-        <year>2008</year>
-        <genre>Family</genre>
-        <type>film</type>
-        <description>Following the defeat of Majin Buu, Son Goku and friends travel to Mr. Satan's newly-opened hotel for an all-you-can-eat banquet, when they are paid a visit by Vegeta's younger brother Tarble. They are informed by Tarble that the terrible brother duo of Abo and Cado have terrorized his planet and are on their way to Earth.</description>
-        <imageUrl>https://img.youtube.com/vi/uVox-dula6Y/0.jpg</imageUrl>
-        <videoId>uVox-dula6Y</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Rock Bottom</title>
-        <year>2026</year>
-        <genre>Family</genre>
-        <type>film</type>
-        <description>Gungo is a scrawny, spoiled young caveman who has lived a life of luxury as the son of the tribal chief. In an age where only the strongest survive, he’d rather perform his “Tik-Rocks” dances than hunt or fight. But when he’s falsely accused and exiled after a plot to overthrow his father, Gungo is forced to prove himself in the brutal Caveman Games—an ancient competition where strength and bravery determine who leads. Banished to a dangerous and wild land, Gungo must now train with a group of misfits he once mocked. Together, they’ll face prehistoric perils, uncover the truth behind the conspiracy, and learn that real strength comes not from muscles, but from unity, acceptance, and the courage to lead with heart.</description>
-        <imageUrl>https://img.youtube.com/vi/qTqfQZOeb0A/0.jpg</imageUrl>
-        <videoId>qTqfQZOeb0A</videoId>
-        <available_subtitles>
-            <sub>zh</sub>
-            <sub>ko</sub>
-            <sub>en</sub>
-            <sub>nl</sub>
-            <sub>el</sub>
-            <sub>it</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>su</sub>
-            <sub>hi</sub>
-            <sub>fil</sub>
-            <sub>id</sub>
-            <sub>da</sub>
-            <sub>fa</sub>
-            <sub>de</sub>
-            <sub>fr</sub>
-            <sub>si</sub>
-            <sub>jv</sub>
-            <sub>vi</sub>
-            <sub>iw</sub>
-            <sub>no</sub>
-            <sub>bn</sub>
-            <sub>tr</sub>
-            <sub>ja</sub>
-            <sub>bg</sub>
-            <sub>ro</sub>
-            <sub>ar</sub>
-            <sub>ru</sub>
-            <sub>pt</sub>
-            <sub>ms</sub>
-            <sub>es</sub>
-            <sub>ml</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>pl</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>A Puppy to Protect</title>
-        <year>2025</year>
-        <genre>Family</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/ZPZhjxlpeAY/0.jpg</imageUrl>
-        <videoId>ZPZhjxlpeAY</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Nona</title>
-        <year>2021</year>
-        <genre>Family</genre>
-        <type>film</type>
-        <description>A grandmother is caught between her two favorite things when her granddaughter is unexpectedly dropped off during the day she was planning to spend watching her favorite TV show.</description>
-        <imageUrl>https://img.youtube.com/vi/AXrt-TaMbOM/0.jpg</imageUrl>
-        <videoId>AXrt-TaMbOM</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>cs</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fi</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>sr</sub>
-            <sub>sv</sub>
-            <sub>sw</sub>
-            <sub>te</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>es</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Leaves of the Tree</title>
-        <year>2016</year>
-        <genre>Family</genre>
-        <type>film</type>
-        <description>A dying man struggles to discover the secret of a mystical tree's healing leaves.</description>
-        <imageUrl>https://img.youtube.com/vi/8LjhnLu9pDs/0.jpg</imageUrl>
-        <videoId>8LjhnLu9pDs</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>cs</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fi</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>sr</sub>
-            <sub>sv</sub>
-            <sub>sw</sub>
-            <sub>te</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
         </available_audio>
     </movie>
 </category>

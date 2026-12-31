@@ -157,6 +157,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Whole Nine Yards</title>
+        <year>2000</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>After a mobster agrees to cooperate with an FBI investigation in order to stay out of prison, he's relocated by the authorities to a life of suburban anonymity as part of a witness protection program. It's not long before a couple of his new neighbours figure out his true identity and come knocking to see if he'd be up for one more hit—suburban style.</description>
+        <imageUrl>https://img.youtube.com/vi/8N0bjOvVaPo/0.jpg</imageUrl>
+        <videoId>8N0bjOvVaPo</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Senior Project Full Length Movie</title>
         <year>2023</year>
         <genre>Comedy</genre>
@@ -385,6 +401,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>La mujer policía</title>
+        <year>1987</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Mexican feature film</description>
+        <imageUrl>https://img.youtube.com/vi/gh0QrRv3ZZo/0.jpg</imageUrl>
+        <videoId>gh0QrRv3ZZo</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Ving Rhames Wins Oscar for Piranha 3D</title>
         <year>2010</year>
         <genre>Comedy</genre>
@@ -548,6 +580,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Fools' Parade</title>
+        <year>1971</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>When a trio of ex-convicts led by Mattie Appleyard is released from prison, they hope to open a general store using money Mattie has saved during his 40-year sentence. This attempt is met with great resistance from a corrupt prison official and the banker who issued Mattie the check.</description>
+        <imageUrl>https://img.youtube.com/vi/ncZROs2YQQI/0.jpg</imageUrl>
+        <videoId>ncZROs2YQQI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -738,6 +788,25 @@
         <available_audio>
             <audio>default</audio>
             <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Assassination of a High School President</title>
+        <year>2008</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>After the theft of copies of SAT exams from a principal's office, teenage reporter Bobby Funke sets out to unmask the thief.</description>
+        <imageUrl>https://img.youtube.com/vi/hqn3WBzQJ50/0.jpg</imageUrl>
+        <videoId>hqn3WBzQJ50</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
             <audio>fr</audio>
         </available_audio>
     </movie>
@@ -946,6 +1015,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Cheerful Weather for the Wedding</title>
+        <year>2012</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>England, 1932. Today is Dolly Thatcham's wedding day, and her family is arriving at the manor house with all the cheerfulness, chaos and grievances that accompany such gatherings. Trouble soon appears in the shape of Joseph, Dolly's lover from the previous summer, who throws her feelings into turmoil. But Dolly's mother will not allow her carefully laid plans for her daughter's future to be threatened...</description>
+        <imageUrl>https://img.youtube.com/vi/BuX_H9TfyYA/0.jpg</imageUrl>
+        <videoId>BuX_H9TfyYA</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -2466,6 +2553,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>El soltero</title>
+        <year>1977</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Everyone tries that a successful single marry with a woman.</description>
+        <imageUrl>https://img.youtube.com/vi/bBKwJaKdLa0/0.jpg</imageUrl>
+        <videoId>bBKwJaKdLa0</videoId>
+        <available_subtitles>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Gender Swap</title>
         <year>2026</year>
         <genre>Comedy</genre>
@@ -3181,6 +3285,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Sledge</title>
+        <year>2023</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Two people are trying to bury a body in the middle of the forest when it suddenly goes missing.</description>
+        <imageUrl>https://img.youtube.com/vi/TWmMiGkST3U/0.jpg</imageUrl>
+        <videoId>TWmMiGkST3U</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>How to Become a Womanizer</title>
         <year>2026</year>
         <genre>Comedy</genre>
@@ -3270,6 +3392,22 @@
             <sub>th</sub>
             <sub>tr</sub>
             <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>You're Not Alone</title>
+        <year>2007</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Master painter Hans Moll and his wife, the television announcer Ms. Wellinek and her husband, and the German-Russian Jew Yevgenia have many things to live on: food, drink, an apartment. What they do not have is work. They all discover the yearning for a chance to start all over again and bring themselves back to life.</description>
+        <imageUrl>https://img.youtube.com/vi/CgAK5TohP0w/0.jpg</imageUrl>
+        <videoId>CgAK5TohP0w</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -4033,6 +4171,22 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Florence und der Zahnarzt</title>
+        <year>1962</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description />
+        <imageUrl>https://img.youtube.com/vi/mjv3amqZjgU/0.jpg</imageUrl>
+        <videoId>mjv3amqZjgU</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -6247,6 +6401,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Sidelined: The QB and Me</title>
+        <year>2025</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Dallas, a burdened but headstrong dancer, is determined to get into the best dance school in the country—her late mother’s alma mater. However, that dream is suddenly derailed when the cheeky yet secretly grieving football star, Drayton, crashes into her life with a unique story of his own. Will the two of them be able to grow into their dreams together, or will their dreams be sidelined?</description>
+        <imageUrl>https://img.youtube.com/vi/Ops5FjkKg9o/0.jpg</imageUrl>
+        <videoId>Ops5FjkKg9o</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Watching the Detectives</title>
         <year>2007</year>
         <genre>Comedy</genre>
@@ -6798,6 +6970,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Crucero de verano</title>
+        <year>1964</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Patricia is guide of a travel agency. One night, when accompanying a group of tourists through the old Madrid,  she meets Carlos and falls for him. Days later, Patricia embarks on a summer cruise meeting up again with Carlos. The romance begins, but Patricia is not the only one chasing Carlos. Three villains want to kidnap him</description>
+        <imageUrl>https://img.youtube.com/vi/jZA2X_ZylUw/0.jpg</imageUrl>
+        <videoId>jZA2X_ZylUw</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>8 Winds</title>
         <year>2021</year>
         <genre>Comedy</genre>
@@ -6899,6 +7089,21 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Love Hurts</title>
+        <year>1990</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>The story of Paul Weaver and his strained relationships with women and his family.</description>
+        <imageUrl>https://img.youtube.com/vi/EjEaVQFH-Cg/0.jpg</imageUrl>
+        <videoId>EjEaVQFH-Cg</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -7826,6 +8031,23 @@
             <sub>zh</sub>
         </available_subtitles>
         <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Charme-Schule</title>
+        <year>2025</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/zf7ttvPGHQo/0.jpg</imageUrl>
+        <videoId>zf7ttvPGHQo</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
             <audio>en</audio>
         </available_audio>
     </movie>
@@ -8844,6 +9066,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Peter Steiners Theaterstadl - Kreszenzia - Göttin der Liebe</title>
+        <year>2008</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description />
+        <imageUrl>https://img.youtube.com/vi/HSVZMk31EgU/0.jpg</imageUrl>
+        <videoId>HSVZMk31EgU</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -12088,6 +12328,26 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Cassy Jones, the Magnificent Seducer</title>
+        <year>1972</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>A tireless and incorrigible seducer looks for - and seems to find - the woman of his life.</description>
+        <imageUrl>https://img.youtube.com/vi/fQpGKhtQtwY/0.jpg</imageUrl>
+        <videoId>fQpGKhtQtwY</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Cute High Earth Defense Club LOVE! LOVE! on STAGE</title>
         <year>2025</year>
         <genre>Comedy</genre>
@@ -12527,6 +12787,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Christmas Eve in Miller's Point</title>
+        <year>2024</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>A family gathers on Christmas Eve for what could be the last holiday in their ancestral home. As the night wears on and tensions arise, one of the teenagers sneaks out with her friends to claim the wintry suburb for her own.</description>
+        <imageUrl>https://img.youtube.com/vi/hT6h8r5L9Es/0.jpg</imageUrl>
+        <videoId>hT6h8r5L9Es</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Legend of the Psychotic Forest Ranger</title>
         <year>2011</year>
         <genre>Comedy</genre>
@@ -12708,6 +12985,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Robbery</title>
+        <year>2017</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>What's going to happen when these though times get worse and there are more robbers than bars?</description>
+        <imageUrl>https://img.youtube.com/vi/jpIHyxRreMI/0.jpg</imageUrl>
+        <videoId>jpIHyxRreMI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Getting Even with Dad</title>
         <year>1994</year>
         <genre>Comedy</genre>
@@ -12820,6 +13114,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Phantom of the Red House</title>
+        <year>1956</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>A millionaire's ghost watches while his heirs murder each other over his fortune.</description>
+        <imageUrl>https://img.youtube.com/vi/-N8Cy90KMy4/0.jpg</imageUrl>
+        <videoId>-N8Cy90KMy4</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -13049,6 +13361,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Invisible War</title>
+        <year>Nedostupno</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Convinced of an imminent world war, two friends decide to take refuge in the famous ruins of Epecuén. With water as their most precious resource, they embark on a hilarious adventure to protect it.</description>
+        <imageUrl>https://img.youtube.com/vi/ohsEkfMeTZw/0.jpg</imageUrl>
+        <videoId>ohsEkfMeTZw</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -14262,6 +14592,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Special Delivery</title>
+        <year>1955</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Complications ensue when a U.S. diplomat discovers that he has a baby on his hands and an undercover gal in his arms.</description>
+        <imageUrl>https://img.youtube.com/vi/APRv1DU_hQo/0.jpg</imageUrl>
+        <videoId>APRv1DU_hQo</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Parenting 101</title>
         <year>2025</year>
         <genre>Comedy</genre>
@@ -15107,6 +15455,22 @@
             <sub>ur</sub>
             <sub>vi</sub>
             <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Indefenso</title>
+        <year>1990</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>After leaving school, a boy witnesses a chase and betrays the person being pursued. Back home, someone follows the boy.</description>
+        <imageUrl>https://img.youtube.com/vi/3zmDQP03-DA/0.jpg</imageUrl>
+        <videoId>3zmDQP03-DA</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -16040,6 +16404,23 @@
             <audio>en</audio>
             <audio>it</audio>
             <audio>ru</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Ernest Saves Christmas</title>
+        <year>1988</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>When Santa Claus decides to retire and pass on his magic bag of Christmas surprises to a new Saint Nick, he enlists the aid of a perky teen runaway and hapless taxi driver Ernest P. Worrell, who must convince a skeptical Florida kiddie-show host to take over the post of Father Christmas before his agent signs him into a movie deal that will ruin his child-friendly image.</description>
+        <imageUrl>https://img.youtube.com/vi/gYKgenuVh8U/0.jpg</imageUrl>
+        <videoId>gYKgenuVh8U</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -18819,6 +19200,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Out of Breath</title>
+        <year>2021</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Sometimes a friendship is all you need to get through the toughest moments.</description>
+        <imageUrl>https://img.youtube.com/vi/xeLtJ8cSh6M/0.jpg</imageUrl>
+        <videoId>xeLtJ8cSh6M</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -24415,6 +24814,22 @@
             <sub>th</sub>
             <sub>tr</sub>
             <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Shaquille O'Neal STAND-UP COMEDY</title>
+        <year>2023</year>
+        <genre>Comedy</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/_w1m-TGZ0yw/0.jpg</imageUrl>
+        <videoId>_w1m-TGZ0yw</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>

@@ -2169,6 +2169,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Una Compañera encantadora</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/vH8EazrChtc/0.jpg</imageUrl>
+        <videoId>vH8EazrChtc</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A Deranged Teen</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -2966,6 +2982,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Mandíbulas congeladas</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/OxVk_f4AsNE/0.jpg</imageUrl>
+        <videoId>OxVk_f4AsNE</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -3934,96 +3968,16 @@
         </available_audio>
     </movie>
     <movie>
-        <title>She Has 30 Days to Get PregnantAnd Zero Boyfriend! Rom-Com</title>
+        <title>El Jefe del Crimen</title>
         <year>2026</year>
         <genre>Drama</genre>
         <type>film</type>
         <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/UsP1j-Rc1zY/0.jpg</imageUrl>
-        <videoId>UsP1j-Rc1zY</videoId>
+        <imageUrl>https://img.youtube.com/vi/zUT-5d9jnUE/0.jpg</imageUrl>
+        <videoId>zUT-5d9jnUE</videoId>
         <available_subtitles>
-            <sub>ar</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
             <sub>en</sub>
             <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fi</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>sr</sub>
-            <sub>sv</sub>
-            <sub>sw</sub>
-            <sub>ta</sub>
-            <sub>te</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>uk</sub>
-            <sub>ur</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>LA MUJER INTENTÓ ELIMINAR A SUS RIVALES! La intrusa</title>
-        <year>2026</year>
-        <genre>Drama</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/z32HFAAoH48/0.jpg</imageUrl>
-        <videoId>z32HFAAoH48</videoId>
-        <available_subtitles>
-            <sub>de</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>pt</sub>
-            <sub>ru</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>es</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>UNA OBSESIÓN QUE ENVENENA EL ALMA! La intrusa</title>
-        <year>2026</year>
-        <genre>Drama</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/6G42jRm4-cA/0.jpg</imageUrl>
-        <videoId>6G42jRm4-cA</videoId>
-        <available_subtitles>
-            <sub>de</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>pt</sub>
-            <sub>ru</sub>
-            <sub>uk</sub>
         </available_subtitles>
         <available_audio>
             <audio>es</audio>

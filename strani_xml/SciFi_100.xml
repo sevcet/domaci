@@ -1003,6 +1003,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Apocalypse of Ice</title>
+        <year>2020</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Earthquakes cause a massive polar vortex that covers most of the planet, a family must make their way to a safe zone at the equator.</description>
+        <imageUrl>https://img.youtube.com/vi/RXF2zmLPp4A/0.jpg</imageUrl>
+        <videoId>RXF2zmLPp4A</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Revolt</title>
         <year>2017</year>
         <genre>SciFi</genre>
@@ -1921,6 +1937,23 @@
             <sub>zh</sub>
         </available_subtitles>
         <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Mongolischer Todeswurm</title>
+        <year>2026</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/WdKkH4Z5FEI/0.jpg</imageUrl>
+        <videoId>WdKkH4Z5FEI</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
             <audio>en</audio>
         </available_audio>
     </movie>
@@ -3539,6 +3572,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Danik, el viajero del tiempo</title>
+        <year>1996</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Danik, El Viajero Del Tiempo tells the story of an architect dude (Oscar Bonfiglio) who's very irresponsible &amp;amp; extremely cruel. All this dude ever does is drink heavily, smoke heavily, and be cruel to his steady (&amp;amp; pregnant) girlfriend (Maribel Palmer). One night after drinking heavily (as usual), the architect dude is visited by a female alien being from the future. The femalien from the future tells him that 7 years ago she used him to conceive a child and that now is the time for him to meet Danik, their 7 year old martian child. The femalien wants Danik to learn stuff from his 'father' and she wants the 'father' to learn how to be a better person from Danik. So, human father &amp;amp; martian son start out rough at first but then they quickly get along, they start to improve themselves, and Danik uses his powers to entertain the neighborhood children.</description>
+        <imageUrl>https://img.youtube.com/vi/v7ogofQbm-I/0.jpg</imageUrl>
+        <videoId>v7ogofQbm-I</videoId>
+        <available_subtitles>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Timestalker</title>
         <year>2024</year>
         <genre>SciFi</genre>
@@ -3957,6 +4006,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Sinbad and the Minotaur</title>
+        <year>2011</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Sinbad, armed with rumors of ancient gold, finds himself sneaking into the desert camp of the evil sorcerer Al-Jibar. Hidden among the many relics is an ivory scroll case containing the logs of the pirate Captain Minos, which will lead Sinbad to the golden head of the Colossus of Rhodes.</description>
+        <imageUrl>https://img.youtube.com/vi/dLExFWSZsP8/0.jpg</imageUrl>
+        <videoId>dLExFWSZsP8</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Sword and the Dragon</title>
         <year>1963</year>
         <genre>SciFi</genre>
@@ -3970,6 +4037,23 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Earthtastrophe</title>
+        <year>2016</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>In a white hot flash of light, and with no warning, one minute our moon is there, the next it's gone. Then, a second flash. And that's the last thing anyone on Earth can remember. 11 months later, it's not post- apocalyptic; it's apocalyptic as Earth has been sucked through a wormhole, literally ripping our planet from the inside out. With bizarre disasters and civilization collapsing, our heroes must find a way to survive and get to "safe ground" before it's too late.</description>
+        <imageUrl>https://img.youtube.com/vi/FovdteDyb3Y/0.jpg</imageUrl>
+        <videoId>FovdteDyb3Y</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -4012,6 +4096,42 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Singularity</title>
+        <year>2017</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>When Elias van Dorne, CEO of the world's largest robotics company, introduces his most powerful invention, Kronos-a super-computer designed to end all wars-it determines that humans are the biggest threat and launches a worldwide attack on mankind. A small band of survivors must form an unlikely alliance to survive the greatest artificial intelligence threat man will ever know.</description>
+        <imageUrl>https://img.youtube.com/vi/TthLIOBjXHc/0.jpg</imageUrl>
+        <videoId>TthLIOBjXHc</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>UFO: Red alert... Attack on Earth!</title>
+        <year>1971</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Few people know of the chilling reality behind the mysterious phenomenon of unidentified flying objects. Beings from a dying planet have arrived on Earth to kidnap humans and take over their vital organs. Against this threat, SHADO has been created, a secret organisation equipped with the most advanced technology and the best men.</description>
+        <imageUrl>https://img.youtube.com/vi/n2qctccPfmU/0.jpg</imageUrl>
+        <videoId>n2qctccPfmU</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -4295,6 +4415,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Time Traveller: The Girl Who Leapt Through Time</title>
+        <year>2010</year>
+        <genre>SciFi</genre>
+        <type>film</type>
+        <description>Akari Yoshiyama is graduating high school soon and is expected to lead new life after she passes the university entrance exam, while her mother is working as a pharmacologist. However, her mother has a car accident and the situation is totally changed. She decides to go to 1972 to fulfill her mother's wish.</description>
+        <imageUrl>https://img.youtube.com/vi/t5-es5PlQUs/0.jpg</imageUrl>
+        <videoId>t5-es5PlQUs</videoId>
+        <available_subtitles>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>SUPERMAN 2026: Justice League</title>
         <year>2026</year>
         <genre>SciFi</genre>
@@ -4334,332 +4470,6 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Beverly Hills Vamps</title>
-        <year>2026</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/5oLGgdzrw4o/0.jpg</imageUrl>
-        <videoId>5oLGgdzrw4o</videoId>
-        <available_subtitles>
-            <sub>zh</sub>
-            <sub>ko</sub>
-            <sub>en</sub>
-            <sub>nl</sub>
-            <sub>el</sub>
-            <sub>it</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>su</sub>
-            <sub>hi</sub>
-            <sub>fil</sub>
-            <sub>id</sub>
-            <sub>da</sub>
-            <sub>fa</sub>
-            <sub>de</sub>
-            <sub>fr</sub>
-            <sub>si</sub>
-            <sub>jv</sub>
-            <sub>vi</sub>
-            <sub>iw</sub>
-            <sub>no</sub>
-            <sub>bn</sub>
-            <sub>tr</sub>
-            <sub>ja</sub>
-            <sub>bg</sub>
-            <sub>ro</sub>
-            <sub>ar</sub>
-            <sub>ru</sub>
-            <sub>pt</sub>
-            <sub>ms</sub>
-            <sub>es</sub>
-            <sub>ml</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>pl</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>White Sky</title>
-        <year>2021</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>When three campers witness an alien mothership descending on their town and turning the population into "Altered" human beings, they team up with a reclusive stranger who offers to guide them to safety. As they're chased deep into the forest and one of them becomes infected, they realize there's nowhere to hide from the Altered horde that seems intent upon finding and assimilating them.</description>
-        <imageUrl>https://img.youtube.com/vi/a3tIePkvZ-s/0.jpg</imageUrl>
-        <videoId>a3tIePkvZ-s</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>The Secret of Karma</title>
-        <year>2020</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>The story of a man who sees his past lives from before he was born after being declared dead for the second time.</description>
-        <imageUrl>https://img.youtube.com/vi/tYtSnb1f_SM/0.jpg</imageUrl>
-        <videoId>tYtSnb1f_SM</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Angel's Tide</title>
-        <year>1995</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>Diane Collier, a woman of the 90's who has achieved almost everything a career woman could want, is stricken with a terminal illness that even her good credit cards cannot protect her from. As she balances denial and acceptance, she tries to "hold on" to her world through indulgence in sex and chocolate and consumption of material goods while trying to make peace with her father after years of self-imposed exile. Her father, a painter who never forgave Diane for going into the commercial art field, tries to welcome her back, but their personalities are on a crash collision course, and he is unable to be the willing ear for her secret, that she will soon die. The image of time slipping by is accentuated for Diane when she meets a wise clock-shop owner who rents her an apartment near her parents' house, while a mysterious angel, a cherubic little girl appears to Diane alone, calling her, inspiring her to paint a portrait of the angel and to face her destiny.</description>
-        <imageUrl>https://img.youtube.com/vi/1NjX8h_N0I0/0.jpg</imageUrl>
-        <videoId>1NjX8h_N0I0</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Space Rage</title>
-        <year>1985</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>In this sci-fi/western film set two hundred years from now, a bank robber, Grange is captured and sentenced to the penal colony on the mining planet Proxima Centauri 3 where he meets bounty-hunter Walker, and the Colonel, a retired policeman from LA who was considered the best of his kind. Grange is a dangerous lunatic and Walker and the Colonel must team up to keep him from escaping.</description>
-        <imageUrl>https://img.youtube.com/vi/h5KEBxrtslA/0.jpg</imageUrl>
-        <videoId>h5KEBxrtslA</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>The Ground Beneath Our Feet</title>
-        <year>2024</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>Emma Bryant feels swallowed by the growing darkness of today's culture. Forced to move in with her grandpa, she stumbles upon an old diary that transports her into a world far different from her own. There, Emma realizes something vital is missing in the 21st century. Determined to uncover it, she searches tirelessly—only to learn it cannot be acquired, but must be received.</description>
-        <imageUrl>https://img.youtube.com/vi/oBdirOQSxkA/0.jpg</imageUrl>
-        <videoId>oBdirOQSxkA</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>L'Armée de Satan</title>
-        <year>2026</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/1e2g_MIKMrI/0.jpg</imageUrl>
-        <videoId>1e2g_MIKMrI</videoId>
-        <available_subtitles>
-            <sub>en</sub>
-            <sub>fr</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Planetarium</title>
-        <year>2016</year>
-        <genre>SciFi</genre>
-        <type>film</type>
-        <description>In 1930s France, two sisters who are thought to be able to communicate with ghosts meet a visionary producer while performing in Paris.</description>
-        <imageUrl>https://img.youtube.com/vi/aEAR4YoBxwU/0.jpg</imageUrl>
-        <videoId>aEAR4YoBxwU</videoId>
-        <available_subtitles>
-            <sub>en</sub>
-            <sub>fr</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
         </available_audio>
     </movie>
 </category>

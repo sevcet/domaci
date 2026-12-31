@@ -2908,6 +2908,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>La Esposa de Mi Maestro</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/LST_YIGq5zo/0.jpg</imageUrl>
+        <videoId>LST_YIGq5zo</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>少女登台迎戰被嘲笑哪料她武功高強秒殺日本第一高手 抗日 MMA</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -3444,6 +3461,24 @@
             <audio>de</audio>
             <audio>fr</audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Judas' Kiss</title>
+        <year>1954</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>The story of Judas's betrayal of Christ.</description>
+        <imageUrl>https://img.youtube.com/vi/pKxiJQISNUs/0.jpg</imageUrl>
+        <videoId>pKxiJQISNUs</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es-419</audio>
         </available_audio>
     </movie>
     <movie>
@@ -5315,6 +5350,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Problemas de Adolescentes</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/raezedyexTM/0.jpg</imageUrl>
+        <videoId>raezedyexTM</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es-419</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>He Steals Superheroes Powers with One TouchA Nerd Wants to Rule the Universe</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -5537,6 +5590,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Buenos días, asesino</title>
+        <year>2022</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/5wOHG7M8X8A/0.jpg</imageUrl>
+        <videoId>5wOHG7M8X8A</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -6102,6 +6173,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Ley de Pandillas</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/mIGgaA4eY4c/0.jpg</imageUrl>
+        <videoId>mIGgaA4eY4c</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Colony 2029They Thought Theyd Escaped the ZombiesUntil Their Train Broke Down in the Wrong Zone</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -6451,6 +6540,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>A Feira dos Pesadelos</title>
+        <year>2021</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/EZbUguGz6og/0.jpg</imageUrl>
+        <videoId>EZbUguGz6og</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>DE INDIGENTE A LA ALTA SOCIEDAD! Escuela de vagabundos</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -6706,6 +6813,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Der Hexenkrieg</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/gVJR7QA09pI/0.jpg</imageUrl>
+        <videoId>gVJR7QA09pI</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -7241,6 +7366,25 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Un pesado secreto</title>
+        <year>2021</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/cm8JzvQneUo/0.jpg</imageUrl>
+        <videoId>cm8JzvQneUo</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Her dream vacation becomes a fight for survival</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -7711,6 +7855,23 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Un Soldado Roto</title>
+        <year>2021</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/dNfizoJyRL8/0.jpg</imageUrl>
+        <videoId>dNfizoJyRL8</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>es-419</audio>
         </available_audio>
     </movie>
     <movie>
@@ -8221,6 +8382,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>El Jefe del Crimen</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/zUT-5d9jnUE/0.jpg</imageUrl>
+        <videoId>zUT-5d9jnUE</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Cheater Wife</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -8720,6 +8897,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>La Detective</title>
+        <year>2014</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Written and directed by Chayo Saldarriaga</description>
+        <imageUrl>https://img.youtube.com/vi/Q0Hji_zH_qA/0.jpg</imageUrl>
+        <videoId>Q0Hji_zH_qA</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A Body to Rent</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -8915,6 +9110,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>El Pecado Del Cura</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/Hzl1_EW1zqA/0.jpg</imageUrl>
+        <videoId>Hzl1_EW1zqA</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -9927,6 +10140,26 @@
         </available_audio>
     </movie>
     <movie>
+        <title>El Genio Malvado</title>
+        <year>2023</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/IX7NFdioohw/0.jpg</imageUrl>
+        <videoId>IX7NFdioohw</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>fr</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A handyman is hired on a fixer upper but the basement hides morbid secrets</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -10166,6 +10399,24 @@
         <available_audio>
             <audio>en</audio>
             <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Ameaça Maligna</title>
+        <year>2023</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/U4tF2T9ODTs/0.jpg</imageUrl>
+        <videoId>U4tF2T9ODTs</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -10823,6 +11074,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Until the End of the World</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Manuel's life is upended when Esmeralda, his lost love from 15 years ago, calls unexpectedly. Despite being set to marry another, he rediscovers Esmeralda, and they realize their love transcends time.</description>
+        <imageUrl>https://img.youtube.com/vi/d6hDKu94Vd8/0.jpg</imageUrl>
+        <videoId>d6hDKu94Vd8</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>2025動作大片10大殺手攻擊老乞丐不料被老乞丐瞬間反殺 抗日 MMA</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -10847,6 +11116,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Asesinato para Cenar</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/KfOHU6XfM28/0.jpg</imageUrl>
+        <videoId>KfOHU6XfM28</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -11626,6 +11913,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>El Niña Secuestrada</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/nKNlCsUBaRA/0.jpg</imageUrl>
+        <videoId>nKNlCsUBaRA</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Summer of Firsts</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -11724,6 +12029,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Die Liebe Des Lehrers</title>
+        <year>2023</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/puRjv7ryKvo/0.jpg</imageUrl>
+        <videoId>puRjv7ryKvo</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Younger Sister Assaulted at SchoolJailed Brother Breaks Out and Made Them Regret</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -11752,6 +12075,24 @@
             <sub>zh</sub>
         </available_subtitles>
         <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Young Mothers</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Housed in a shelter for young mothers, Jessica, Perla, Julia, Ariane, and Naïma, all of whom have grown up in difficult circumstances, struggle to obtain a better life for themselves and their children.</description>
+        <imageUrl>https://img.youtube.com/vi/NN1GDnGhqeY/0.jpg</imageUrl>
+        <videoId>NN1GDnGhqeY</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
             <audio>en</audio>
         </available_audio>
     </movie>
@@ -12532,6 +12873,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Preso em uma Tempestade</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/wNlN9AfgNns/0.jpg</imageUrl>
+        <videoId>wNlN9AfgNns</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>2025動作大片神槍手喬裝乞丐過安檢狙殺日軍一個營 抗日 MMA</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -12855,6 +13214,24 @@
         </available_subtitles>
         <available_audio>
             <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Lutadores de Ferro</title>
+        <year>2023</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/wnDfXm32DWg/0.jpg</imageUrl>
+        <videoId>wnDfXm32DWg</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -13892,6 +14269,25 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Venganza a Sangre Fría</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/8lE40EZxBNg/0.jpg</imageUrl>
+        <videoId>8lE40EZxBNg</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>es-419</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Mel Gibson - 1979 - Tim - A chance meeting. An impossible love story come true</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -14431,6 +14827,22 @@
             <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>SUPERSOLDADO</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/5T1Y7xb833Q/0.jpg</imageUrl>
+        <videoId>5T1Y7xb833Q</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -15620,6 +16032,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Un Compromiso Navideño</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/vjrHJP6-a5g/0.jpg</imageUrl>
+        <videoId>vjrHJP6-a5g</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>La Madrina Más METICHE y Divertida Del Pueblo! La comadrita Cine Mexicano</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -15715,6 +16145,22 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Accidente de Ovni</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/DdcnCsBMh4M/0.jpg</imageUrl>
+        <videoId>DdcnCsBMh4M</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -17164,6 +17610,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>O Leviatã</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/csj28j1Wv9g/0.jpg</imageUrl>
+        <videoId>csj28j1Wv9g</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Born Into Crime</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -17541,6 +18005,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Verano en Misisipi</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/p9jXklYmDls/0.jpg</imageUrl>
+        <videoId>p9jXklYmDls</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -17995,6 +18477,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Guerreiro Urbano</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/dEJfwGnZ6ag/0.jpg</imageUrl>
+        <videoId>dEJfwGnZ6ag</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -18650,6 +19150,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Muerte en el Cielo</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/oBYSEVKI5Rw/0.jpg</imageUrl>
+        <videoId>oBYSEVKI5Rw</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>倭寇抓走大批姑娘功夫小子單槍匹馬殺入倭寇老巢營救 抗日 MMA</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -18755,6 +19273,25 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>El Secreto del Pareja</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/05U_KCuWVfk/0.jpg</imageUrl>
+        <videoId>05U_KCuWVfk</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>es-419</audio>
         </available_audio>
     </movie>
     <movie>
@@ -18900,6 +19437,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Case of the Wee Murdered Woman</title>
+        <year>1955</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Ghosts and premonitions; a married woman discovers the true love of her life while being plagued with supernatural phenomena relating to her imminent murder. It's a comedy.</description>
+        <imageUrl>https://img.youtube.com/vi/0NSEzd429Yo/0.jpg</imageUrl>
+        <videoId>0NSEzd429Yo</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -20244,6 +20799,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>A Guerra Invisível</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description />
+        <imageUrl>https://img.youtube.com/vi/_2KWCyBJxqE/0.jpg</imageUrl>
+        <videoId>_2KWCyBJxqE</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -22180,6 +22753,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Santa es un Adolescente</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/O4pzFRd1mpM/0.jpg</imageUrl>
+        <videoId>O4pzFRd1mpM</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Shadow Dancer The greatest stories aren't always found in books</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -22918,6 +23508,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Máquina Exterminadora</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/Zk_AZiEt31A/0.jpg</imageUrl>
+        <videoId>Zk_AZiEt31A</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>All She Ever Wanted</title>
         <year>1996</year>
         <genre>Drama</genre>
@@ -23009,6 +23617,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Un Corazón que Proteger</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/YX05C2TuNLE/0.jpg</imageUrl>
+        <videoId>YX05C2TuNLE</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Virus Sparks a Deadly InfectionSpecial Forces Escape, Only to Face Zombie Soldiers</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -23087,6 +23713,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Asesino de Madera</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/Stzkx171sCU/0.jpg</imageUrl>
+        <videoId>Stzkx171sCU</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -23894,6 +24538,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Pirahna Asesino</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/KXSaKCEVgf4/0.jpg</imageUrl>
+        <videoId>KXSaKCEVgf4</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>es-419</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Wolf Girl 20: Old man rips off mask its a handsome guy?! Youve protected me all along!</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -24111,6 +24772,23 @@
             <audio>pt</audio>
             <audio>es</audio>
             <audio>it</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Escondite En Casa</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/WukTTIfXbbo/0.jpg</imageUrl>
+        <videoId>WukTTIfXbbo</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -25668,6 +26346,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Die Rache der Erde</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/oNt1Ka206oI/0.jpg</imageUrl>
+        <videoId>oNt1Ka206oI</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Chinese Painter</title>
         <year>2022</year>
         <genre>Drama</genre>
@@ -26340,6 +27035,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Emboscada de Reyes</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/lVfz5vS3pag/0.jpg</imageUrl>
+        <videoId>lVfz5vS3pag</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -27141,6 +27854,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Eine Ungeeignete Mutter</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/1vYj253mGNo/0.jpg</imageUrl>
+        <videoId>1vYj253mGNo</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>2025動作大片被處以極刑的囚犯竟是最強獵人逆境反殺日軍5000人 抗日 MMA</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -27264,6 +27994,42 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Mega Gusano</title>
+        <year>2023</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/08Ed797qQbY/0.jpg</imageUrl>
+        <videoId>08Ed797qQbY</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Bestia Suelta</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/vlCu6qz6tD0/0.jpg</imageUrl>
+        <videoId>vlCu6qz6tD0</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -27440,6 +28206,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Ein Letzter Schuss</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/VEqZ1sHXD9I/0.jpg</imageUrl>
+        <videoId>VEqZ1sHXD9I</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A General Disguised as an Assassin Infiltrates the Capital Alone to Slay the Massacre Mastermind!</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -27483,6 +28267,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Crocodilo Robótico</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/P7dq7iOf6ZE/0.jpg</imageUrl>
+        <videoId>P7dq7iOf6ZE</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -27635,6 +28437,22 @@
         </available_subtitles>
         <available_audio>
             <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>La Matriarca Lazarov</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/Xl0ILCc0iXg/0.jpg</imageUrl>
+        <videoId>Xl0ILCc0iXg</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -27922,6 +28740,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>La Víctima Del Dentista</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/6wNdbl8WFys/0.jpg</imageUrl>
+        <videoId>6wNdbl8WFys</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Careless surfers venture in the territory of a 30-foot-long predator</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -28102,6 +28938,24 @@
         </available_subtitles>
         <available_audio>
             <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Mega Verme</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/eaIoQRq_Oxo/0.jpg</imageUrl>
+        <videoId>eaIoQRq_Oxo</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -29099,6 +29953,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Amor Mítico</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/SQ6aEgiDThk/0.jpg</imageUrl>
+        <videoId>SQ6aEgiDThk</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The House of Shadows Full Length Movie</title>
         <year>2023</year>
         <genre>Drama</genre>
@@ -29192,6 +30064,22 @@
             <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Leidenschaft und Verdammnis</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/Xlg3JWcahWo/0.jpg</imageUrl>
+        <videoId>Xlg3JWcahWo</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -29936,6 +30824,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Infierno de Navidad</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/3TvmkSd2lR0/0.jpg</imageUrl>
+        <videoId>3TvmkSd2lR0</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -30964,6 +31870,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Aluno e Professor</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/Upx2cx3KASg/0.jpg</imageUrl>
+        <videoId>Upx2cx3KASg</videoId>
+        <available_subtitles>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>日本高手瞧不起80歲老頭豈料老頭單手一招打敗他 抗日 MMA</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -31293,6 +32215,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Bestias Despiertas</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/LmqqiA0HqRI/0.jpg</imageUrl>
+        <videoId>LmqqiA0HqRI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>LA LEYENDA DEL COLOSO Y SU GRAN SECRETO! Lo que le pasó a Sansón</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -31439,6 +32379,22 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Vaquero Navideño</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/UtPyPJpllIg/0.jpg</imageUrl>
+        <videoId>UtPyPJpllIg</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -31616,6 +32572,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>La Trampa Del Cazador</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/TbPvi1-6Zvc/0.jpg</imageUrl>
+        <videoId>TbPvi1-6Zvc</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -31830,6 +32804,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Uma Nova Vida Juntos</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/CVZBVF8ZMiA/0.jpg</imageUrl>
+        <videoId>CVZBVF8ZMiA</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Sherlock Holmes: Silver Blaze Directed by Thomas Bentley</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -31929,6 +32921,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Amando a Ibiza</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/ufnPRXgNbDc/0.jpg</imageUrl>
+        <videoId>ufnPRXgNbDc</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Kings of Kung Fu Three Trials, One Reward</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -31963,6 +32971,24 @@
             <audio>en</audio>
             <audio>id</audio>
             <audio>it</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>El Pacto Decreto</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/yfCN6lxezk8/0.jpg</imageUrl>
+        <videoId>yfCN6lxezk8</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -32662,6 +33688,24 @@
         <available_audio>
             <audio>fr</audio>
             <audio>it</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Una Joven Problemática</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/XIDFg4r4vQw/0.jpg</imageUrl>
+        <videoId>XIDFg4r4vQw</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -33495,6 +34539,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Una Madre Inadecuada</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/wiEYirNTb4s/0.jpg</imageUrl>
+        <videoId>wiEYirNTb4s</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Mel Gibson is Tim - The Summer of Our Dreams</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -34186,6 +35248,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Una Criatura Perfecta</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/2CciL_728bg/0.jpg</imageUrl>
+        <videoId>2CciL_728bg</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>They Messed with the Wrong Marine</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -34361,6 +35441,22 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Der neue Rekrut</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/cF1fXmXl5EU/0.jpg</imageUrl>
+        <videoId>cF1fXmXl5EU</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -34915,6 +36011,25 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Un Error de Hermanos</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/J7Y0aSc3Zvg/0.jpg</imageUrl>
+        <videoId>J7Y0aSc3Zvg</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>es-419</audio>
         </available_audio>
     </movie>
     <movie>
@@ -35681,6 +36796,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Adversario Mortal</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/0zIiGqJqDog/0.jpg</imageUrl>
+        <videoId>0zIiGqJqDog</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Two agents, one island, and a venomous monster nobody expected</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -36051,6 +37184,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Castro - Mi asesino gentil</title>
+        <year>2021</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/JguCeESTPno/0.jpg</imageUrl>
+        <videoId>JguCeESTPno</videoId>
+        <available_subtitles>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es-419</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A Prize of Arms Breaking into the army: The heist that burned the rulebook</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -36140,6 +37290,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Lutador Sobrenatural</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/7pC4T7n9XZc/0.jpg</imageUrl>
+        <videoId>7pC4T7n9XZc</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -36371,6 +37539,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Last Opportunity</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>As a family faces mounting personal and financial challenges, they must rely on faith, love, and perseverance to overcome the obstacles threatening their future.</description>
+        <imageUrl>https://img.youtube.com/vi/eGw1IVaEGq0/0.jpg</imageUrl>
+        <videoId>eGw1IVaEGq0</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es-419</audio>
         </available_audio>
     </movie>
     <movie>
@@ -36623,6 +37809,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Sensaciones extrêmes</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/U6R8GrDquYU/0.jpg</imageUrl>
+        <videoId>U6R8GrDquYU</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Mercenaries Surround Route 66! A Bloody LifeandDeath Clash Who Will Last?</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -36666,6 +37870,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Una esposa ideal</title>
+        <year>2022</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/WQxGO9yX-Rk/0.jpg</imageUrl>
+        <videoId>WQxGO9yX-Rk</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -37051,6 +38273,22 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>El Megaaccidente</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/krT76_rLriY/0.jpg</imageUrl>
+        <videoId>krT76_rLriY</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -37543,6 +38781,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Atorrante (La venganza de la tierra)</title>
+        <year>1939</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>A misogynistic teacher marries one of his students and then accidentally kills her.</description>
+        <imageUrl>https://img.youtube.com/vi/-jbRRA2atW4/0.jpg</imageUrl>
+        <videoId>-jbRRA2atW4</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Sherlock is Back</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -37931,6 +39186,41 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Tempestade Negra</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/xU3ZDSLKMqU/0.jpg</imageUrl>
+        <videoId>xU3ZDSLKMqU</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Secretos de alcoba</title>
+        <year>1977</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description />
+        <imageUrl>https://img.youtube.com/vi/i8MBdZG6nIE/0.jpg</imageUrl>
+        <videoId>i8MBdZG6nIE</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Night of the Living Dead One house, No escape : They won't stay dead!</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -38163,6 +39453,23 @@
         </available_subtitles>
         <available_audio>
             <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Das Entführte Kind</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/EgpFGHSHW48/0.jpg</imageUrl>
+        <videoId>EgpFGHSHW48</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -38439,6 +39746,23 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Señales del Apocalipsis</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/JzzROk6JzW0/0.jpg</imageUrl>
+        <videoId>JzzROk6JzW0</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -38753,6 +40077,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Deuses Gregos</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/C_D0SdiVmG4/0.jpg</imageUrl>
+        <videoId>C_D0SdiVmG4</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>She can't ever leave the haunted Manor</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -38799,6 +40141,42 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>CATÁSTROFE DE GELO</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/p_rrCfqSgKE/0.jpg</imageUrl>
+        <videoId>p_rrCfqSgKE</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>El Enlace Secreto</title>
+        <year>2023</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/uIyYT8llLYw/0.jpg</imageUrl>
+        <videoId>uIyYT8llLYw</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -40295,6 +41673,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Adolescente Curioso</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/TQBi2VSRgVU/0.jpg</imageUrl>
+        <videoId>TQBi2VSRgVU</videoId>
+        <available_subtitles>
+            <sub>es</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>es</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>被擒女囚犯竟是頂級高手掙脫鐵鏈反殺全場 抗日 MMA</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -41091,6 +42487,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Luna de Meteoritos</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/-QOCFYC8yF4/0.jpg</imageUrl>
+        <videoId>-QOCFYC8yF4</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>2025動作大片野人在叢林處處設陷阱殺得日軍心驚膽戰 抗日 MMA</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -41675,6 +43087,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>O Apocalipse Aproxima-se</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/3k35crCBBB4/0.jpg</imageUrl>
+        <videoId>3k35crCBBB4</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>HE MURDERED HER ON A TRAIN... AND A KID SAW IT ALL! Inner Sanctum</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -41842,6 +43272,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Una Tentación Irresistible</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/4wsMHB44ROY/0.jpg</imageUrl>
+        <videoId>4wsMHB44ROY</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -42218,6 +43666,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Un Piloto Como Ningún Otro</title>
+        <year>2023</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/sqJrsgkHRTU/0.jpg</imageUrl>
+        <videoId>sqJrsgkHRTU</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>小夥竟是神槍手憑藉一把無聲狙消滅日軍一個連 抗日 MMA</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -42345,6 +43811,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Luzifers Prüfung</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/bYAQXkWgWYo/0.jpg</imageUrl>
+        <videoId>bYAQXkWgWYo</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -42790,6 +44274,25 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Familia Rota</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/H6pnERZASrw/0.jpg</imageUrl>
+        <videoId>H6pnERZASrw</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>es-419</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>2025動作大片中國神槍手絕命狙殺1000米擊斃日軍最高指揮官 抗日 MMA</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -43120,6 +44623,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Range of Motion</title>
+        <year>2000</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>A woman intensely believes her husband will recover from a coma during the holiday season.</description>
+        <imageUrl>https://img.youtube.com/vi/4N-sNBc2VsQ/0.jpg</imageUrl>
+        <videoId>4N-sNBc2VsQ</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>28 Days Later: They Put Up a Few Simple FencesNo One Knows the Zombie Gorilla Has Learned to Think</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -43148,6 +44667,22 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Una Navidad Belga</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/7O4Rkam5Slc/0.jpg</imageUrl>
+        <videoId>7O4Rkam5Slc</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -43245,6 +44780,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Deseable Otra Vez</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/ASs3X-nVgV4/0.jpg</imageUrl>
+        <videoId>ASs3X-nVgV4</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -43781,6 +45334,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Reflexión Posesionada</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/-wxXBirHuwA/0.jpg</imageUrl>
+        <videoId>-wxXBirHuwA</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -44440,6 +46011,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Un Flechazo Inesperado</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/Sdnc3awhch0/0.jpg</imageUrl>
+        <videoId>Sdnc3awhch0</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -45741,6 +47330,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Protección Federal</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/7jIf4qbHHCE/0.jpg</imageUrl>
+        <videoId>7jIf4qbHHCE</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Steal to Survive</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -45946,6 +47553,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Ataque Terrestre</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/6Frnmfa26GU/0.jpg</imageUrl>
+        <videoId>6Frnmfa26GU</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -46330,6 +47955,22 @@
         <videoId>x7Um9jnCCto</videoId>
         <available_subtitles>
             <sub>live_chat</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Un Poco de Esperanza</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/5f1z9XKhvhs/0.jpg</imageUrl>
+        <videoId>5f1z9XKhvhs</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
         </available_subtitles>
         <available_audio>
             <audio>es</audio>
@@ -46826,6 +48467,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>La Madre Que No Fue</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/i_9Y9_vxSew/0.jpg</imageUrl>
+        <videoId>i_9Y9_vxSew</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>This scientist must escape from a giant snake to get a precious cure to save the world</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -46900,6 +48559,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Condenado por Amor</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/8NHI6bPOYIY/0.jpg</imageUrl>
+        <videoId>8NHI6bPOYIY</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -47090,6 +48767,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Intervención del FBI</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/dp9dC5b6Ofk/0.jpg</imageUrl>
+        <videoId>dp9dC5b6Ofk</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -48234,6 +49929,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Un Verdad Hiriente</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/Rbt1UObPRCE/0.jpg</imageUrl>
+        <videoId>Rbt1UObPRCE</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Burn Don't Play With Fire</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -48595,6 +50308,22 @@
         <imageUrl>https://img.youtube.com/vi/LSZgv3FYHro/0.jpg</imageUrl>
         <videoId>LSZgv3FYHro</videoId>
         <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Karneval der Albträume</title>
+        <year>2022</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/IScnIh2yo8c/0.jpg</imageUrl>
+        <videoId>IScnIh2yo8c</videoId>
+        <available_subtitles>
+            <sub>de</sub>
             <sub>en</sub>
         </available_subtitles>
         <available_audio>
@@ -49213,6 +50942,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Un Niño que Proteger</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/6ckhHpfkA50/0.jpg</imageUrl>
+        <videoId>6ckhHpfkA50</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A couple turns frat night into bloody revenge rampage</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -49388,6 +51135,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Die Beleidigung eines Ehemannes</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/j7HLuC2QhhY/0.jpg</imageUrl>
+        <videoId>j7HLuC2QhhY</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>HIS CHEATING SPARKED HER REVENGE! The Divorcee Norma Shearer</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -49439,6 +51204,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Matanza Máxima</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/AD9rRKsPV0I/0.jpg</imageUrl>
+        <videoId>AD9rRKsPV0I</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -50167,6 +51950,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>La Edad del Arrepentimiento</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/DNR7fUpFPjM/0.jpg</imageUrl>
+        <videoId>DNR7fUpFPjM</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>She'll Bring Out The Beast In You.</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -50886,6 +52686,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Sr. Futuro Esposo</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/p7bEnYArilU/0.jpg</imageUrl>
+        <videoId>p7bEnYArilU</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>1000日軍屠村村姑跳入水裡反擊全殲日軍 抗日 MMA</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -51246,6 +53064,42 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Sunday's Illness</title>
+        <year>2018</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Annabel is a successful businesswoman with a wealthy husband. At a reception in her villa she meets a woman, a member of the catering staff who has been hired for the evening. This woman is none other than her own daughter Chiara, whom she had left over thirty years ago. Chiara was just eight years old at the time. She now approaches her mother with an unusual request: to spend ten days together with her.</description>
+        <imageUrl>https://img.youtube.com/vi/Pf1KWZrJCMo/0.jpg</imageUrl>
+        <videoId>Pf1KWZrJCMo</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Kidnapper</title>
+        <year>1958</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>A group of poor people living on the bare minimum in a slum, trying to survive in a world that seems to have no place for them. With a tone raw and realistic story portrays their daily tragedies, and their struggle to survive.</description>
+        <imageUrl>https://img.youtube.com/vi/mkUd2YXE1zo/0.jpg</imageUrl>
+        <videoId>mkUd2YXE1zo</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Evil Threat</title>
         <year>2024</year>
         <genre>Drama</genre>
@@ -51572,6 +53426,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>El Tesoro Da Vinci</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/8i1NJckUmc4/0.jpg</imageUrl>
+        <videoId>8i1NJckUmc4</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>2025動作大片吃燒餅的村姑竟是功夫高手一人對戰日軍整精銳部隊 抗日 MMA</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -51597,6 +53467,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Un Divorcio Difícil</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/ty3c7_qswcs/0.jpg</imageUrl>
+        <videoId>ty3c7_qswcs</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -51701,6 +53589,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Amenaza Alemana</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/ajyFSsMOXT4/0.jpg</imageUrl>
+        <videoId>ajyFSsMOXT4</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -55169,6 +57075,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>La Amenaza Maligna</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/KoXBsiNETrM/0.jpg</imageUrl>
+        <videoId>KoXBsiNETrM</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>10個高手圍攻街邊吃麵的小夥不料被小夥一雙筷子秒殺他們 抗日 MMA</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -55519,6 +57443,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>A Vingança da Terra</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/_XCeYngzdAQ/0.jpg</imageUrl>
+        <videoId>_XCeYngzdAQ</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>日軍監獄生死決鬥中國囚犯爆發絕世武功狂虐全場 抗日 MMA</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -55697,6 +57638,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Ungehorsam</title>
+        <year>2016</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>"Disobedience" - tells of the loss of illusions and utopias. Growing up in a Viennese family, marked by the father's vivacious dominance and public fame as editor-in-chief of the 'press', as well as by the mother's puzzling grief for husband and children, Terese seeks another life and joins the commune of action artist Otto Mühl. However, the initially seemingly free love and life experiment fails increasingly.</description>
+        <imageUrl>https://img.youtube.com/vi/p5WX7RI3IMk/0.jpg</imageUrl>
+        <videoId>p5WX7RI3IMk</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>They Claimed Bruce Lee Was Dead... But He Discovered The Terrifying Truth!</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -55747,6 +57705,23 @@
             <audio>fr</audio>
             <audio>it</audio>
             <audio>zh</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Bauernhof-Romantik</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/wCgUwZSf99I/0.jpg</imageUrl>
+        <videoId>wCgUwZSf99I</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -56961,6 +58936,21 @@
             <sub>pt</sub>
             <sub>th</sub>
             <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Um Soldado Quebrado</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/6xN7ivPgwt0/0.jpg</imageUrl>
+        <videoId>6xN7ivPgwt0</videoId>
+        <available_subtitles>
+            <sub>pt</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -58320,6 +60310,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>El Parásito</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/98v9M6m9XSI/0.jpg</imageUrl>
+        <videoId>98v9M6m9XSI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>日本武士一拳一個虐殺中國人惹怒兵王當場秒殺日本武士 抗日 MMA</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -58424,6 +60432,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Der Geschmack der Liebe</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/LTRTqr5c3SY/0.jpg</imageUrl>
+        <videoId>LTRTqr5c3SY</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de-DE</audio>
+            <audio>default</audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -59011,6 +61037,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Wieder Begehrenswert</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/mIt9SFvqWU4/0.jpg</imageUrl>
+        <videoId>mIt9SFvqWU4</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>2025動作片軍隊進入叢林狩獵遭狼養少年爆發力攻擊 抗日 MMA</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -59509,6 +61553,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>La Repartidora</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/Zi_D53ckCjs/0.jpg</imageUrl>
+        <videoId>Zi_D53ckCjs</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>1972 - Pepper and His Wacky Taxi - A man unsatisfied in his job decides to start a taxi service</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -59556,6 +61618,22 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>El Loco Sueño Americano</title>
+        <year>2022</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/hgcSNAnWZUc/0.jpg</imageUrl>
+        <videoId>hgcSNAnWZUc</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -59810,6 +61888,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Un futuro en suspenso</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/4XyRjLssmxM/0.jpg</imageUrl>
+        <videoId>4XyRjLssmxM</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Murder Is Lawful Duty! The Year of the Cannibals Cult Classic</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -59959,6 +62055,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Hard Times</title>
+        <year>1988</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>A film adaptation of the Charles Dickens novel "Hard Times" set in a Portuguese industrial town of the 1980s.</description>
+        <imageUrl>https://img.youtube.com/vi/kYdN_JnVbSo/0.jpg</imageUrl>
+        <videoId>kYdN_JnVbSo</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -60517,6 +62631,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Una Niña con Problemas</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/1EpucequZCE/0.jpg</imageUrl>
+        <videoId>1EpucequZCE</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Justice in Heavens Name! Liangshan Heroes Clash with the Imperial Army!</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -60805,6 +62937,24 @@
         </available_subtitles>
         <available_audio>
             <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Mandíbulas congeladas</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/OxVk_f4AsNE/0.jpg</imageUrl>
+        <videoId>OxVk_f4AsNE</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
             <audio>default</audio>
             <audio>en</audio>
             <audio>es</audio>
@@ -61839,6 +63989,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Cazadores de Los Ángeles</title>
+        <year>2022</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/_Mawl1wE3uQ/0.jpg</imageUrl>
+        <videoId>_Mawl1wE3uQ</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es-419</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>All Those Small Things</title>
         <year>2021</year>
         <genre>Drama</genre>
@@ -61886,6 +64054,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Catástrofe na Terra</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/9a0auWHsy5g/0.jpg</imageUrl>
+        <videoId>9a0auWHsy5g</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -64043,6 +66229,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Puño Del Destino</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/bSR5IkHVYog/0.jpg</imageUrl>
+        <videoId>bSR5IkHVYog</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Michel Serrault - Le Lit à 2 places Six couples, un lit, zéro routine !</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -64462,6 +66665,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Extinción Humana</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/xYqOwZiGNpk/0.jpg</imageUrl>
+        <videoId>xYqOwZiGNpk</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -64932,6 +67153,25 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Una Extranjera en Nuestra Casa</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/LuA2OCWg2R0/0.jpg</imageUrl>
+        <videoId>LuA2OCWg2R0</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>live_chat</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>日軍屠村哪料正在抽煙的老奶奶竟是個藏藏的絕世高手 抗日 MMA</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -65171,6 +67411,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>El Giro de la Boda</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/-Hch2AJ0hWg/0.jpg</imageUrl>
+        <videoId>-Hch2AJ0hWg</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>監獄惡霸欺負剛入獄的小夥豈料小夥武功高強一拳一個秒殺全監獄惡霸 抗日 MMA</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -65272,6 +67529,23 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>La Diosa entre Nosotros</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/Y45bQI60w7s/0.jpg</imageUrl>
+        <videoId>Y45bQI60w7s</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -68148,6 +70422,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Un Niño Problemático</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/iE1_jl4vMEI/0.jpg</imageUrl>
+        <videoId>iE1_jl4vMEI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>In search of fame, reality TV bounty hunter tackles his biggest opponent yet</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -69528,6 +71820,24 @@
             <audio>ml</audio>
             <audio>es-US</audio>
             <audio>pl</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Oscar</title>
+        <year>1966</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>An amoral lowlife accidentally stumbles into an acting career that sets him on a trajectory to Hollywood stardom. But everyone on whom he steps on the way to the top remembers when he is nominated for an Oscar and he runs a dirty campaign in an attempt to win.</description>
+        <imageUrl>https://img.youtube.com/vi/mGa4PzIB724/0.jpg</imageUrl>
+        <videoId>mGa4PzIB724</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -71249,6 +73559,25 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Deseos Plagas</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/YigeD75ZBcc/0.jpg</imageUrl>
+        <videoId>YigeD75ZBcc</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>live_chat</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>日本武士小瞧中國功夫擺擂台挑釁5大功夫高手前來迎戰 抗日 MMA</title>
         <year>2024</year>
         <genre>Drama</genre>
@@ -72070,6 +74399,25 @@
         </available_audio>
     </movie>
     <movie>
+        <title>La Novia del Mafioso</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/nkdyl4eDOoE/0.jpg</imageUrl>
+        <videoId>nkdyl4eDOoE</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>live_chat</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Tooth fairy legend becomes real and starts killing children</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -72518,6 +74866,59 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Mi Vecino el Actor</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/uawETUwkINA/0.jpg</imageUrl>
+        <videoId>uawETUwkINA</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>De Olho no Prêmio</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/_qZOo1csaw0/0.jpg</imageUrl>
+        <videoId>_qZOo1csaw0</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>El Viaje Embrujado</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/HMBsPfMzUpg/0.jpg</imageUrl>
+        <videoId>HMBsPfMzUpg</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>日軍監獄擺擂殺人中國戰俘不再隱藏實力打敗日軍最強武士 抗日 MMA</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -72864,6 +75265,22 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Hysteria</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>In a petrol station shop, three women are talked over, objectified and not taken seriously by three men. Maya, Lilly and Elli: three generations, one shared frustration. When Maya can't take it anymore and her pent-up anger bursts out as a scream, the others join in.</description>
+        <imageUrl>https://img.youtube.com/vi/jW9LIu7O6vA/0.jpg</imageUrl>
+        <videoId>jW9LIu7O6vA</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -73925,6 +76342,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Der Überfall</title>
+        <year>2000</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Looking around for a suitable place to hold up, Andreas stumbles into a tailor's shop. What was supposed to last only a few minutes ends up being a bizarre afternoon for three men: the tragicomic of the less-than-expert robber, the cranky tailor and a customer - a know-it-all who drives the other two crazy. The mood constantly shifts, and the tables keep turning among the threesome. A black comedy with a twist.</description>
+        <imageUrl>https://img.youtube.com/vi/uNGF9AeaXOo/0.jpg</imageUrl>
+        <videoId>uNGF9AeaXOo</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Weirdsville - la ville des bizarres ComédieHorreur - Film complet en français</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -74923,6 +77357,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Dioses Griegos</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/asRaHANlYYo/0.jpg</imageUrl>
+        <videoId>asRaHANlYYo</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Une Déesse parmi Nous</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -75167,6 +77618,25 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Obsesión Intensa</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/wVclAXpvbZs/0.jpg</imageUrl>
+        <videoId>wVclAXpvbZs</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>es-419</audio>
         </available_audio>
     </movie>
     <movie>
@@ -75460,6 +77930,42 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Amenaza de Tiburón</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/2rkbs9cTu-s/0.jpg</imageUrl>
+        <videoId>2rkbs9cTu-s</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Justicia Cortante</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/uk9Qx0LDJFc/0.jpg</imageUrl>
+        <videoId>uk9Qx0LDJFc</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -75969,6 +78475,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Exterminador De Aranhas</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/OlQ7svKsaIw/0.jpg</imageUrl>
+        <videoId>OlQ7svKsaIw</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>功夫小子鍛造的魔劍無人能敵一劍斬殺倭寇10000人 抗日 MMA</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -76274,6 +78798,24 @@
         </available_subtitles>
         <available_audio>
             <audio>fr</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Cabeza llena De Sueños</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/9qTWbvJoKF0/0.jpg</imageUrl>
+        <videoId>9qTWbvJoKF0</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
             <audio>en</audio>
             <audio>es</audio>
         </available_audio>
@@ -77249,6 +79791,25 @@
         </available_audio>
     </movie>
     <movie>
+        <title>El Secreto de un Criminal</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/SaRPvNUqvEs/0.jpg</imageUrl>
+        <videoId>SaRPvNUqvEs</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>es-419</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Our Burden Is Light</title>
         <year>2000</year>
         <genre>Drama</genre>
@@ -77633,6 +80194,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>UMWANDLUNG</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/ZG4ikgzGALs/0.jpg</imageUrl>
+        <videoId>ZG4ikgzGALs</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A young boy falls in love with a mysterious water nymph</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -77842,6 +80420,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Mis Padres Raros</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/Rd_ylr-ZviE/0.jpg</imageUrl>
+        <videoId>Rd_ylr-ZviE</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -81510,6 +84106,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Das Liebesboot</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/NRydYWFkvQk/0.jpg</imageUrl>
+        <videoId>NRydYWFkvQk</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>RITUAL MURDERS &amp; A DEADLY SECRET! Five Women for the Killer</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -82177,6 +84790,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Casada con un Delincuente</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/bLQdEtptuKI/0.jpg</imageUrl>
+        <videoId>bLQdEtptuKI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>動作大片日本武士腳踹偷襲坡腳小子徹底惹怒坡腳小子當場秒殺他 抗日 MMA</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -82329,6 +84958,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>No te Metas con los Dioses</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/cQZxaLPK1gQ/0.jpg</imageUrl>
+        <videoId>cQZxaLPK1gQ</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -82541,6 +85188,23 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Rivalidad Callejera</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/h_KcV-taa4U/0.jpg</imageUrl>
+        <videoId>h_KcV-taa4U</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -84061,6 +86725,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Ataque de Tiburones de 5 Cabezas</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/L7xbMh4avzs/0.jpg</imageUrl>
+        <videoId>L7xbMh4avzs</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Heartless Groom Weds in Glory, She Crashes the Wedding with Deadly Skills!</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -84893,6 +87573,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Réplica Sísmica</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/nFcxsVnSEv8/0.jpg</imageUrl>
+        <videoId>nFcxsVnSEv8</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Unexpected Complications</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -85014,6 +87712,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Supervivientes De La Isla</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/nZvg4LhSjm4/0.jpg</imageUrl>
+        <videoId>nZvg4LhSjm4</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -85221,6 +87937,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>El Concurso de Cocina</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/seI_0Ya93Yc/0.jpg</imageUrl>
+        <videoId>seI_0Ya93Yc</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -85550,6 +88284,22 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Ataque de Inteligência Artificial</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/WI5U15rklQI/0.jpg</imageUrl>
+        <videoId>WI5U15rklQI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -85979,6 +88729,23 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Ataque de Inteligência Artificial</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/mZvXL_XnnAY/0.jpg</imageUrl>
+        <videoId>mZvXL_XnnAY</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -87404,6 +90171,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Aterrizaje Crítico</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/XuBNG-d7i10/0.jpg</imageUrl>
+        <videoId>XuBNG-d7i10</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Lover's Alibi</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -87496,6 +90281,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Lenda Mexicana</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/KeEKwK6jPds/0.jpg</imageUrl>
+        <videoId>KeEKwK6jPds</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -87956,6 +90759,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Hija Del Alcalde</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/cAiLtIsGUNM/0.jpg</imageUrl>
+        <videoId>cAiLtIsGUNM</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -88762,6 +91583,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Un Regalo Para Él</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/vRQn5vymlAA/0.jpg</imageUrl>
+        <videoId>vRQn5vymlAA</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>② Top Prey! Beautiful Assistant Plays Smart, Unaware She's Already in Boss's Trap viral movie</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -88880,6 +91717,22 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Attaque Reptiliano</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/aYzEB-NBgw0/0.jpg</imageUrl>
+        <videoId>aYzEB-NBgw0</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -89048,6 +91901,24 @@
             <audio>default</audio>
             <audio>en</audio>
             <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Una Mujer Perturbada</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/kHzGPeVZH5c/0.jpg</imageUrl>
+        <videoId>kHzGPeVZH5c</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -89356,6 +92227,22 @@
         </available_subtitles>
         <available_audio>
             <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>En el Nombre de Cristo</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/EIZiIqbwhEQ/0.jpg</imageUrl>
+        <videoId>EIZiIqbwhEQ</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -89862,6 +92749,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>A Batalha por Beatrice</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/BMjnNIXhTeg/0.jpg</imageUrl>
+        <videoId>BMjnNIXhTeg</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Three friends stranded at sea begin killing each other</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -90253,6 +93158,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Ein Zerbrechliches Kind</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/DXUGbfRaNTo/0.jpg</imageUrl>
+        <videoId>DXUGbfRaNTo</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -91466,6 +94389,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Territorio alienígena</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/z1B2js5MUNk/0.jpg</imageUrl>
+        <videoId>z1B2js5MUNk</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>妻子被大鐵鎚暴打誰知她丈夫是最強高手暴怒之下消滅1000日軍血洗監獄 抗日 MMA</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -92001,6 +94941,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Araña Exterminadora</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/hMgd5kXLm1A/0.jpg</imageUrl>
+        <videoId>hMgd5kXLm1A</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -93632,6 +96590,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>El Gran Gastador</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/7kuyslXl9IY/0.jpg</imageUrl>
+        <videoId>7kuyslXl9IY</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>es</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>師門被滅小和尚大怒絕世武功大殺倭寇十萬軍隊 武侠 MMA</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -94250,6 +97226,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Hidra Salvaje</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/4QKzjSOfhVQ/0.jpg</imageUrl>
+        <videoId>4QKzjSOfhVQ</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>武工隊狂扔燃燒瓶血洗日軍監獄 抗日 MMA</title>
         <year>2024</year>
         <genre>Drama</genre>
@@ -94529,6 +97523,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>La Venganza del Fuego Cruzado</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/KjfI_2fQHFk/0.jpg</imageUrl>
+        <videoId>KjfI_2fQHFk</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es-419</audio>
         </available_audio>
     </movie>
     <movie>
@@ -94886,6 +97898,41 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Batalla Por Beatriz</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/J9q25y28hhM/0.jpg</imageUrl>
+        <videoId>J9q25y28hhM</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>El Deseo de Nashville</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/xywuSjJFC08/0.jpg</imageUrl>
+        <videoId>xywuSjJFC08</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -95349,6 +98396,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>O Monstro Interior</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/bUPv9Pw-aHw/0.jpg</imageUrl>
+        <videoId>bUPv9Pw-aHw</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>2017 - The Slider - His love is deep and deadly</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -95782,6 +98846,24 @@
             <audio>en</audio>
             <audio>es</audio>
             <audio>it</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Lavado de Cerebro</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/jiLtoDdWIn8/0.jpg</imageUrl>
+        <videoId>jiLtoDdWIn8</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -96345,6 +99427,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>El Monstruo Interior</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/mQOy2M2JpcQ/0.jpg</imageUrl>
+        <videoId>mQOy2M2JpcQ</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Life of a Troubled Teen</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -96872,6 +99971,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Justiça Afiada</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/Mn-uxrJdtkU/0.jpg</imageUrl>
+        <videoId>Mn-uxrJdtkU</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -98785,6 +101902,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Destellos de Año Nuevo</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/uHPVz70vw6w/0.jpg</imageUrl>
+        <videoId>uHPVz70vw6w</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Night of Annihilation! Young General Infiltrates the Capital to Slay the Mastermind!</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -99051,6 +102186,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Tempestade Terrestre</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/kyhkC1kZkpA/0.jpg</imageUrl>
+        <videoId>kyhkC1kZkpA</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>最強拳王瞧不起囚犯哪料囚犯是功夫高手一拳秒殺拳王 抗日 MMA</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -99074,6 +102227,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Reencuentro Emocional</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/wNK2rVKvclk/0.jpg</imageUrl>
+        <videoId>wNK2rVKvclk</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -99270,6 +102441,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Salvar a las Orcas: Una Batalla Contra el Cautiverio</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/zJL5lmV1Uzk/0.jpg</imageUrl>
+        <videoId>zJL5lmV1Uzk</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -99504,6 +102693,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Turista Oscuro</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/-2COEvtG3Bw/0.jpg</imageUrl>
+        <videoId>-2COEvtG3Bw</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -100277,6 +103484,25 @@
         </available_audio>
     </movie>
     <movie>
+        <title>La Maniática</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/OBW3E0B93_o/0.jpg</imageUrl>
+        <videoId>OBW3E0B93_o</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+            <audio>es-419</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Law of the Pampas It's a test of blazing guns...under a blazing sun!</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -100464,6 +103690,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Ambre sed y muerte en el desierto: la raza de acero</title>
+        <year>2012</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description />
+        <imageUrl>https://img.youtube.com/vi/uqvvQ-YZNNQ/0.jpg</imageUrl>
+        <videoId>uqvvQ-YZNNQ</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -100898,6 +104142,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Der Komödiant von Wien</title>
+        <year>1954</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>With a certain degree of audacity, Girardi from Graz manages to gain a foothold at the Strampfertheater, a well-attended traditional theater in Vienna. However, his engagement as a new comedian leads to fierce competition with the theater's established star, Felix Schweighofer. Girardi's plans to entertain the audience at a high level are ultimately crowned with success, even though he is long underrated. He is hired by the Theater an der Wien, where, during rehearsals for a new operetta, he even persuades the strict Johann Strauss to compose an additional waltz for him. Girardi distills his special brand of comedy from events beyond the stage, from his own experiences. Confidently, the actor rises to become a favorite with the audience, against all odds. All of Vienna is enthusiastic about Girardi, singing his songs and applauding his shows.</description>
+        <imageUrl>https://img.youtube.com/vi/vtkC36z1rhU/0.jpg</imageUrl>
+        <videoId>vtkC36z1rhU</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Le Désespoir d'un Homme</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -101095,6 +104357,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Vivir Entre Nosotros</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/Ie9g88RTC9Y/0.jpg</imageUrl>
+        <videoId>Ie9g88RTC9Y</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>倭寇目中無人豈料街邊邋遢乞丐是隱藏武功高手秒殺一群倭寇 抗日 MMA</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -101236,6 +104516,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Atrapado en una Visión</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/F6JPCGY30iE/0.jpg</imageUrl>
+        <videoId>F6JPCGY30iE</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Crown of Blood: Reborn from Betrayal, Shell Make Her Enemies Pay!</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -101358,6 +104656,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Batalla en el Planeta Rojo</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/5yH-FPM2rnM/0.jpg</imageUrl>
+        <videoId>5yH-FPM2rnM</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>1931 - Kept Husbands - If you were a Man.. Would you sell yourself to a Woman?</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -101370,6 +104686,22 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Tropas de la Muerte</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/iz-_rgDX81c/0.jpg</imageUrl>
+        <videoId>iz-_rgDX81c</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -101960,6 +105292,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Traición Salvaje</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/tlwA2_HT0Ow/0.jpg</imageUrl>
+        <videoId>tlwA2_HT0Ow</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>1933 - The Three Musketeers - All for one: Swords became sand rifles - Directed by Armand Schaeffer</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -102127,6 +105476,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Los Malvidos</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/g8K_CGOhf0E/0.jpg</imageUrl>
+        <videoId>g8K_CGOhf0E</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -102650,6 +106017,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>El Objetivo Equivocado</title>
+        <year>2023</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/6oKSowSN62U/0.jpg</imageUrl>
+        <videoId>6oKSowSN62U</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Silent FlameImprisoned Mute Wife Awakens, Turns the Tables on the CEO!</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -103086,6 +106471,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>El Asesinato de una Actriz</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/sHIM7bNIzxs/0.jpg</imageUrl>
+        <videoId>sHIM7bNIzxs</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Distance Between Us</title>
         <year>2024</year>
         <genre>Drama</genre>
@@ -103107,6 +106509,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Destrucción del Tiburón Gigante</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/phaD8Jr9eaU/0.jpg</imageUrl>
+        <videoId>phaD8Jr9eaU</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -103218,6 +106638,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Una Familia en el Caos</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/SYsmTiueflA/0.jpg</imageUrl>
+        <videoId>SYsmTiueflA</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>His Last Wish</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -103295,6 +106733,22 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Un Soldado Destrozado</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/IQiuxHs1Dew/0.jpg</imageUrl>
+        <videoId>IQiuxHs1Dew</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -103454,6 +106908,22 @@
             <sub>th</sub>
             <sub>tr</sub>
             <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Una Compañera encantadora</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/vH8EazrChtc/0.jpg</imageUrl>
+        <videoId>vH8EazrChtc</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -104742,6 +108212,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>O Soldado Desencadeado</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/JligEY-9pqs/0.jpg</imageUrl>
+        <videoId>JligEY-9pqs</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A Tormented Wife</title>
         <year>2024</year>
         <genre>Drama</genre>
@@ -105108,6 +108595,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>El fin de la inocencia</title>
+        <year>1977</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>A student, expelled from school for her behaviour, moves into the house of her uncle, a man with sadistic tendencies.</description>
+        <imageUrl>https://img.youtube.com/vi/dEWoBSxaa48/0.jpg</imageUrl>
+        <videoId>dEWoBSxaa48</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -105501,6 +109006,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Ola de Hielo</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/MVixtl1uPzI/0.jpg</imageUrl>
+        <videoId>MVixtl1uPzI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Overwhelmed Dad</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -105638,6 +109161,22 @@
             <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Agente en Acción</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/O2nbjU_u2Bs/0.jpg</imageUrl>
+        <videoId>O2nbjU_u2Bs</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -105972,6 +109511,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Confidencialidades de Hollywood</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/GOIbHlbZGt0/0.jpg</imageUrl>
+        <videoId>GOIbHlbZGt0</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Wine of Summer</title>
         <year>2013</year>
         <genre>Drama</genre>
@@ -106230,6 +109787,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>La Esperanza de un Jinete</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/8AAp4l_Goqg/0.jpg</imageUrl>
+        <videoId>8AAp4l_Goqg</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Ruby's Choice</title>
         <year>2022</year>
         <genre>Drama</genre>
@@ -106385,6 +109959,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Divididos por la Sangre</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/tfJ-d3mcTz0/0.jpg</imageUrl>
+        <videoId>tfJ-d3mcTz0</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -106711,6 +110303,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Caos em Casa</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/E2LnvLu8qwM/0.jpg</imageUrl>
+        <videoId>E2LnvLu8qwM</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -108174,6 +111784,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>La Atmósfera en Peligro</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/zPjyIBkIdxY/0.jpg</imageUrl>
+        <videoId>zPjyIBkIdxY</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A Tremendous Loss</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -108308,6 +111936,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Assassinato à Meia-Noite</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/nQ-BRMfIxE8/0.jpg</imageUrl>
+        <videoId>nQ-BRMfIxE8</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -108824,6 +112470,23 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Un Amuleto Mágico</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/KLZEgFMhBY8/0.jpg</imageUrl>
+        <videoId>KLZEgFMhBY8</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -109547,6 +113210,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Adónde Van Los Corazones Rotos?</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/ldjfPWP5ygU/0.jpg</imageUrl>
+        <videoId>ldjfPWP5ygU</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Better Together</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -109756,6 +113437,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>TORMENTA TERRESTRE</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/9CgUHmfuKi4/0.jpg</imageUrl>
+        <videoId>9CgUHmfuKi4</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -110591,6 +114290,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Bajo Supervisión de un Adulto</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/zDns-4OoBvA/0.jpg</imageUrl>
+        <videoId>zDns-4OoBvA</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A Man's Downfall</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -110875,6 +114591,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Dudas De Una Madre</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/lw2O4otbqXk/0.jpg</imageUrl>
+        <videoId>lw2O4otbqXk</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A Love Letter to Northern Ireland Grace and Goliath</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -111042,6 +114776,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Catástrofe de Hielo</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/hXGOisFtS4o/0.jpg</imageUrl>
+        <videoId>hXGOisFtS4o</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -111624,6 +115376,40 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Batalla de Titanes</title>
+        <year>2024</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/LkmLqU-Ve0I/0.jpg</imageUrl>
+        <videoId>LkmLqU-Ve0I</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Daños de Tornados</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/ZFZx6xzmhlk/0.jpg</imageUrl>
+        <videoId>ZFZx6xzmhlk</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A sons desperate journey through parallel universes to find his father</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -112143,6 +115929,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Huracán extremo</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/rIFcqwxeYTc/0.jpg</imageUrl>
+        <videoId>rIFcqwxeYTc</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -113056,6 +116860,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Enamorarse del Pastor</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/qEsg5csIsf4/0.jpg</imageUrl>
+        <videoId>qEsg5csIsf4</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Classic MasterpieceVillage Woman &amp; Niece Visit A Dazzling Glimpse of 1980s Beijing! movie viral</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -113209,6 +117029,22 @@
             <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Erupción Peligrosa</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/TLFa4ucSZm0/0.jpg</imageUrl>
+        <videoId>TLFa4ucSZm0</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -114174,6 +118010,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Straßenrivalität</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/2nzV9sVH2f0/0.jpg</imageUrl>
+        <videoId>2nzV9sVH2f0</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Queen's Servant</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -114735,6 +118588,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>El Soldado Desatado</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/hlkIYF6SCXg/0.jpg</imageUrl>
+        <videoId>hlkIYF6SCXg</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>In Love with a Convict</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -114928,6 +118799,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Tormenta Oscura</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/cFdhl7o0MMM/0.jpg</imageUrl>
+        <videoId>cFdhl7o0MMM</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -115639,6 +119528,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Asesinato Suburbano</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/tLoooCaFomc/0.jpg</imageUrl>
+        <videoId>tLoooCaFomc</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Tough Love</title>
         <year>1985</year>
         <genre>Drama</genre>
@@ -115652,6 +119558,23 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>O que Floresceu Tarde</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/66FhRyy8u9c/0.jpg</imageUrl>
+        <videoId>66FhRyy8u9c</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -115753,6 +119676,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Salvador Del Pueblo</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/BaPhXj7dwac/0.jpg</imageUrl>
+        <videoId>BaPhXj7dwac</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -115946,6 +119887,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Los Peores Detectives</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/aLfmw22rVcA/0.jpg</imageUrl>
+        <videoId>aLfmw22rVcA</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -116418,6 +120377,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Trampa Mortal en Altitud</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/LrK-mfidBW8/0.jpg</imageUrl>
+        <videoId>LrK-mfidBW8</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>New Horizon is A Wave</title>
         <year>2017</year>
         <genre>Drama</genre>
@@ -116887,6 +120864,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>El Cantante en Prácticas</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/MFS3feafmvU/0.jpg</imageUrl>
+        <videoId>MFS3feafmvU</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Homeless in New York</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -117015,6 +121009,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Defensa de los Nativos Americanos</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/y9ic80Gx-cs/0.jpg</imageUrl>
+        <videoId>y9ic80Gx-cs</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Strangers on the Subway</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -117061,6 +121071,23 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Un Viaje lleno de Emociones</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/TjU6Q1MC4jY/0.jpg</imageUrl>
+        <videoId>TjU6Q1MC4jY</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -117173,6 +121200,23 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Poesía Contra la Violencia</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/eGiJP4L5ePg/0.jpg</imageUrl>
+        <videoId>eGiJP4L5ePg</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -117472,6 +121516,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Daños Sospechosos</title>
+        <year>2025</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/hom6pEcFxxM/0.jpg</imageUrl>
+        <videoId>hom6pEcFxxM</videoId>
+        <available_subtitles>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Weigh of the Gloves</title>
         <year>2026</year>
         <genre>Drama</genre>
@@ -117753,6 +121814,22 @@
             <sub>en</sub>
             <sub>es</sub>
             <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>La Conspiración del Lienzo</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/Od-Jx07OkYg/0.jpg</imageUrl>
+        <videoId>Od-Jx07OkYg</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -118235,6 +122312,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Los Chicos no Están Bien</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/JrjNJJGDqys/0.jpg</imageUrl>
+        <videoId>JrjNJJGDqys</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A Young Herb Gatherer Enters a Mystic ValleyA Divine Deer Breaks Its Horn to Save Him!</title>
         <year>2025</year>
         <genre>Drama</genre>
@@ -118263,6 +122357,22 @@
             <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Defesa dos Nativos Americanos</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/C3TS0_LcfgM/0.jpg</imageUrl>
+        <videoId>C3TS0_LcfgM</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -118935,6 +123045,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Caos en Casa</title>
+        <year>2026</year>
+        <genre>Drama</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/0C7oW8IbQhE/0.jpg</imageUrl>
+        <videoId>0C7oW8IbQhE</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>

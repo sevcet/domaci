@@ -6306,6 +6306,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Molly and Lawless John</title>
+        <year>1972</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>Molly, the shy, romance-starved wife of an arrogant frontier sheriff, finds herself drawn to a prisoner in her husband's jail. This prisoner, a handsome young man named Johnny, plays on Molly's sympathy and convinces her to help him escape. Molly then accompanies Johnny on his cross-country flight but soon learns he's simply been using her. Molly makes the best of the situation, however, and by the time the sheriff's posse catches up with them, Molly shows that she's learned how to assert herself.</description>
+        <imageUrl>https://img.youtube.com/vi/vIQkWPI2g-E/0.jpg</imageUrl>
+        <videoId>vIQkWPI2g-E</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Lone Ranger Complete Classic Western Series</title>
         <year>2026</year>
         <genre>Western</genre>

@@ -890,6 +890,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Charly García: 60x60 - Behind walls</title>
+        <year>2012</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Between October and December of 2011,  while Charly Garcia was celebrating his birthday 60, he performed three concerts;  The Vanguard is thus (La Vanguardia es así), Behind walls (Detrás de las Paredes), and El Vigia ange (El Angel Vigia) . The three concert were performed at Gran Rex Theater  Behind walls DVD was released in Octuober 29 of 2011, and it contains 20 songs sung by Charly and his crew: Instituciones / Pasajera en trance / Rezo por Vos - Yendo de la cama al living / Necesito tu amor - Hablando a tu corazón / Influencia / 20 trajes de lágrimas / Fantasy / Canción de Alicia en el país / No soy un extraño / No me dejan salir / Cuchillos / Inconsciente colectivo / La sal no sala / Promesas sobre el bidet / Perro andaluz / No llores por mí, Argentina / Rasguña las piedras / Fanky</description>
+        <imageUrl>https://img.youtube.com/vi/VLqsm5UHN98/0.jpg</imageUrl>
+        <videoId>VLqsm5UHN98</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Jiang Nan</title>
         <year>2024</year>
         <genre>Romance</genre>
@@ -1511,6 +1528,23 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Cordel do Amor Sem Fim</title>
+        <year>2024</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description />
+        <imageUrl>https://img.youtube.com/vi/MppFnwkSwy8/0.jpg</imageUrl>
+        <videoId>MppFnwkSwy8</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -3089,6 +3123,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Castro - Meu gentil assassino</title>
+        <year>2021</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/eX40t_Vwv50/0.jpg</imageUrl>
+        <videoId>eX40t_Vwv50</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Blindly in Love</title>
         <year>2013</year>
         <genre>Romance</genre>
@@ -3620,6 +3671,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>In Love and Deep Water</title>
+        <year>2023</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>On a massive luxury cruise ship while at sea, the loyal butler and a mysterious woman cross paths as they try to uncover a murder-mystery that occurs on the ship.</description>
+        <imageUrl>https://img.youtube.com/vi/mJOoHFWGSc0/0.jpg</imageUrl>
+        <videoId>mJOoHFWGSc0</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>es</audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>
@@ -4187,6 +4256,22 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Sueño de amor</title>
+        <year>1935</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Historical drama portraying the life of the celebrated composer Franz Liszt.</description>
+        <imageUrl>https://img.youtube.com/vi/baxE6wzLlb0/0.jpg</imageUrl>
+        <videoId>baxE6wzLlb0</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -6484,6 +6569,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Bárbara Tinoco - A Curta Vida de uma Popstar, Live at MEO Arena</title>
+        <year>2026</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>A concert film by Bárbara Tinoco, filmed live at the MEO Arena in Lisbon, Portugal. Bárbara Tinoco is the youngest Portuguese artist to sell out the country’s largest arena, taking the stage with a magical, theatrical, but also very moving show.</description>
+        <imageUrl>https://img.youtube.com/vi/3xH80KQVg5c/0.jpg</imageUrl>
+        <videoId>3xH80KQVg5c</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>L'amour à Manhattan</title>
         <year>2022</year>
         <genre>Romance</genre>
@@ -7267,6 +7370,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Ela é a Única</title>
+        <year>2025</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/3TFmCDuhg6A/0.jpg</imageUrl>
+        <videoId>3TFmCDuhg6A</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -8840,6 +8961,23 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Um futuro para dois</title>
+        <year>2025</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/53vhmYVjujg/0.jpg</imageUrl>
+        <videoId>53vhmYVjujg</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>fr</audio>
+            <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Sweet Chemistry</title>
         <year>2026</year>
         <genre>Romance</genre>
@@ -9214,6 +9352,24 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Reunión en Nueva York</title>
+        <year>2026</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/cIfGr4-LUlk/0.jpg</imageUrl>
+        <videoId>cIfGr4-LUlk</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -9924,6 +10080,24 @@
             <audio>default</audio>
             <audio>en</audio>
             <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Um Gostinho de Amor</title>
+        <year>2025</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/h6Jpkvt4L6w/0.jpg</imageUrl>
+        <videoId>h6Jpkvt4L6w</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -10649,6 +10823,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Aphrodite, Goddess of Love</title>
+        <year>1958</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>The construction of great temple dedicated to the goddess Aphrodite, followed by new and high taxes and the arrival of a plague, create discontent in the population, and threatens the love between a sculptor and a slave.</description>
+        <imageUrl>https://img.youtube.com/vi/pu-nXHYkJeU/0.jpg</imageUrl>
+        <videoId>pu-nXHYkJeU</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A Nashville Wish</title>
         <year>2024</year>
         <genre>Romance</genre>
@@ -10871,6 +11063,23 @@
         </available_subtitles>
         <available_audio>
             <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Amor en Los Ángeles</title>
+        <year>2026</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/93uS3h4Ye0o/0.jpg</imageUrl>
+        <videoId>93uS3h4Ye0o</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -11894,6 +12103,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>A Taste of Summer</title>
+        <year>2019</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Gabby Ferrar moves to the town of Bright Shore, Massachusetts to open a restaurant after a stint as a sous chef in New York. Upon arrival, she encounters Caleb Delaney, a single father who runs his own restaurant and coaches the girls’ softball team. Both restaurants will compete in the Taste of Summer Food Festival hosted in Bright Shore. During the course of the summer, Gabby finds joy in running her own restaurant as she rediscovers her passion and gets to know Caleb.</description>
+        <imageUrl>https://img.youtube.com/vi/59aL8V7eeV0/0.jpg</imageUrl>
+        <videoId>59aL8V7eeV0</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es-419</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Afternoon Encounter</title>
         <year>2017</year>
         <genre>Romance</genre>
@@ -12091,6 +12318,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Un Criminal Enamorado</title>
+        <year>2025</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/7tN8XgNWkD4/0.jpg</imageUrl>
+        <videoId>7tN8XgNWkD4</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Second Chance for Love</title>
         <year>2025</year>
         <genre>Romance</genre>
@@ -12137,6 +12382,24 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Destino Jovem</title>
+        <year>2025</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/tL1WgWiGbXY/0.jpg</imageUrl>
+        <videoId>tL1WgWiGbXY</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -15441,6 +15704,23 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>O Beijo</title>
+        <year>2006</year>
+        <genre>Romance</genre>
+        <type>film</type>
+        <description>A young couple kisses while waiting for the bus, completely oblivious to everything around them.  The bus leaves, the day goes by, the kiss goes on.</description>
+        <imageUrl>https://img.youtube.com/vi/svAMQ-znz2s/0.jpg</imageUrl>
+        <videoId>svAMQ-znz2s</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
