@@ -3698,6 +3698,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Brady’s Escape</title>
+        <year>1983</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>This movie is about the love and protection of a man from another culture for the lowly horsemen of the the plains in Hungary during World War II.</description>
+        <imageUrl>https://img.youtube.com/vi/_Wp21K18fcU/0.jpg</imageUrl>
+        <videoId>_Wp21K18fcU</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Mojin: The Lost Legend</title>
         <year>2015</year>
         <genre>Action</genre>
@@ -3849,55 +3898,6 @@
         <description>Nema opisa.</description>
         <imageUrl>https://img.youtube.com/vi/I5aU-KZnOCw/0.jpg</imageUrl>
         <videoId>I5aU-KZnOCw</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Brady’s Escape</title>
-        <year>1983</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>This movie is about the love and protection of a man from another culture for the lowly horsemen of the the plains in Hungary during World War II.</description>
-        <imageUrl>https://img.youtube.com/vi/_Wp21K18fcU/0.jpg</imageUrl>
-        <videoId>_Wp21K18fcU</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -5239,6 +5239,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Pastor</title>
+        <year>2024</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>In an almost-forgotten part of town overrun by a ruthless gang infestation, a community is struggling with their faith and belief in God as they see their neighborhoods torn apart and their youth targeted for recruitment by the gangs. Even the local church struggles just to keep the lights on because of its barely-existent congregation's lack of enthusiasm. However, all this begins to change when a mysterious pastor arrives to lead the church. With his faith in hand and God by his side, Pastor Miguel sets out to inspire the community into action, empower the youth, and ultimately to re-ignite the community's faith in God.</description>
+        <imageUrl>https://img.youtube.com/vi/gIlqgS0hTWM/0.jpg</imageUrl>
+        <videoId>gIlqgS0hTWM</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Okey, Mister Pancho</title>
         <year>1981</year>
         <genre>Action</genre>
@@ -5290,55 +5339,6 @@
         </available_subtitles>
         <available_audio>
             <audio>es</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>The Pastor</title>
-        <year>2024</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>In an almost-forgotten part of town overrun by a ruthless gang infestation, a community is struggling with their faith and belief in God as they see their neighborhoods torn apart and their youth targeted for recruitment by the gangs. Even the local church struggles just to keep the lights on because of its barely-existent congregation's lack of enthusiasm. However, all this begins to change when a mysterious pastor arrives to lead the church. With his faith in hand and God by his side, Pastor Miguel sets out to inspire the community into action, empower the youth, and ultimately to re-ignite the community's faith in God.</description>
-        <imageUrl>https://img.youtube.com/vi/gIlqgS0hTWM/0.jpg</imageUrl>
-        <videoId>gIlqgS0hTWM</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -8102,6 +8102,54 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Veggie Garden in the Conflict Zone</title>
+        <year>2022</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Robinzonis a Georgian agronomist, whose veggie garden happens to be in the Russian occupied zone. The war starts and people evacuate the area, however Robinzon doesn't leave the veggie gardan.</description>
+        <imageUrl>https://img.youtube.com/vi/H7JJcCOrZN8/0.jpg</imageUrl>
+        <videoId>H7JJcCOrZN8</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Elite Force: B.R.I. - Body Recovery Immunisation</title>
         <year>2025</year>
         <genre>Action</genre>
@@ -8150,54 +8198,6 @@
             <audio>en</audio>
             <audio>es</audio>
             <audio>ru</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Veggie Garden in the Conflict Zone</title>
-        <year>2022</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>Robinzonis a Georgian agronomist, whose veggie garden happens to be in the Russian occupied zone. The war starts and people evacuate the area, however Robinzon doesn't leave the veggie gardan.</description>
-        <imageUrl>https://img.youtube.com/vi/H7JJcCOrZN8/0.jpg</imageUrl>
-        <videoId>H7JJcCOrZN8</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -9080,13 +9080,13 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Hired to Kill</title>
-        <year>1990</year>
+        <title>Blades of Blood</title>
+        <year>2010</year>
         <genre>Action</genre>
         <type>film</type>
-        <description>A fashion photographer and seven models travel to a South American island fortress, ostensibly to do a fashion shoot. In reality, the photographer is a mercenary and their job is to free an imprisoned rebel leader</description>
-        <imageUrl>https://img.youtube.com/vi/XS11-xx2gzs/0.jpg</imageUrl>
-        <videoId>XS11-xx2gzs</videoId>
+        <description>Lee Mong-hak and a skilled blind swordsman Hwang Jeong-hak, both long to wipe away corruption and heal the world. Lee Mong-hak creates a rebel army to achieve his goal and get rid of the King.</description>
+        <imageUrl>https://img.youtube.com/vi/YdKMIYU7a7I/0.jpg</imageUrl>
+        <videoId>YdKMIYU7a7I</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -9129,13 +9129,13 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Blades of Blood</title>
-        <year>2010</year>
+        <title>Hired to Kill</title>
+        <year>1990</year>
         <genre>Action</genre>
         <type>film</type>
-        <description>Lee Mong-hak and a skilled blind swordsman Hwang Jeong-hak, both long to wipe away corruption and heal the world. Lee Mong-hak creates a rebel army to achieve his goal and get rid of the King.</description>
-        <imageUrl>https://img.youtube.com/vi/YdKMIYU7a7I/0.jpg</imageUrl>
-        <videoId>YdKMIYU7a7I</videoId>
+        <description>A fashion photographer and seven models travel to a South American island fortress, ostensibly to do a fashion shoot. In reality, the photographer is a mercenary and their job is to free an imprisoned rebel leader</description>
+        <imageUrl>https://img.youtube.com/vi/XS11-xx2gzs/0.jpg</imageUrl>
+        <videoId>XS11-xx2gzs</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -10034,6 +10034,54 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Legends of Terror: History's Most Ruthless Serial Killers</title>
+        <year>Nedostupno</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>A look into the gruesome details of these sadistic individuals who were driven by twisted desires and malevolent intentions.</description>
+        <imageUrl>https://img.youtube.com/vi/7Pqe8OWApoc/0.jpg</imageUrl>
+        <videoId>7Pqe8OWApoc</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>2025 ActionFemale general led 20 on a solo strikeone woman against a thousand! trending movie</title>
         <year>2025</year>
         <genre>Action</genre>
@@ -10077,6 +10125,71 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Last Day Alive</title>
+        <year>2023</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>A brother and sister go through their last day on earth.</description>
+        <imageUrl>https://img.youtube.com/vi/HrSiuSRttw4/0.jpg</imageUrl>
+        <videoId>HrSiuSRttw4</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Boyka: Undisputed IV</title>
+        <year>2016</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>In the fourth installment of the fighting franchise, Boyka is shooting for the big leagues when an accidental death in the ring makes him question everything he stands for. When he finds out the wife of the man he accidentally killed is in trouble, Boyka offers to fight in a series of impossible battles to free her from a life of servitude.</description>
+        <imageUrl>https://img.youtube.com/vi/6IHfDQDJLBw/0.jpg</imageUrl>
+        <videoId>6IHfDQDJLBw</videoId>
+        <available_subtitles>
+            <sub>pt</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>pt</audio>
         </available_audio>
     </movie>
     <movie>
@@ -10128,70 +10241,6 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Boyka: Undisputed IV</title>
-        <year>2016</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>In the fourth installment of the fighting franchise, Boyka is shooting for the big leagues when an accidental death in the ring makes him question everything he stands for. When he finds out the wife of the man he accidentally killed is in trouble, Boyka offers to fight in a series of impossible battles to free her from a life of servitude.</description>
-        <imageUrl>https://img.youtube.com/vi/6IHfDQDJLBw/0.jpg</imageUrl>
-        <videoId>6IHfDQDJLBw</videoId>
-        <available_subtitles>
-            <sub>pt</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-            <audio>pt</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Legends of Terror: History's Most Ruthless Serial Killers</title>
-        <year>Nedostupno</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>A look into the gruesome details of these sadistic individuals who were driven by twisted desires and malevolent intentions.</description>
-        <imageUrl>https://img.youtube.com/vi/7Pqe8OWApoc/0.jpg</imageUrl>
-        <videoId>7Pqe8OWApoc</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -10343,55 +10392,6 @@
             <sub>tr</sub>
             <sub>uk</sub>
             <sub>ur</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Last Day Alive</title>
-        <year>2023</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>A brother and sister go through their last day on earth.</description>
-        <imageUrl>https://img.youtube.com/vi/HrSiuSRttw4/0.jpg</imageUrl>
-        <videoId>HrSiuSRttw4</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
         </available_subtitles>
@@ -10718,6 +10718,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Nacido para matar</title>
+        <year>1986</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description />
+        <imageUrl>https://img.youtube.com/vi/vBiqBBBBa_Y/0.jpg</imageUrl>
+        <videoId>vBiqBBBBa_Y</videoId>
+        <available_subtitles>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The One Armed Swordsmen</title>
         <year>1976</year>
         <genre>Action</genre>
@@ -10782,22 +10798,6 @@
             <audio>ml</audio>
             <audio>es-US</audio>
             <audio>pl</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Nacido para matar</title>
-        <year>1986</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description />
-        <imageUrl>https://img.youtube.com/vi/vBiqBBBBa_Y/0.jpg</imageUrl>
-        <videoId>vBiqBBBBa_Y</videoId>
-        <available_subtitles>
-            <sub>es</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-            <audio>es</audio>
         </available_audio>
     </movie>
     <movie>
@@ -10991,6 +10991,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Lucille Love: The Girl of Mystery</title>
+        <year>1914</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description />
+        <imageUrl>https://img.youtube.com/vi/9GW7F08B5U4/0.jpg</imageUrl>
+        <videoId>9GW7F08B5U4</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Justice Patrol</title>
         <year>2026</year>
         <genre>Action</genre>
@@ -11053,55 +11102,6 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Lucille Love: The Girl of Mystery</title>
-        <year>1914</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description />
-        <imageUrl>https://img.youtube.com/vi/9GW7F08B5U4/0.jpg</imageUrl>
-        <videoId>9GW7F08B5U4</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -13078,21 +13078,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Clash of Empires: The Battle for Asia</title>
-        <year>2011</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>Based loosely on the 16th century historical document entitled ‘The Malay Annals’, ’The Chronicles of Merong Mahawangsa’ is an action-packed epic feature film, with mythical characters, magical moments and dazzling visual-effects sequences. Merong Mahawangsa was a descendant of Alexander the Great, a renowned naval captain and traveler who came to Asia several hundred years ago.</description>
-        <imageUrl>https://img.youtube.com/vi/nQO7U_WMM6A/0.jpg</imageUrl>
-        <videoId>nQO7U_WMM6A</videoId>
-        <available_subtitles>
-            <sub>en</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>Run Hide Fight</title>
         <year>2021</year>
         <genre>Action</genre>
@@ -13136,6 +13121,21 @@
             <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Clash of Empires: The Battle for Asia</title>
+        <year>2011</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Based loosely on the 16th century historical document entitled ‘The Malay Annals’, ’The Chronicles of Merong Mahawangsa’ is an action-packed epic feature film, with mythical characters, magical moments and dazzling visual-effects sequences. Merong Mahawangsa was a descendant of Alexander the Great, a renowned naval captain and traveler who came to Asia several hundred years ago.</description>
+        <imageUrl>https://img.youtube.com/vi/nQO7U_WMM6A/0.jpg</imageUrl>
+        <videoId>nQO7U_WMM6A</videoId>
+        <available_subtitles>
+            <sub>en</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -14080,6 +14080,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Young Lions</title>
+        <year>1958</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>The lives of three young men, a German and two Americans, during WWII.</description>
+        <imageUrl>https://img.youtube.com/vi/vBfx3-3YI1w/0.jpg</imageUrl>
+        <videoId>vBfx3-3YI1w</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Detonation Order</title>
         <year>2026</year>
         <genre>Action</genre>
@@ -14752,6 +14801,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Resistance Nairobi</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/hGRR8VyYoco/0.jpg</imageUrl>
+        <videoId>hGRR8VyYoco</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>CIA Cover Up</title>
         <year>2026</year>
         <genre>Action</genre>
@@ -14951,6 +15016,22 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Upon the Magic Roads</title>
+        <year>2021</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Romantic John the Fool and his friend Foal set out on a series of unpredictable adventures in different magical worlds. The two buddies will have to outsmart an evil tyrant king, catch the firebird, and find John’s true love.</description>
+        <imageUrl>https://img.youtube.com/vi/lYe-RUNFKoA/0.jpg</imageUrl>
+        <videoId>lYe-RUNFKoA</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>
@@ -15191,22 +15272,6 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Upon the Magic Roads</title>
-        <year>2021</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>Romantic John the Fool and his friend Foal set out on a series of unpredictable adventures in different magical worlds. The two buddies will have to outsmart an evil tyrant king, catch the firebird, and find John’s true love.</description>
-        <imageUrl>https://img.youtube.com/vi/lYe-RUNFKoA/0.jpg</imageUrl>
-        <videoId>lYe-RUNFKoA</videoId>
-        <available_subtitles>
-            <sub>en</sub>
-            <sub>fr</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>
@@ -16643,22 +16708,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Resistance Nairobi</title>
-        <year>2026</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/hGRR8VyYoco/0.jpg</imageUrl>
-        <videoId>hGRR8VyYoco</videoId>
-        <available_subtitles>
-            <sub>en</sub>
-            <sub>fr</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>fr</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>The Last Chance Detectives: Mystery Lights of Navajo Mesa</title>
         <year>1994</year>
         <genre>Action</genre>
@@ -17349,55 +17398,6 @@
         <videoId>ef7yDRtT-A0</videoId>
         <available_subtitles>
             <sub>en</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>The Young Lions</title>
-        <year>1958</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>The lives of three young men, a German and two Americans, during WWII.</description>
-        <imageUrl>https://img.youtube.com/vi/vBfx3-3YI1w/0.jpg</imageUrl>
-        <videoId>vBfx3-3YI1w</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -18386,6 +18386,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Hitchhiker's Guide to the Galaxy</title>
+        <year>2005</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Mere seconds before the Earth is to be demolished by an alien construction crew, Arthur Dent is swept off the planet by his friend Ford Prefect, a researcher penning a new edition of "The Hitchhiker's Guide to the Galaxy."</description>
+        <imageUrl>https://img.youtube.com/vi/WVeQTOSRP-E/0.jpg</imageUrl>
+        <videoId>WVeQTOSRP-E</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>CIA Hitman</title>
         <year>2026</year>
         <genre>Action</genre>
@@ -18533,55 +18582,6 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>The Hitchhiker's Guide to the Galaxy</title>
-        <year>2005</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>Mere seconds before the Earth is to be demolished by an alien construction crew, Arthur Dent is swept off the planet by his friend Ford Prefect, a researcher penning a new edition of "The Hitchhiker's Guide to the Galaxy."</description>
-        <imageUrl>https://img.youtube.com/vi/WVeQTOSRP-E/0.jpg</imageUrl>
-        <videoId>WVeQTOSRP-E</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -20154,6 +20154,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Above the Law</title>
+        <year>1988</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nico Toscani is an Italian immigrant, American patriot, ex-CIA agent, aikido specialist and unorthodox Chicago policeman. He is as committed to his job as he is to his personalized brand of justice—expert and thorough bone-crushing.</description>
+        <imageUrl>https://img.youtube.com/vi/OcqykKuncuo/0.jpg</imageUrl>
+        <videoId>OcqykKuncuo</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Shadow of the Lotus</title>
         <year>2016</year>
         <genre>Action</genre>
@@ -20259,55 +20308,6 @@
         <description>A teenage boy finds his mother and father murdered in their home but as the story goes on he reveals he knows more than he is letting on.</description>
         <imageUrl>https://img.youtube.com/vi/stGLmEkfnqw/0.jpg</imageUrl>
         <videoId>stGLmEkfnqw</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Above the Law</title>
-        <year>1988</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>Nico Toscani is an Italian immigrant, American patriot, ex-CIA agent, aikido specialist and unorthodox Chicago policeman. He is as committed to his job as he is to his personalized brand of justice—expert and thorough bone-crushing.</description>
-        <imageUrl>https://img.youtube.com/vi/OcqykKuncuo/0.jpg</imageUrl>
-        <videoId>OcqykKuncuo</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -23776,38 +23776,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Cuatro a la fuga</title>
-        <year>1993</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description />
-        <imageUrl>https://img.youtube.com/vi/bft9L4Opk70/0.jpg</imageUrl>
-        <videoId>bft9L4Opk70</videoId>
-        <available_subtitles>
-            <sub>en</sub>
-            <sub>es</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-            <audio>es</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Cultural Clash</title>
-        <year>2017</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>When a Nigerian family with traditional values move to the ghetto from their Roswell Mansion to survive hard times, they soon find out that money is the least of their problems.  Cultural Clash is a story that explores how parental disapproval and racial discrimination can change the course of the lives of everyone and bring about a powerful lesson that has never been seen on screen; bridging cultural divides, revealing why minorities hate each other and the harm of being disunited. It is a tale that blends the romance of high school scenarios with a thrilling family conflict, intense racism and the spell-bounding action of the chase of the drug Lord and his gang. In this intriguing and dramatic romance, you will soon find out that everyone can be a little racist to even to their own race.</description>
-        <imageUrl>https://img.youtube.com/vi/LOzEE6GfCcM/0.jpg</imageUrl>
-        <videoId>LOzEE6GfCcM</videoId>
-        <available_subtitles>
-            <sub>en</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>He's FBI, they're the Yakuzas and mexican gangs. He must stop the war</title>
         <year>2026</year>
         <genre>Action</genre>
@@ -23857,13 +23825,45 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Operation : Retribution</title>
-        <year>2025</year>
+        <title>Cuatro a la fuga</title>
+        <year>1993</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description />
+        <imageUrl>https://img.youtube.com/vi/bft9L4Opk70/0.jpg</imageUrl>
+        <videoId>bft9L4Opk70</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Cultural Clash</title>
+        <year>2017</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>When a Nigerian family with traditional values move to the ghetto from their Roswell Mansion to survive hard times, they soon find out that money is the least of their problems.  Cultural Clash is a story that explores how parental disapproval and racial discrimination can change the course of the lives of everyone and bring about a powerful lesson that has never been seen on screen; bridging cultural divides, revealing why minorities hate each other and the harm of being disunited. It is a tale that blends the romance of high school scenarios with a thrilling family conflict, intense racism and the spell-bounding action of the chase of the drug Lord and his gang. In this intriguing and dramatic romance, you will soon find out that everyone can be a little racist to even to their own race.</description>
+        <imageUrl>https://img.youtube.com/vi/LOzEE6GfCcM/0.jpg</imageUrl>
+        <videoId>LOzEE6GfCcM</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Ruthless Battle</title>
+        <year>2026</year>
         <genre>Action</genre>
         <type>film</type>
         <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/2V4aIrFmYb0/0.jpg</imageUrl>
-        <videoId>2V4aIrFmYb0</videoId>
+        <imageUrl>https://img.youtube.com/vi/Y2MaWZET78U/0.jpg</imageUrl>
+        <videoId>Y2MaWZET78U</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -23906,13 +23906,13 @@
         </available_audio>
     </movie>
     <movie>
-        <title>The Ruthless Battle</title>
-        <year>2026</year>
+        <title>Operation : Retribution</title>
+        <year>2025</year>
         <genre>Action</genre>
         <type>film</type>
         <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/Y2MaWZET78U/0.jpg</imageUrl>
-        <videoId>Y2MaWZET78U</videoId>
+        <imageUrl>https://img.youtube.com/vi/2V4aIrFmYb0/0.jpg</imageUrl>
+        <videoId>2V4aIrFmYb0</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -25556,13 +25556,13 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Vampires: Out for Blood</title>
-        <year>2004</year>
+        <title>Titan Desert 2020</title>
+        <year>2020</year>
         <genre>Action</genre>
         <type>film</type>
-        <description>In the dark, throbbing world of underground raves, people are vanishing without a trace and Detective Hank Holten is the only one who knows the terrible truth. Vampires.</description>
-        <imageUrl>https://img.youtube.com/vi/RF23mi28j1I/0.jpg</imageUrl>
-        <videoId>RF23mi28j1I</videoId>
+        <description />
+        <imageUrl>https://img.youtube.com/vi/ePM7OVWNQaU/0.jpg</imageUrl>
+        <videoId>ePM7OVWNQaU</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -25654,13 +25654,13 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Titan Desert 2020</title>
-        <year>2020</year>
+        <title>Vampires: Out for Blood</title>
+        <year>2004</year>
         <genre>Action</genre>
         <type>film</type>
-        <description />
-        <imageUrl>https://img.youtube.com/vi/ePM7OVWNQaU/0.jpg</imageUrl>
-        <videoId>ePM7OVWNQaU</videoId>
+        <description>In the dark, throbbing world of underground raves, people are vanishing without a trace and Detective Hank Holten is the only one who knows the terrible truth. Vampires.</description>
+        <imageUrl>https://img.youtube.com/vi/RF23mi28j1I/0.jpg</imageUrl>
+        <videoId>RF23mi28j1I</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -28399,6 +28399,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Mission Into Fire</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/j0CNFBaFaVc/0.jpg</imageUrl>
+        <videoId>j0CNFBaFaVc</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>2025 AdventureTrapped on treacherous Mount Everest, he risks everything to protect human dignity!</title>
         <year>2025</year>
         <genre>Action</genre>
@@ -28509,55 +28558,6 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Mission Into Fire</title>
-        <year>2026</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/j0CNFBaFaVc/0.jpg</imageUrl>
-        <videoId>j0CNFBaFaVc</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -29133,6 +29133,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Last Patrol</title>
+        <year>2000</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>After a massive earthquake destroys Los Angeles, a new order is formed. But disagreement among the ranks leads to more war and disruption, and The Last Patrol must bring order if there's to be any hope for the future.</description>
+        <imageUrl>https://img.youtube.com/vi/ygEXFLSbncg/0.jpg</imageUrl>
+        <videoId>ygEXFLSbncg</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Virt</title>
         <year>2022</year>
         <genre>Action</genre>
@@ -29181,55 +29230,6 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>The Last Patrol</title>
-        <year>2000</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>After a massive earthquake destroys Los Angeles, a new order is formed. But disagreement among the ranks leads to more war and disruption, and The Last Patrol must bring order if there's to be any hope for the future.</description>
-        <imageUrl>https://img.youtube.com/vi/ygEXFLSbncg/0.jpg</imageUrl>
-        <videoId>ygEXFLSbncg</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -29614,6 +29614,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Forced to Kill</title>
+        <year>1994</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>A repo man tries to deliver a repossessed Jaguar. He's captured by a bizarre family, straight out of the backwoods, who force him to fight in an illegal, bare-fist tournament run by an insane sheriff.</description>
+        <imageUrl>https://img.youtube.com/vi/TCoE2Txoo2I/0.jpg</imageUrl>
+        <videoId>TCoE2Txoo2I</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>2025 Action BlockbusterPrison Breaker Stars in a RealLife Fast &amp; Furious! movie action</title>
         <year>2025</year>
         <genre>Action</genre>
@@ -29709,55 +29758,6 @@
             <sub>hr</sub>
             <sub>hu</sub>
             <sub>pl</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Forced to Kill</title>
-        <year>1994</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>A repo man tries to deliver a repossessed Jaguar. He's captured by a bizarre family, straight out of the backwoods, who force him to fight in an illegal, bare-fist tournament run by an insane sheriff.</description>
-        <imageUrl>https://img.youtube.com/vi/TCoE2Txoo2I/0.jpg</imageUrl>
-        <videoId>TCoE2Txoo2I</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -30097,6 +30097,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Tough Guy Trucker</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/9QznbTCMwWE/0.jpg</imageUrl>
+        <videoId>9QznbTCMwWE</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Action Movie</title>
         <year>2020</year>
         <genre>Action</genre>
@@ -30279,55 +30328,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Tough Guy Trucker</title>
-        <year>2026</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/9QznbTCMwWE/0.jpg</imageUrl>
-        <videoId>9QznbTCMwWE</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>Inhale</title>
         <year>2010</year>
         <genre>Action</genre>
@@ -30377,6 +30377,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Hard Time</title>
+        <year>1998</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Burt Reynolds plays Logan McQueen, a veteran, tough cop who likes to see justice done by his own ways. Things go bad after McQueen is framed for murder. Now he has to escape from a maximum security prison, and seek, on the deadly streets of a hot and dangerous Miami, for the man who wants him down...</description>
+        <imageUrl>https://img.youtube.com/vi/EkM553cbrlo/0.jpg</imageUrl>
+        <videoId>EkM553cbrlo</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>es-419</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Multi-subThe House of the Sword</title>
         <year>2025</year>
         <genre>Action</genre>
@@ -30407,24 +30425,6 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Hard Time</title>
-        <year>1998</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>Burt Reynolds plays Logan McQueen, a veteran, tough cop who likes to see justice done by his own ways. Things go bad after McQueen is framed for murder. Now he has to escape from a maximum security prison, and seek, on the deadly streets of a hot and dangerous Miami, for the man who wants him down...</description>
-        <imageUrl>https://img.youtube.com/vi/EkM553cbrlo/0.jpg</imageUrl>
-        <videoId>EkM553cbrlo</videoId>
-        <available_subtitles>
-            <sub>en</sub>
-            <sub>es</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-            <audio>en</audio>
-            <audio>es-419</audio>
         </available_audio>
     </movie>
     <movie>
@@ -31580,22 +31580,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>CIA : Cibles en Vue</title>
-        <year>2026</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/gDEWdcrNCuw/0.jpg</imageUrl>
-        <videoId>gDEWdcrNCuw</videoId>
-        <available_subtitles>
-            <sub>en</sub>
-            <sub>fr</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>Hardened Mercenary</title>
         <year>2026</year>
         <genre>Action</genre>
@@ -31639,6 +31623,22 @@
             <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>CIA : Cibles en Vue</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/gDEWdcrNCuw/0.jpg</imageUrl>
+        <videoId>gDEWdcrNCuw</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -31875,6 +31875,39 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Fight for Love</title>
+        <year>2007</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Inspired by his father's love of martial arts and its secrets, Siu Dung is determined to study and become a master. His protective mother disapproves, so he learns to excel at the academics she admires instead -- but he just can't shake his dream. He eventually starts boxing, learning the skills he needs from an esteemed master. Directed by Man Kei Chin, this actioner stars Biao Yuen, YoYo Mung and Bingbing Li.</description>
+        <imageUrl>https://img.youtube.com/vi/G3xhT8KhDso/0.jpg</imageUrl>
+        <videoId>G3xhT8KhDso</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bn</sub>
+            <sub>cy</sub>
+            <sub>de</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>2025 Disaster ActionEast Africa Hit by Nuclear Quake! FBI Agent Exposes Capitals Dark Secret!</title>
         <year>2025</year>
         <genre>Action</genre>
@@ -31913,39 +31946,6 @@
             <sub>sv</sub>
             <sub>th</sub>
             <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Fight for Love</title>
-        <year>2007</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>Inspired by his father's love of martial arts and its secrets, Siu Dung is determined to study and become a master. His protective mother disapproves, so he learns to excel at the academics she admires instead -- but he just can't shake his dream. He eventually starts boxing, learning the skills he needs from an esteemed master. Directed by Man Kei Chin, this actioner stars Biao Yuen, YoYo Mung and Bingbing Li.</description>
-        <imageUrl>https://img.youtube.com/vi/G3xhT8KhDso/0.jpg</imageUrl>
-        <videoId>G3xhT8KhDso</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bn</sub>
-            <sub>cy</sub>
-            <sub>de</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>ja</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pt</sub>
-            <sub>ru</sub>
             <sub>vi</sub>
             <sub>zh</sub>
         </available_subtitles>
@@ -32444,6 +32444,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Nowhere to Run</title>
+        <year>1993</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Escaped convict Sam Gillen single-handedly takes on ruthless developers who are determined to evict a widow with two young children.</description>
+        <imageUrl>https://img.youtube.com/vi/c99arBDwcHA/0.jpg</imageUrl>
+        <videoId>c99arBDwcHA</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>The Dark Side of the Gods</title>
         <year>2025</year>
         <genre>Action</genre>
@@ -32500,55 +32549,6 @@
         <description>A team of Special Ops elite soldiers, led by Captain Gus, formed a strong allegiance in battle. Gus is forced to bring the team back into action including a persuasive ex-priest Andreas "Doc" Clemens and fighter Benjamin Scholz when their ex-Commander's daughter is kidnapped. However, the teams' loyalties are tested when a member is framed for shooting another member. Together, Gus and the team must use all their skills in weaponry, martial arts, brute force and technology. The mission to track down the force behind the kidnapping causes the team to sacrifice their lives to uncover the truth, save the daughter and deliver justice - ultimate justice!</description>
         <imageUrl>https://img.youtube.com/vi/oagq_Lsd1P8/0.jpg</imageUrl>
         <videoId>oagq_Lsd1P8</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Nowhere to Run</title>
-        <year>1993</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>Escaped convict Sam Gillen single-handedly takes on ruthless developers who are determined to evict a widow with two young children.</description>
-        <imageUrl>https://img.youtube.com/vi/c99arBDwcHA/0.jpg</imageUrl>
-        <videoId>c99arBDwcHA</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -33162,39 +33162,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Bruce Lee: The Man, The Myth</title>
-        <year>1976</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>A highly fictionalized biography of the famous Bruce Lee, this movie traces his college life, his marriage to Linda Lee, his relationship with his master, and his untimely death.</description>
-        <imageUrl>https://img.youtube.com/vi/LdlqZzTcnpk/0.jpg</imageUrl>
-        <videoId>LdlqZzTcnpk</videoId>
-        <available_subtitles>
-            <sub>en</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>ko</audio>
-            <audio>pt-BR</audio>
-            <audio>uk</audio>
-            <audio>it</audio>
-            <audio>fr-FR</audio>
-            <audio>hi</audio>
-            <audio>pa</audio>
-            <audio>id</audio>
-            <audio>fr</audio>
-            <audio>nl-NL</audio>
-            <audio>iw</audio>
-            <audio>bn</audio>
-            <audio>en-US</audio>
-            <audio>de-DE</audio>
-            <audio>ru</audio>
-            <audio>ar</audio>
-            <audio>ml</audio>
-            <audio>es-US</audio>
-            <audio>pl</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>Fool's Gold</title>
         <year>2008</year>
         <genre>Action</genre>
@@ -33241,6 +33208,39 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Bruce Lee: The Man, The Myth</title>
+        <year>1976</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>A highly fictionalized biography of the famous Bruce Lee, this movie traces his college life, his marriage to Linda Lee, his relationship with his master, and his untimely death.</description>
+        <imageUrl>https://img.youtube.com/vi/LdlqZzTcnpk/0.jpg</imageUrl>
+        <videoId>LdlqZzTcnpk</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>ko</audio>
+            <audio>pt-BR</audio>
+            <audio>uk</audio>
+            <audio>it</audio>
+            <audio>fr-FR</audio>
+            <audio>hi</audio>
+            <audio>pa</audio>
+            <audio>id</audio>
+            <audio>fr</audio>
+            <audio>nl-NL</audio>
+            <audio>iw</audio>
+            <audio>bn</audio>
+            <audio>en-US</audio>
+            <audio>de-DE</audio>
+            <audio>ru</audio>
+            <audio>ar</audio>
+            <audio>ml</audio>
+            <audio>es-US</audio>
+            <audio>pl</audio>
         </available_audio>
     </movie>
     <movie>
@@ -34218,6 +34218,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Peasant</title>
+        <year>Nedostupno</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>A shepherd in the 1300s embarks on a rage-fueled campaign against a group of mercenary knights who ransacked his community.</description>
+        <imageUrl>https://img.youtube.com/vi/XUkJ4DeIHas/0.jpg</imageUrl>
+        <videoId>XUkJ4DeIHas</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Beyond Fear</title>
         <year>1993</year>
         <genre>Action</genre>
@@ -34267,13 +34316,13 @@
         </available_audio>
     </movie>
     <movie>
-        <title>The Peasant</title>
-        <year>Nedostupno</year>
+        <title>Heat Run</title>
+        <year>2026</year>
         <genre>Action</genre>
         <type>film</type>
-        <description>A shepherd in the 1300s embarks on a rage-fueled campaign against a group of mercenary knights who ransacked his community.</description>
-        <imageUrl>https://img.youtube.com/vi/XUkJ4DeIHas/0.jpg</imageUrl>
-        <videoId>XUkJ4DeIHas</videoId>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/fYfxnhUIwcI/0.jpg</imageUrl>
+        <videoId>fYfxnhUIwcI</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -34356,55 +34405,6 @@
             <sub>su</sub>
             <sub>sv</sub>
             <sub>th</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Heat Run</title>
-        <year>2026</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/fYfxnhUIwcI/0.jpg</imageUrl>
-        <videoId>fYfxnhUIwcI</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
         </available_subtitles>
@@ -34559,6 +34559,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Outside the Law</title>
+        <year>2010</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>After losing their family home in Algeria in the 1920s, three brothers and their mother are scattered across the globe. Messaoud joins the French army fighting in Indochina; Abdelkader becomes a leader of the Algerian independence movement in France and Saïd moves to Paris to make his fortune in the shady clubs and boxing halls of Pigalle.</description>
+        <imageUrl>https://img.youtube.com/vi/cE7pyiF-aFI/0.jpg</imageUrl>
+        <videoId>cE7pyiF-aFI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Multi-subThe Dragon Pearl</title>
         <year>2024</year>
         <genre>Action</genre>
@@ -34582,22 +34598,6 @@
             <sub>th</sub>
             <sub>tr</sub>
             <sub>vi</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Outside the Law</title>
-        <year>2010</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>After losing their family home in Algeria in the 1920s, three brothers and their mother are scattered across the globe. Messaoud joins the French army fighting in Indochina; Abdelkader becomes a leader of the Algerian independence movement in France and Saïd moves to Paris to make his fortune in the shady clubs and boxing halls of Pigalle.</description>
-        <imageUrl>https://img.youtube.com/vi/cE7pyiF-aFI/0.jpg</imageUrl>
-        <videoId>cE7pyiF-aFI</videoId>
-        <available_subtitles>
-            <sub>en</sub>
-            <sub>fr</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -34668,36 +34668,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>2025 latest action film! Assassin attacks the martial arts leader with deadly weapons</title>
-        <year>2025</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/X9EpAZvNWO8/0.jpg</imageUrl>
-        <videoId>X9EpAZvNWO8</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>de</sub>
-            <sub>es</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>ms</sub>
-            <sub>pt</sub>
-            <sub>ru</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>Underworld: Endless War</title>
         <year>2011</year>
         <genre>Action</genre>
@@ -34759,6 +34729,36 @@
             <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>2025 latest action film! Assassin attacks the martial arts leader with deadly weapons</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/X9EpAZvNWO8/0.jpg</imageUrl>
+        <videoId>X9EpAZvNWO8</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -37658,6 +37658,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Ned Kelly</title>
+        <year>2003</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>After getting threatened by Kelly's friends and family, Constable Fitzpatrick places the blame on Ned Kelly and exaggerates what happened. With the biggest ever award available, Kelly and his gang set into the wild, to remain hidden from everyone who seeks them. Even if it means having his family arrested, the members of the Kelly Gang stay hidden and plan a way to get their names cleared.</description>
+        <imageUrl>https://img.youtube.com/vi/5MLSwHsl3H8/0.jpg</imageUrl>
+        <videoId>5MLSwHsl3H8</videoId>
+        <available_subtitles>
+            <sub>de</sub>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>de</audio>
+            <audio>default</audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Action Movie</title>
         <year>2020</year>
         <genre>Action</genre>
@@ -37697,24 +37715,6 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Ned Kelly</title>
-        <year>2003</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>After getting threatened by Kelly's friends and family, Constable Fitzpatrick places the blame on Ned Kelly and exaggerates what happened. With the biggest ever award available, Kelly and his gang set into the wild, to remain hidden from everyone who seeks them. Even if it means having his family arrested, the members of the Kelly Gang stay hidden and plan a way to get their names cleared.</description>
-        <imageUrl>https://img.youtube.com/vi/5MLSwHsl3H8/0.jpg</imageUrl>
-        <videoId>5MLSwHsl3H8</videoId>
-        <available_subtitles>
-            <sub>de</sub>
-            <sub>en</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>de</audio>
-            <audio>default</audio>
-            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -37957,48 +37957,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Action Movie</title>
-        <year>2020</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>A writer attempts to write his own action film. Will he succeed or will he succumb to his own personal doubts about himself? Birdman meets Adaptation meets every action cliche on the planet!.</description>
-        <imageUrl>https://img.youtube.com/vi/yPpUeQj8ZIU/0.jpg</imageUrl>
-        <videoId>yPpUeQj8ZIU</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fi</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>ja</sub>
-            <sub>ko</sub>
-            <sub>lo</sub>
-            <sub>ms</sub>
-            <sub>my</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>Fire Against Blood</title>
         <year>2026</year>
         <genre>Action</genre>
@@ -38045,6 +38003,48 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Action Movie</title>
+        <year>2020</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>A writer attempts to write his own action film. Will he succeed or will he succumb to his own personal doubts about himself? Birdman meets Adaptation meets every action cliche on the planet!.</description>
+        <imageUrl>https://img.youtube.com/vi/yPpUeQj8ZIU/0.jpg</imageUrl>
+        <videoId>yPpUeQj8ZIU</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fi</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>ko</sub>
+            <sub>lo</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -38201,55 +38201,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Saviour of the Soul</title>
-        <year>1991</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>A woman blinds a martial arts master and his pupil vows revenge on her. She is forced to abandon her loved ones without explanation in order to protect them from her ill-intentioned pursuer.</description>
-        <imageUrl>https://img.youtube.com/vi/UfNbGE_lpZs/0.jpg</imageUrl>
-        <videoId>UfNbGE_lpZs</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>Target Locked</title>
         <year>2013</year>
         <genre>Action</genre>
@@ -38296,6 +38247,55 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Saviour of the Soul</title>
+        <year>1991</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>A woman blinds a martial arts master and his pupil vows revenge on her. She is forced to abandon her loved ones without explanation in order to protect them from her ill-intentioned pursuer.</description>
+        <imageUrl>https://img.youtube.com/vi/UfNbGE_lpZs/0.jpg</imageUrl>
+        <videoId>UfNbGE_lpZs</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -39216,6 +39216,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Human Instinct</title>
+        <year>1978</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Tod is a war veteran who is always haunted by the images of the battle field. Tada brings him home after he has been treated in the hospital for a while. Tada’s boss takes her along on a business deal, and she sees her boss’s men being arrested for transporting heroin. Her boss and his men are coming to make her shut up, because she has seen and knows too much, but Tod sees the images of the enemy coming to attack him and Tada, so he kills them all.</description>
+        <imageUrl>https://img.youtube.com/vi/9M9hGl_VeuM/0.jpg</imageUrl>
+        <videoId>9M9hGl_VeuM</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Mortals Defy the Gods! Zeus Unleashes Dragons to Ravage the War Fleet!</title>
         <year>2026</year>
         <genre>Action</genre>
@@ -39454,39 +39503,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>2024 Action MovieThe bullied soldier got the top swordsmanship, bloodbath revenge actionmovies</title>
-        <year>2025</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/KTdWfGgcqpE/0.jpg</imageUrl>
-        <videoId>KTdWfGgcqpE</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>de</sub>
-            <sub>es</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>ja</sub>
-            <sub>km</sub>
-            <sub>ko</sub>
-            <sub>ms</sub>
-            <sub>my</sub>
-            <sub>pt</sub>
-            <sub>ru</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>Shootfighter: Fight to the Death</title>
         <year>1993</year>
         <genre>Action</genre>
@@ -39526,6 +39542,39 @@
             <sub>si</sub>
             <sub>su</sub>
             <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>2024 Action MovieThe bullied soldier got the top swordsmanship, bloodbath revenge actionmovies</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/KTdWfGgcqpE/0.jpg</imageUrl>
+        <videoId>KTdWfGgcqpE</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
             <sub>th</sub>
             <sub>tr</sub>
             <sub>vi</sub>
@@ -39747,6 +39796,56 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Cascadeur de lExtrême</title>
+        <year>2026</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/akTyCA8xBsQ/0.jpg</imageUrl>
+        <videoId>akTyCA8xBsQ</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>live_chat</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Patriots Day</title>
         <year>2016</year>
         <genre>Action</genre>
@@ -39886,56 +39985,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Cascadeur de lExtrême</title>
-        <year>2026</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/akTyCA8xBsQ/0.jpg</imageUrl>
-        <videoId>akTyCA8xBsQ</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>live_chat</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>A Father's Fight</title>
         <year>2021</year>
         <genre>Action</genre>
@@ -40003,6 +40052,21 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Heatseeker</title>
+        <year>1995</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>A kickboxing champion is forced to fight cyborgs in a tournament when the company kidnaps his fiancee.</description>
+        <imageUrl>https://img.youtube.com/vi/UJGHzm-MxjE/0.jpg</imageUrl>
+        <videoId>UJGHzm-MxjE</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Turbo Kid</title>
         <year>2015</year>
         <genre>Action</genre>
@@ -40049,21 +40113,6 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Heatseeker</title>
-        <year>1995</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>A kickboxing champion is forced to fight cyborgs in a tournament when the company kidnaps his fiancee.</description>
-        <imageUrl>https://img.youtube.com/vi/UJGHzm-MxjE/0.jpg</imageUrl>
-        <videoId>UJGHzm-MxjE</videoId>
-        <available_subtitles>
-            <sub>en</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -40170,21 +40219,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Shootfighter: Fight to the Death</title>
-        <year>1993</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>Nick and Ruben are hoodwinked into a "shootfighter" (no-holds-barred, to the death) martial arts match by the evil Mr. Lee, who has a grudge against world shootfighter champ(and teacher of Nick and Ruben) Shingo.</description>
-        <imageUrl>https://img.youtube.com/vi/iS8QRzqFuiY/0.jpg</imageUrl>
-        <videoId>iS8QRzqFuiY</videoId>
-        <available_subtitles>
-            <sub>en</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>The SpongeBob Movie: Sponge on the Run</title>
         <year>2020</year>
         <genre>Action</genre>
@@ -40228,6 +40262,21 @@
             <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Shootfighter: Fight to the Death</title>
+        <year>1993</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nick and Ruben are hoodwinked into a "shootfighter" (no-holds-barred, to the death) martial arts match by the evil Mr. Lee, who has a grudge against world shootfighter champ(and teacher of Nick and Ruben) Shingo.</description>
+        <imageUrl>https://img.youtube.com/vi/iS8QRzqFuiY/0.jpg</imageUrl>
+        <videoId>iS8QRzqFuiY</videoId>
+        <available_subtitles>
+            <sub>en</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -41540,6 +41589,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Death Race</title>
+        <year>2008</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Terminal Island, New York: 2020. Overcrowding in the US penal system has reached a breaking point. Prisons have been turned over to a monolithic Weyland Corporation, which sees jails full of thugs as an opportunity for televised sport. Adrenalized inmates, a global audience hungry for violence and a spectacular, enclosed arena come together to form the 'Death Race', the biggest, most brutal event.</description>
+        <imageUrl>https://img.youtube.com/vi/gxYXyfa7uFA/0.jpg</imageUrl>
+        <videoId>gxYXyfa7uFA</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>es</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>One Last Fight</title>
         <year>Nedostupno</year>
         <genre>Action</genre>
@@ -41791,22 +41856,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Death Race</title>
-        <year>2008</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>Terminal Island, New York: 2020. Overcrowding in the US penal system has reached a breaking point. Prisons have been turned over to a monolithic Weyland Corporation, which sees jails full of thugs as an opportunity for televised sport. Adrenalized inmates, a global audience hungry for violence and a spectacular, enclosed arena come together to form the 'Death Race', the biggest, most brutal event.</description>
-        <imageUrl>https://img.youtube.com/vi/gxYXyfa7uFA/0.jpg</imageUrl>
-        <videoId>gxYXyfa7uFA</videoId>
-        <available_subtitles>
-            <sub>en</sub>
-            <sub>es</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>es</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>The Final Reckonning</title>
         <year>2024</year>
         <genre>Action</genre>
@@ -42002,23 +42051,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>A Perfect Crime</title>
-        <year>1921</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>Wally Griggs is your classic meek, mild bank messenger, destined to a threadbare life of earning 63 dollars a month. At least this is what he seems to be. But when he's not working Griggs is the dashing James Brown, an adventurer and storyteller who is familiar with bank president Halliday. A publisher, fascinated by Brown's wild tales, offers him a deal. Griggs also uses his alter ego to help Mary Oliver, the girl her loves.</description>
-        <imageUrl>https://img.youtube.com/vi/m8gitJM6oDw/0.jpg</imageUrl>
-        <videoId>m8gitJM6oDw</videoId>
-        <available_subtitles>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fr</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>The Poet</title>
         <year>2007</year>
         <genre>Action</genre>
@@ -42033,6 +42065,23 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>A Perfect Crime</title>
+        <year>1921</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Wally Griggs is your classic meek, mild bank messenger, destined to a threadbare life of earning 63 dollars a month. At least this is what he seems to be. But when he's not working Griggs is the dashing James Brown, an adventurer and storyteller who is familiar with bank president Halliday. A publisher, fascinated by Brown's wild tales, offers him a deal. Griggs also uses his alter ego to help Mary Oliver, the girl her loves.</description>
+        <imageUrl>https://img.youtube.com/vi/m8gitJM6oDw/0.jpg</imageUrl>
+        <videoId>m8gitJM6oDw</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -42099,55 +42148,6 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Human Instinct</title>
-        <year>1978</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>Tod is a war veteran who is always haunted by the images of the battle field. Tada brings him home after he has been treated in the hospital for a while. Tada’s boss takes her along on a business deal, and she sees her boss’s men being arrested for transporting heroin. Her boss and his men are coming to make her shut up, because she has seen and knows too much, but Tod sees the images of the enemy coming to attack him and Tada, so he kills them all.</description>
-        <imageUrl>https://img.youtube.com/vi/9M9hGl_VeuM/0.jpg</imageUrl>
-        <videoId>9M9hGl_VeuM</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -43898,6 +43898,24 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Hollywood Confidential</title>
+        <year>1997</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>A former LA cop runs a top-flight private detective agency that caters to spoiled Hollywood types.</description>
+        <imageUrl>https://img.youtube.com/vi/H0n_afpuPqk/0.jpg</imageUrl>
+        <videoId>H0n_afpuPqk</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+            <sub>fr</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+            <audio>fr</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Terminator Salvation</title>
         <year>2009</year>
         <genre>Action</genre>
@@ -43944,24 +43962,6 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Hollywood Confidential</title>
-        <year>1997</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>A former LA cop runs a top-flight private detective agency that caters to spoiled Hollywood types.</description>
-        <imageUrl>https://img.youtube.com/vi/H0n_afpuPqk/0.jpg</imageUrl>
-        <videoId>H0n_afpuPqk</videoId>
-        <available_subtitles>
-            <sub>en</sub>
-            <sub>fr</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-            <audio>en</audio>
-            <audio>fr</audio>
         </available_audio>
     </movie>
     <movie>
@@ -44473,6 +44473,21 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Price of Redemption</title>
+        <year>1920</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Returning to England a hero after saving a British garrison in India, Leigh Dering marries Jean Desmond, the daughter of a wealthy merchant. Humiliated by the patronage of his wealthy father-in-law, Leigh turns to drink, estranging him from Jean. Returning home one night he finds the body of his wife's father. When Jean accuses her husband of the crime, Leigh disappears, making it seem as if he has been killed in a railway accident.</description>
+        <imageUrl>https://img.youtube.com/vi/cZHRJY2z3RA/0.jpg</imageUrl>
+        <videoId>cZHRJY2z3RA</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Action Movie</title>
         <year>2020</year>
         <genre>Action</genre>
@@ -44509,21 +44524,6 @@
             <sub>th</sub>
             <sub>tr</sub>
             <sub>vi</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>The Price of Redemption</title>
-        <year>1920</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>Returning to England a hero after saving a British garrison in India, Leigh Dering marries Jean Desmond, the daughter of a wealthy merchant. Humiliated by the patronage of his wealthy father-in-law, Leigh turns to drink, estranging him from Jean. Returning home one night he finds the body of his wife's father. When Jean accuses her husband of the crime, Leigh disappears, making it seem as if he has been killed in a railway accident.</description>
-        <imageUrl>https://img.youtube.com/vi/cZHRJY2z3RA/0.jpg</imageUrl>
-        <videoId>cZHRJY2z3RA</videoId>
-        <available_subtitles>
-            <sub>en</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -44761,6 +44761,21 @@
         </available_audio>
     </movie>
     <movie>
+        <title>As Hell Breaks Loose</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/HqU_g_RO3iI/0.jpg</imageUrl>
+        <videoId>HqU_g_RO3iI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Intelligence : A Special Agent Special</title>
         <year>Nedostupno</year>
         <genre>Action</genre>
@@ -44772,21 +44787,6 @@
             <sub>en</sub>
             <sub>es</sub>
             <sub>fr</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>As Hell Breaks Loose</title>
-        <year>2025</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/HqU_g_RO3iI/0.jpg</imageUrl>
-        <videoId>HqU_g_RO3iI</videoId>
-        <available_subtitles>
-            <sub>en</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -45399,39 +45399,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>2025 Action MovieCrews entered deadly sea with viruses, fierce battle mutant shark! actionmovies</title>
-        <year>2025</year>
-        <genre>Action</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/cuxdHZm3xDg/0.jpg</imageUrl>
-        <videoId>cuxdHZm3xDg</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>de</sub>
-            <sub>es</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>ja</sub>
-            <sub>km</sub>
-            <sub>ko</sub>
-            <sub>ms</sub>
-            <sub>my</sub>
-            <sub>pt</sub>
-            <sub>ru</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>Ruthless Champion</title>
         <year>2026</year>
         <genre>Action</genre>
@@ -45478,6 +45445,39 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>2025 Action MovieCrews entered deadly sea with viruses, fierce battle mutant shark! actionmovies</title>
+        <year>2025</year>
+        <genre>Action</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/cuxdHZm3xDg/0.jpg</imageUrl>
+        <videoId>cuxdHZm3xDg</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>de</sub>
+            <sub>es</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>ja</sub>
+            <sub>km</sub>
+            <sub>ko</sub>
+            <sub>ms</sub>
+            <sub>my</sub>
+            <sub>pt</sub>
+            <sub>ru</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>

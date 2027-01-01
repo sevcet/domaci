@@ -1425,6 +1425,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Barbie: Princess Charm School</title>
+        <year>2011</year>
+        <genre>Family</genre>
+        <type>film</type>
+        <description>Barbie stars as Blair, a waitress in the kingdom of Gardania, who is chosen to go to Princess Charm School, a magical school where students learn to be a princess.</description>
+        <imageUrl>https://img.youtube.com/vi/KzuVI5uWPwU/0.jpg</imageUrl>
+        <videoId>KzuVI5uWPwU</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Bigfoot Family</title>
         <year>2020</year>
         <genre>Family</genre>
@@ -1538,55 +1587,6 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Barbie: Princess Charm School</title>
-        <year>2011</year>
-        <genre>Family</genre>
-        <type>film</type>
-        <description>Barbie stars as Blair, a waitress in the kingdom of Gardania, who is chosen to go to Princess Charm School, a magical school where students learn to be a princess.</description>
-        <imageUrl>https://img.youtube.com/vi/KzuVI5uWPwU/0.jpg</imageUrl>
-        <videoId>KzuVI5uWPwU</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -3600,6 +3600,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Cruella Evil</title>
+        <year>2025</year>
+        <genre>Family</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/MC9UF0LPEaE/0.jpg</imageUrl>
+        <videoId>MC9UF0LPEaE</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>A Christmas Wish Full Length Movie</title>
         <year>2023</year>
         <genre>Family</genre>
@@ -3647,55 +3696,6 @@
         </available_subtitles>
         <available_audio>
             <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Cruella Evil</title>
-        <year>2025</year>
-        <genre>Family</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/MC9UF0LPEaE/0.jpg</imageUrl>
-        <videoId>MC9UF0LPEaE</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -5931,13 +5931,13 @@
         </available_audio>
     </movie>
     <movie>
-        <title>The Boy who Lost his Dad</title>
-        <year>2026</year>
+        <title>Love on the Edge</title>
+        <year>2023</year>
         <genre>Family</genre>
         <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/Q4dz42yb50c/0.jpg</imageUrl>
-        <videoId>Q4dz42yb50c</videoId>
+        <description>In a fit of jealousy, Mira does everything to get her love for Doenja returned. After a wild and dangerous climb through the city, she gets her way, but love cannot be forced.</description>
+        <imageUrl>https://img.youtube.com/vi/iQhH4uR_bqo/0.jpg</imageUrl>
+        <videoId>iQhH4uR_bqo</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -5980,13 +5980,13 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Love on the Edge</title>
-        <year>2023</year>
+        <title>The Boy who Lost his Dad</title>
+        <year>2026</year>
         <genre>Family</genre>
         <type>film</type>
-        <description>In a fit of jealousy, Mira does everything to get her love for Doenja returned. After a wild and dangerous climb through the city, she gets her way, but love cannot be forced.</description>
-        <imageUrl>https://img.youtube.com/vi/iQhH4uR_bqo/0.jpg</imageUrl>
-        <videoId>iQhH4uR_bqo</videoId>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/Q4dz42yb50c/0.jpg</imageUrl>
+        <videoId>Q4dz42yb50c</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>

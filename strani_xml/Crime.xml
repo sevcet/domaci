@@ -534,6 +534,22 @@
         </available_audio>
     </movie>
     <movie>
+        <title>King Cobra</title>
+        <year>2016</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>It’s 2006, YouTube is in its infancy, and internet porn is still behind a paywall. Taking the stage name Brent Corrigan, a fresh-faced, wannabe adult video performer is molded into a star by Stephen, a closeted gay porn mogul who runs the skin flick empire Cobra Video from his seemingly ordinary suburban home.</description>
+        <imageUrl>https://img.youtube.com/vi/o_MJkyraofA/0.jpg</imageUrl>
+        <videoId>o_MJkyraofA</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Ricochet</title>
         <year>1991</year>
         <genre>Crime</genre>
@@ -579,22 +595,6 @@
             <sub>zh</sub>
         </available_subtitles>
         <available_audio>
-            <audio>en</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>King Cobra</title>
-        <year>2016</year>
-        <genre>Crime</genre>
-        <type>film</type>
-        <description>It’s 2006, YouTube is in its infancy, and internet porn is still behind a paywall. Taking the stage name Brent Corrigan, a fresh-faced, wannabe adult video performer is molded into a star by Stephen, a closeted gay porn mogul who runs the skin flick empire Cobra Video from his seemingly ordinary suburban home.</description>
-        <imageUrl>https://img.youtube.com/vi/o_MJkyraofA/0.jpg</imageUrl>
-        <videoId>o_MJkyraofA</videoId>
-        <available_subtitles>
-            <sub>en</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
             <audio>en</audio>
         </available_audio>
     </movie>
@@ -3501,6 +3501,55 @@
         </available_audio>
     </movie>
     <movie>
+        <title>The Final Bet</title>
+        <year>Nedostupno</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>A young man, framed for the murder of his wealthy wife, fights to prove his innocence, and becomes caught in a web of systemic corruption, romance and judicial intrigue.</description>
+        <imageUrl>https://img.youtube.com/vi/cS-pc_q1xh8/0.jpg</imageUrl>
+        <videoId>cS-pc_q1xh8</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>THE MAFIAS MOST WANTED MAN! Caliber 9</title>
         <year>2026</year>
         <genre>Crime</genre>
@@ -3729,55 +3778,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Ghost of My Father</title>
-        <year>2020</year>
-        <genre>Crime</genre>
-        <type>film</type>
-        <description>An arthouse debut feature follows a grizzled ex-con's first day of freedom as he struggles to reconnect with his conflicted son.</description>
-        <imageUrl>https://img.youtube.com/vi/plN327VW1Y4/0.jpg</imageUrl>
-        <videoId>plN327VW1Y4</videoId>
-        <available_subtitles>
-            <sub>ar</sub>
-            <sub>bg</sub>
-            <sub>bn</sub>
-            <sub>da</sub>
-            <sub>de</sub>
-            <sub>el</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fa</sub>
-            <sub>fil</sub>
-            <sub>fr</sub>
-            <sub>hi</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>id</sub>
-            <sub>it</sub>
-            <sub>iw</sub>
-            <sub>ja</sub>
-            <sub>jv</sub>
-            <sub>ko</sub>
-            <sub>ml</sub>
-            <sub>ms</sub>
-            <sub>nl</sub>
-            <sub>no</sub>
-            <sub>pl</sub>
-            <sub>pt</sub>
-            <sub>ro</sub>
-            <sub>ru</sub>
-            <sub>si</sub>
-            <sub>su</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>tr</sub>
-            <sub>vi</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>The Columbine Massacre: In the Killer's Mind</title>
         <year>2007</year>
         <genre>Crime</genre>
@@ -3827,13 +3827,13 @@
         </available_audio>
     </movie>
     <movie>
-        <title>The Final Bet</title>
-        <year>Nedostupno</year>
+        <title>Ghost of My Father</title>
+        <year>2020</year>
         <genre>Crime</genre>
         <type>film</type>
-        <description>A young man, framed for the murder of his wealthy wife, fights to prove his innocence, and becomes caught in a web of systemic corruption, romance and judicial intrigue.</description>
-        <imageUrl>https://img.youtube.com/vi/cS-pc_q1xh8/0.jpg</imageUrl>
-        <videoId>cS-pc_q1xh8</videoId>
+        <description>An arthouse debut feature follows a grizzled ex-con's first day of freedom as he struggles to reconnect with his conflicted son.</description>
+        <imageUrl>https://img.youtube.com/vi/plN327VW1Y4/0.jpg</imageUrl>
+        <videoId>plN327VW1Y4</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -3872,7 +3872,7 @@
             <sub>zh</sub>
         </available_subtitles>
         <available_audio>
-            <audio>en</audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
     <movie>
@@ -5726,13 +5726,13 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Vendetta Games</title>
-        <year>2017</year>
+        <title>Against All Odds</title>
+        <year>1984</year>
         <genre>Crime</genre>
         <type>film</type>
-        <description>A group of DEA agents go undercover as security for a city casino where they uncover ties between Colombian drug dealers and an underground narcotics operation by casino security.</description>
-        <imageUrl>https://img.youtube.com/vi/vfthyyTvfRE/0.jpg</imageUrl>
-        <videoId>vfthyyTvfRE</videoId>
+        <description>Terry Brogan, a cynical former football star, is hired to find Jessie Wyler, the runaway mistress of ruthless LA nightclub owner Jake Wise. But trouble brews when he tracks down and falls in love with the beautiful Jessie on a Mexican island—and Jake dispatches his henchman to bring the lovers back.</description>
+        <imageUrl>https://img.youtube.com/vi/Fo0UW3752uU/0.jpg</imageUrl>
+        <videoId>Fo0UW3752uU</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -5775,13 +5775,13 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Against All Odds</title>
-        <year>1984</year>
+        <title>Vendetta Games</title>
+        <year>2017</year>
         <genre>Crime</genre>
         <type>film</type>
-        <description>Terry Brogan, a cynical former football star, is hired to find Jessie Wyler, the runaway mistress of ruthless LA nightclub owner Jake Wise. But trouble brews when he tracks down and falls in love with the beautiful Jessie on a Mexican island—and Jake dispatches his henchman to bring the lovers back.</description>
-        <imageUrl>https://img.youtube.com/vi/Fo0UW3752uU/0.jpg</imageUrl>
-        <videoId>Fo0UW3752uU</videoId>
+        <description>A group of DEA agents go undercover as security for a city casino where they uncover ties between Colombian drug dealers and an underground narcotics operation by casino security.</description>
+        <imageUrl>https://img.youtube.com/vi/vfthyyTvfRE/0.jpg</imageUrl>
+        <videoId>vfthyyTvfRE</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
@@ -7175,55 +7175,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>The Public Pays</title>
-        <year>1936</year>
-        <genre>Crime</genre>
-        <type>film</type>
-        <description>In this MGM Crime Does Not Pay series short, a protection racket preying on milk distribution is broken through the persistence of law enforcement and the courage of a local businessman.</description>
-        <imageUrl>https://img.youtube.com/vi/MWBwcc2RLAU/0.jpg</imageUrl>
-        <videoId>MWBwcc2RLAU</videoId>
-        <available_subtitles>
-            <sub>zh</sub>
-            <sub>ko</sub>
-            <sub>en</sub>
-            <sub>nl</sub>
-            <sub>el</sub>
-            <sub>it</sub>
-            <sub>sv</sub>
-            <sub>th</sub>
-            <sub>su</sub>
-            <sub>hi</sub>
-            <sub>fil</sub>
-            <sub>id</sub>
-            <sub>da</sub>
-            <sub>fa</sub>
-            <sub>de</sub>
-            <sub>fr</sub>
-            <sub>si</sub>
-            <sub>jv</sub>
-            <sub>vi</sub>
-            <sub>iw</sub>
-            <sub>no</sub>
-            <sub>bn</sub>
-            <sub>tr</sub>
-            <sub>ja</sub>
-            <sub>bg</sub>
-            <sub>ro</sub>
-            <sub>ar</sub>
-            <sub>ru</sub>
-            <sub>pt</sub>
-            <sub>ms</sub>
-            <sub>es</sub>
-            <sub>ml</sub>
-            <sub>hr</sub>
-            <sub>hu</sub>
-            <sub>pl</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>Concrete-Encased High School Girl Murder Case: Broken Seventeen-Year-Olds</title>
         <year>1995</year>
         <genre>Crime</genre>
@@ -7267,6 +7218,55 @@
             <sub>tr</sub>
             <sub>vi</sub>
             <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Public Pays</title>
+        <year>1936</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>In this MGM Crime Does Not Pay series short, a protection racket preying on milk distribution is broken through the persistence of law enforcement and the courage of a local businessman.</description>
+        <imageUrl>https://img.youtube.com/vi/MWBwcc2RLAU/0.jpg</imageUrl>
+        <videoId>MWBwcc2RLAU</videoId>
+        <available_subtitles>
+            <sub>zh</sub>
+            <sub>ko</sub>
+            <sub>en</sub>
+            <sub>nl</sub>
+            <sub>el</sub>
+            <sub>it</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>su</sub>
+            <sub>hi</sub>
+            <sub>fil</sub>
+            <sub>id</sub>
+            <sub>da</sub>
+            <sub>fa</sub>
+            <sub>de</sub>
+            <sub>fr</sub>
+            <sub>si</sub>
+            <sub>jv</sub>
+            <sub>vi</sub>
+            <sub>iw</sub>
+            <sub>no</sub>
+            <sub>bn</sub>
+            <sub>tr</sub>
+            <sub>ja</sub>
+            <sub>bg</sub>
+            <sub>ro</sub>
+            <sub>ar</sub>
+            <sub>ru</sub>
+            <sub>pt</sub>
+            <sub>ms</sub>
+            <sub>es</sub>
+            <sub>ml</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>pl</sub>
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
@@ -7818,21 +7818,6 @@
         </available_audio>
     </movie>
     <movie>
-        <title>Street Retribution</title>
-        <year>2025</year>
-        <genre>Crime</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/qiWxUk8V0Ko/0.jpg</imageUrl>
-        <videoId>qiWxUk8V0Ko</videoId>
-        <available_subtitles>
-            <sub>en</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>default</audio>
-        </available_audio>
-    </movie>
-    <movie>
         <title>Side Street</title>
         <year>1929</year>
         <genre>Crime</genre>
@@ -7881,6 +7866,21 @@
             <audio>en</audio>
             <audio>es</audio>
             <audio>pt</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Street Retribution</title>
+        <year>2025</year>
+        <genre>Crime</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/qiWxUk8V0Ko/0.jpg</imageUrl>
+        <videoId>qiWxUk8V0Ko</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
         </available_audio>
     </movie>
 </category>
