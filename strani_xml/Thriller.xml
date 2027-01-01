@@ -54335,6 +54335,21 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Creatures in Shadow</title>
+        <year>2026</year>
+        <genre>Thriller</genre>
+        <type>film</type>
+        <description>Nema opisa.</description>
+        <imageUrl>https://img.youtube.com/vi/CfylZrjLoqI/0.jpg</imageUrl>
+        <videoId>CfylZrjLoqI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>hi</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Blood Debt</title>
         <year>2026</year>
         <genre>Thriller</genre>

@@ -1,6 +1,55 @@
 <?xml version='1.0' encoding='utf-8'?>
 <category name="Western">
     <movie>
+        <title>Surrounded</title>
+        <year>2023</year>
+        <genre>Western</genre>
+        <type>film</type>
+        <description>After her stagecoach is ambushed, a woman is  tasked with holding a dangerous outlaw captive and must survive the day when the bandit’s gang tries to free him.</description>
+        <imageUrl>https://img.youtube.com/vi/oULBEQMPvx0/0.jpg</imageUrl>
+        <videoId>oULBEQMPvx0</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>AN EMPIRE WITH GUN IN ITS FIST! Cimarron Western Classic</title>
         <year>2026</year>
         <genre>Western</genre>
@@ -5051,31 +5100,6 @@
             <audio>ml</audio>
             <audio>bn</audio>
             <audio>pl</audio>
-        </available_audio>
-    </movie>
-    <movie>
-        <title>Western culte de 1972 avec Bud Spencer et Jack Palance</title>
-        <year>2025</year>
-        <genre>Western</genre>
-        <type>film</type>
-        <description>Nema opisa.</description>
-        <imageUrl>https://img.youtube.com/vi/ZpGx8euQ21o/0.jpg</imageUrl>
-        <videoId>ZpGx8euQ21o</videoId>
-        <available_subtitles>
-            <sub>de</sub>
-            <sub>en</sub>
-            <sub>es</sub>
-            <sub>fr</sub>
-            <sub>pt</sub>
-            <sub>ru</sub>
-            <sub>zh</sub>
-        </available_subtitles>
-        <available_audio>
-            <audio>en</audio>
-            <audio>es</audio>
-            <audio>fr</audio>
-            <audio>it</audio>
-            <audio>pt</audio>
         </available_audio>
     </movie>
 </category>
